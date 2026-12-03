@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Catalog uuid="cf69815d-d79e-4a4d-b680-2ea208f4f3de">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ЕдиницыИзмерения" category="Object">
+				<xr:TypeId>ac8ae833-c81c-42c3-ac3d-be71e4697b95</xr:TypeId>
+				<xr:ValueId>f3029523-7429-4804-8891-c44d133ac644</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ЕдиницыИзмерения" category="Ref">
+				<xr:TypeId>e272eaf4-ca60-4847-b684-ad7c40c2c8f2</xr:TypeId>
+				<xr:ValueId>beb4503e-768d-468c-9539-41ba56b9ac44</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ЕдиницыИзмерения" category="Selection">
+				<xr:TypeId>f1580968-d6c1-4ef1-b4a1-13f890cb3c51</xr:TypeId>
+				<xr:ValueId>fdb892b0-805d-493a-9ad8-c32934da97be</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ЕдиницыИзмерения" category="List">
+				<xr:TypeId>1c68373a-caf0-4fb8-8916-ce056066b81e</xr:TypeId>
+				<xr:ValueId>f57919b2-cd3a-43b2-90f9-2281a2a00b7e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ЕдиницыИзмерения" category="Manager">
+				<xr:TypeId>0eaae1d1-04aa-4ae0-9e08-311076341a89</xr:TypeId>
+				<xr:ValueId>29dbb369-c5d6-49d7-8f22-97cb3579d53e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ЕдиницыИзмерения</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d37c9a18-64d9-4df1-ab12-f564f16eb59c</ExtendedConfigurationObject>
+			<Owners><xr:Item xsi:type="xr:MDObjectRef">Catalog.Номенклатура</xr:Item><xr:Item xsi:type="xr:MDObjectRef">Catalog.КатегорииНоменклатуры</xr:Item><xr:Item xsi:type="xr:MDObjectRef">Catalog.НаборыЕдиницИзмерения</xr:Item></Owners>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

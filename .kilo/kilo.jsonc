@@ -1,0 +1,24 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  "skills": {
+    "paths": [
+      "vendor/cc-1c-skills-py/.claude/skills",
+      ".kilo/skills"
+    ]
+  },
+  "mcp": {
+    "vanessa": {
+      "type": "remote",
+      "url": "http://127.0.0.1:48200/mcp",
+      "enabled": true,
+      "oauth": false,
+      "timeout": 30000
+    }
+  },
+  "permission": {
+    "websearch": "deny",
+    "webfetch": "deny",
+    "external_directory": "ask",
+    "bash": "ask"
+  }
+}

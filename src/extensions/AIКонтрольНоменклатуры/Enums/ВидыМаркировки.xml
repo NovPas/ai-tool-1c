@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Enum uuid="a72a0f33-0564-4d39-b3a8-1747e57d70e2">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыМаркировки" category="Ref">
+				<xr:TypeId>df972456-fe9b-4492-bbdf-8113156cab2a</xr:TypeId>
+				<xr:ValueId>72eb824f-1ebb-45bd-b102-c7ae54d5a041</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыМаркировки" category="Manager">
+				<xr:TypeId>73063676-4e35-43ca-8867-c88ca44ba52e</xr:TypeId>
+				<xr:ValueId>3db18738-ad70-4c9c-ab85-d15016888e78</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыМаркировки" category="List">
+				<xr:TypeId>feaaeb70-35bb-422c-8233-db63c3feaa8e</xr:TypeId>
+				<xr:ValueId>ca329d3d-bb1a-4457-aa1c-1a6fae40ae2a</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыМаркировки</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>20a8241a-22e4-4655-b578-002f9b1ecee1</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="6b08fbca-5f1a-429f-9492-643aec11931e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НеМаркируется</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>31e21fd5-a5e2-44e3-abf8-a0f86d94fc0b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0e9b8da6-5d9c-408c-98d2-9a7af64241eb">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КонтрольныйИдентификационныйЗнак</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8f47d67f-7002-4de5-ae38-cbfb17fc705d</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="71ef5b15-b3d0-40c6-8ef9-adaf057c40b0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>МаркируемаяПродукция</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>241ddb71-fbab-4fe0-aba8-7d933ec1bca7</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

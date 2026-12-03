@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "status": "ready-windows-x64",
+  "components": [
+    {
+      "name": "cc-1c-skills-py",
+      "version": "b024bf7291658584ea6c1581e253771d7b90f0f1",
+      "path": "vendor/cc-1c-skills-py",
+      "ready": true
+    },
+    {
+      "name": "vanessa-automation",
+      "version": "1.2.043.45",
+      "path": "vendor/vanessa",
+      "ready": true
+    },
+    {
+      "name": "portable-python",
+      "version": "3.13.18+20261201",
+      "path": "offline/python",
+      "platform": "windows-x64",
+      "sha256": "f8d22ea1ca7274e0f48910911c0082b5b0562b1dd254d1aafa56887a2b4eee10",
+      "ready": true
+    },
+    {
+      "name": "portable-node",
+      "version": "24.23.0",
+      "path": "offline/node",
+      "platform": "windows-x64",
+      "sha256": "7f8cb5585b380e593928948c25f94dedea987f5f5a8d51fbbf3b2a1511cc8772",
+      "ready": true
+    },
+    {
+      "name": "kilo-code-vsix",
+      "version": "7.8.40",
+      "path": "offline/vscode",
+      "platform": "windows-x64",
+      "sha256": "e777ef234999ad5228c0b054dec168ff00848807dbe6375f922c0b172951ca85",
+      "ready": true
+    },
+    {
+      "name": "bsl-language-server",
+      "version": "1.0.7",
+      "path": "offline/vscode",
+      "platform": "windows-x64",
+      "sha256": "fed523e3b6d1d64c65a0df08ff74088c4d26eb3c550a2ff776c84ac2c8655c30",
+      "ready": true
+    },
+    {
+      "name": "cc-1c-skills-python-wheels",
+      "version": "cp313-win_amd64",
+      "path": "offline/wheelhouse",
+      "platform": "windows-x64",
+      "ready": true
+    },
+    {
+      "name": "playwright-chromium",
+      "version": "playwright-1.58.2/chromium-1208/chrome-145.0.7632.6",
+      "path": "offline/playwright",
+      "platform": "windows-x64",
+      "sha256": {
+        "chromium": "08476e6fe550ccbc0d11d1ab030292fc4e32d4987400c77b2d1905a6bd13b4f6",
+        "headlessShell": "839500db9e1b0865961ce8b05134ba3d3d71b82be5dec236d6c87ecd93e082cd",
+        "ffmpeg": "8d08827c019ad36e7b9d49d3648447d884534cb2acf200e71c715f6dd834cc50"
+      },
+      "ready": true
+    }
+  ]
+}

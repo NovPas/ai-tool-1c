@@ -1,0 +1,10 @@
+{
+  "mcpPort": 48200,
+  "testClientPort": 48210,
+  "batchPort": 48250,
+  "profile": "AI Tool 1C",
+  "mcpParams": "config/VAParams-mcp.json",
+  "epf": "vendor/vanessa/runtime/vanessa-automation-single.epf",
+  "clientMcp": "vendor/vanessa/runtime/client_mcp.cfe",
+  "vaExtension": "vendor/vanessa/runtime/VAExtension.1.32.cfe"
+}

@@ -1,0 +1,30 @@
+{
+  "v8path": "/opt/1cv8/x86_64/8.5.1.1522",
+  "default": "retail_demo",
+  "vanessaManager": "va_ai_tool_1c",
+  "databases": [
+    {
+      "id": "retail_demo",
+      "name": "Розница demo",
+      "type": "file",
+      "path": "/opt/1c-data/retailDemo",
+      "user": "Администратор",
+      "password": "",
+      "configSrc": "work/configuration",
+      "extensions": [
+        {
+          "name": "AIКонтрольНоменклатуры",
+          "src": "src/extensions/AIКонтрольНоменклатуры"
+        }
+      ]
+    },
+    {
+      "id": "va_ai_tool_1c",
+      "name": "Vanessa Manager AI Tool 1C",
+      "type": "file",
+      "path": "/opt/1c-data/VA_AI_TOOL_1C",
+      "user": "",
+      "password": ""
+    }
+  ]
+}

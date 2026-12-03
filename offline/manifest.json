@@ -1,0 +1,106 @@
+{
+  "excludedPrefixes": [
+    "runtime/"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "2005b47022abf20735625d4f4b2ebfbef29d6602d56e05b1df8a2c61ded7da69",
+      "size": 1860
+    },
+    {
+      "path": "checksums/kilo-vscode-7.8.40-SHA256SUMS",
+      "sha256": "6da389e476fbe28b3e6b9d868db5fa63ea80cc60e8140f2d69dbb53b3c71237e",
+      "size": 1584
+    },
+    {
+      "path": "checksums/node-v24.23.0-SHASUMS256.txt",
+      "sha256": "bdaee3deee3888f38919f4cea42986c9a23310fd2c76382f7361ab79854f41b4",
+      "size": 3171
+    },
+    {
+      "path": "dependency-lock.json",
+      "sha256": "f3b64c3996a8a4c5f276dfdde00cf4091140ecfc47e091ad73deffb7abe8a648",
+      "size": 2042
+    },
+    {
+      "path": "install-windows.ps1",
+      "sha256": "f754f0c94a32a9955ba24b855baafa2cd1392be34512b90bc996daf1239ef607",
+      "size": 3934
+    },
+    {
+      "path": "node/node-v24.23.0-win-x64.zip",
+      "sha256": "7f8cb5585b380e593928948c25f94dedea987f5f5a8d51fbbf3b2a1511cc8772",
+      "size": 37837704
+    },
+    {
+      "path": "playwright/chromium-145.0.7632.6-win64.zip.part-00",
+      "sha256": "03006ddbdfc00bb14459de0c3047fbbd7cb01b1d011e0cfaf78605a45be6d245",
+      "size": 94371840
+    },
+    {
+      "path": "playwright/chromium-145.0.7632.6-win64.zip.part-01",
+      "sha256": "1cf4ec249b1a1aae57204f1c1ab74e76309e23a08166b6bda706ed587a1af1ba",
+      "size": 86824953
+    },
+    {
+      "path": "playwright/chromium-headless-shell-145.0.7632.6-win64.zip.part-00",
+      "sha256": "11c094335b7774f703ff28f1a2ab1c76998aaf088f853d35cc3d3ede4dcd3c72",
+      "size": 94371840
+    },
+    {
+      "path": "playwright/chromium-headless-shell-145.0.7632.6-win64.zip.part-01",
+      "sha256": "5a4d8a69c7ad7640ee06ca32871cdc5993ec377f8e620988a3d3f988f8594406",
+      "size": 19684799
+    },
+    {
+      "path": "playwright/ffmpeg-1011-win64.zip",
+      "sha256": "8d08827c019ad36e7b9d49d3648447d884534cb2acf200e71c715f6dd834cc50",
+      "size": 1411741
+    },
+    {
+      "path": "python/cpython-3.13.18+20261201-windows-x64.tar.gz",
+      "sha256": "f8d22ea1ca7274e0f48910911c0082b5b0562b1dd254d1aafa56887a2b4eee10",
+      "size": 48616498
+    },
+    {
+      "path": "vscode/bsl-language-server-win-1.0.7.zip.part-00",
+      "sha256": "10d09b691260352d0ef2fec9f9faa5492c335062b64b82e4038e2fc039a87f09",
+      "size": 94371840
+    },
+    {
+      "path": "vscode/bsl-language-server-win-1.0.7.zip.part-01",
+      "sha256": "d063dfa5834edc23e09bff489c04ffe8ce1c65c1d5f0948b294b5892f5c5472d",
+      "size": 73881245
+    },
+    {
+      "path": "vscode/kilo-vscode-win32-x64-7.8.40.vsix.part-00",
+      "sha256": "12982aa9dcfcd2e326263555717bd2fd9b99a2922830a7c5286f2488f72ad0e3",
+      "size": 94371840
+    },
+    {
+      "path": "vscode/kilo-vscode-win32-x64-7.8.40.vsix.part-01",
+      "sha256": "254b89135488eaaaee00b1e1a1683c111939fce86c5db9dd8285e60ab6b253e8",
+      "size": 58977289
+    },
+    {
+      "path": "wheelhouse/lxml-6.2.1-cp313-cp313-win_amd64.whl",
+      "sha256": "312dcab1b25318de631490c7ba849bf4fcaa93715a3f79ac1ef05c4f2835a368",
+      "size": 4063214
+    },
+    {
+      "path": "wheelhouse/pillow-13.0.0-cp313-cp313-win_amd64.whl",
+      "sha256": "9dda0788a9932776a75d8bcc020076edc308ce2508b51f6739a45e3158b3fc42",
+      "size": 7284777
+    },
+    {
+      "path": "wheelhouse/psutil-7.2.2-cp37-abi3-win_amd64.whl",
+      "sha256": "eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988",
+      "size": 137737
+    }
+  ],
+  "generatedFrom": "offline/dependency-lock.json",
+  "name": "windows-x64-offline-kit",
+  "platform": "windows-x64",
+  "schemaVersion": 1
+}

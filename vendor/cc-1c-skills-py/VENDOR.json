@@ -1,0 +1,4646 @@
+{
+  "files": [
+    {
+      "path": ".claude/skills/.gitignore",
+      "sha256": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+      "size": 13
+    },
+    {
+      "path": ".claude/skills/cf-edit/SKILL.md",
+      "sha256": "b6cceb11eb79aa3361ee4c1c87f4fc1b4c20bd6d250d927c94cf732cf63ca539",
+      "size": 3812
+    },
+    {
+      "path": ".claude/skills/cf-edit/reference.md",
+      "sha256": "682fcd2843a7217ae194cc620145c6378be163d145e1e7cadbf280c340b4d44e",
+      "size": 8186
+    },
+    {
+      "path": ".claude/skills/cf-edit/scripts/cf-edit.ps1",
+      "sha256": "2a7a1f6ade121dfcdb135865e3b10040c2ecfb4fb8afc72b2c7e2be3bb855070",
+      "size": 62847
+    },
+    {
+      "path": ".claude/skills/cf-edit/scripts/cf-edit.py",
+      "sha256": "e8ded6ba62d34a84e4989def123e1d15eae10f0ec711d80802c6bdb4afd4c13d",
+      "size": 63656
+    },
+    {
+      "path": ".claude/skills/cf-info/SKILL.md",
+      "sha256": "0f84174617c3ae8e7275722241671afe51a48adb23b8fa84adbece828251d8ea",
+      "size": 2310
+    },
+    {
+      "path": ".claude/skills/cf-info/scripts/cf-info.ps1",
+      "sha256": "5afaf08af99ae648700b26b3dbb9d7cf07427347ddbbf1aa2199a232e30fcc1c",
+      "size": 26072
+    },
+    {
+      "path": ".claude/skills/cf-info/scripts/cf-info.py",
+      "sha256": "0665d12ea6f757ee2931fa9e44781307bf3ec13373bde8dc294894be737da918",
+      "size": 27933
+    },
+    {
+      "path": ".claude/skills/cf-init/SKILL.md",
+      "sha256": "d86764a064f6d077fdf440328a93dca5aa2685b990e9483f09e1c8ca409a747d",
+      "size": 3515
+    },
+    {
+      "path": ".claude/skills/cf-init/scripts/cf-init.ps1",
+      "sha256": "52048b2e8d6f24028c0b56d7060b2116fd777e551d6e87825193441d129bbbcc",
+      "size": 20416
+    },
+    {
+      "path": ".claude/skills/cf-init/scripts/cf-init.py",
+      "sha256": "1ff56771b0d58a23c2c4c97a831feb8419804fb249b2139e5c31c2c732ef0dac",
+      "size": 21799
+    },
+    {
+      "path": ".claude/skills/cf-validate/SKILL.md",
+      "sha256": "f69670d1b39d5179150510d1a21d2b5804e4d7ba3e848fd956c663e59f72251e",
+      "size": 1541
+    },
+    {
+      "path": ".claude/skills/cf-validate/scripts/cf-validate.ps1",
+      "sha256": "9f42f9bf4f89badadf294abdfb7b42ce284a3e40d5d90330d46d6a0b6d7f8560",
+      "size": 24846
+    },
+    {
+      "path": ".claude/skills/cf-validate/scripts/cf-validate.py",
+      "sha256": "20a11da901a7da095722ccf7f14121858500589eb7682e4b6871ee466d1049cc",
+      "size": 29194
+    },
+    {
+      "path": ".claude/skills/cfe-borrow/SKILL.md",
+      "sha256": "c4f3c81a29933de4554501b5a222d2de92a574b7e9ca187d311a0b7c8597adf1",
+      "size": 8927
+    },
+    {
+      "path": ".claude/skills/cfe-borrow/scripts/cfe-borrow.ps1",
+      "sha256": "bfbefbfa85046c80ad720d38257c2cccac07c164765dbd6cbbfbb4f03360e274",
+      "size": 203509
+    },
+    {
+      "path": ".claude/skills/cfe-borrow/scripts/cfe-borrow.py",
+      "sha256": "60331513e787ea6ea539987c1082b7d92e7a56fad4702a5724018f9cb4fc6cb9",
+      "size": 213876
+    },
+    {
+      "path": ".claude/skills/cfe-diff/SKILL.md",
+      "sha256": "d4802dcbc25c0cf8e2c87181d1c8ceb244acb981e8e152ad00bd4751d60037c9",
+      "size": 2882
+    },
+    {
+      "path": ".claude/skills/cfe-diff/scripts/cfe-diff.ps1",
+      "sha256": "017617a668a670d670023edd18d0b4ecfd6fdd1a34b25202b998c945412604b5",
+      "size": 20417
+    },
+    {
+      "path": ".claude/skills/cfe-diff/scripts/cfe-diff.py",
+      "sha256": "8c7e1f8679ac50ead2516fd9eb66fccaf6fda49b211081e8ae8c61ef73465b4e",
+      "size": 26221
+    },
+    {
+      "path": ".claude/skills/cfe-init/SKILL.md",
+      "sha256": "0ab9d7b6cce35491c6b6a3a8f0a55d41fc6e6dec31cc727b658bc2a2c3d8bb98",
+      "size": 4052
+    },
+    {
+      "path": ".claude/skills/cfe-init/scripts/cfe-init.ps1",
+      "sha256": "c0c9b4d85e4d02e46412030c032cef2253be8d41142236c445e7b423465abec4",
+      "size": 15522
+    },
+    {
+      "path": ".claude/skills/cfe-init/scripts/cfe-init.py",
+      "sha256": "d8767af4d91440a021694103c09a6d7556bd7ca196fb969db4cd16c928bd6d59",
+      "size": 18490
+    },
+    {
+      "path": ".claude/skills/cfe-patch-method/SKILL.md",
+      "sha256": "20722b1c42f475be28879693b4b4b2ce15b7799d4e6a139cc88462c7654fc1a6",
+      "size": 12722
+    },
+    {
+      "path": ".claude/skills/cfe-patch-method/scripts/cfe-patch-method.ps1",
+      "sha256": "036c3e1f064fd5c74a0a07b4413b9ab5527bfe9b981b1b49675b543734eeee52",
+      "size": 66537
+    },
+    {
+      "path": ".claude/skills/cfe-patch-method/scripts/cfe-patch-method.py",
+      "sha256": "31ffa6d424e227a23a7055c91ab586c7448dceaf5a00a0019e612c0a62332731",
+      "size": 66796
+    },
+    {
+      "path": ".claude/skills/cfe-validate/SKILL.md",
+      "sha256": "02d0a540424fb88781d23722a914f6dd1ba127517ad127bf9deca622e8b9ffe5",
+      "size": 2854
+    },
+    {
+      "path": ".claude/skills/cfe-validate/scripts/cfe-validate.ps1",
+      "sha256": "a23728d10478319b5f0aee6e0df96485aadc399471413ac0adafa9f1ad6f6fae",
+      "size": 115542
+    },
+    {
+      "path": ".claude/skills/cfe-validate/scripts/cfe-validate.py",
+      "sha256": "e450e0db1c1a9a7e04cf24dddc4e21e436b2eb66ce3bcd54f5123bacd0e0934f",
+      "size": 129392
+    },
+    {
+      "path": ".claude/skills/db-cfe-admin/SKILL.md",
+      "sha256": "d7308a10c9049be36c4002a9f66ec370f60443cfe79fff47f5dc1984fd478cbc",
+      "size": 7559
+    },
+    {
+      "path": ".claude/skills/db-cfe-admin/scripts/db-cfe-admin.ps1",
+      "sha256": "fa04e9e0dbd86525fdafaaab900a0d854178c40e430d03a5044e1833d1fdf595",
+      "size": 47453
+    },
+    {
+      "path": ".claude/skills/db-cfe-admin/scripts/db-cfe-admin.py",
+      "sha256": "cbc34ac97d6dd167b3c91faacecb4aa3227bff9241d723802caa2f66a34a3af4",
+      "size": 47677
+    },
+    {
+      "path": ".claude/skills/db-create/SKILL.md",
+      "sha256": "7e7fbeb0c4d8e6c0a19fcac1236c49a9c54c0dd2aea473291d48fb001a8700bc",
+      "size": 3533
+    },
+    {
+      "path": ".claude/skills/db-create/scripts/db-create.ps1",
+      "sha256": "f93ddc870085d7178660402a728fda82bc63c11def223b0f521b7aa7125f267f",
+      "size": 23882
+    },
+    {
+      "path": ".claude/skills/db-create/scripts/db-create.py",
+      "sha256": "ffe835d50271a577b136d1da9e3281bd92e983ff4f15c74cffa69543f96d4f13",
+      "size": 26117
+    },
+    {
+      "path": ".claude/skills/db-dump-cf/SKILL.md",
+      "sha256": "960cf3b1a5bec0ce4529d6a0dc850a4f3367ba83d3b4a8e12bddccba6f8eac74",
+      "size": 3807
+    },
+    {
+      "path": ".claude/skills/db-dump-cf/scripts/db-dump-cf.ps1",
+      "sha256": "90e144a64d775fcc451a4c8de35e0d8ab3e3c0a2661942328f30dfb1dc17a576",
+      "size": 24502
+    },
+    {
+      "path": ".claude/skills/db-dump-cf/scripts/db-dump-cf.py",
+      "sha256": "68a33735c914a208b9c27f103100c6341677e91af0a95eff98992a34b3169985",
+      "size": 26551
+    },
+    {
+      "path": ".claude/skills/db-dump-dt/SKILL.md",
+      "sha256": "c93e313ba4a2960d6483691a4c3e73af73b8bd1b3bda4cfc7a97c19e9db16c48",
+      "size": 4202
+    },
+    {
+      "path": ".claude/skills/db-dump-dt/scripts/db-dump-dt.ps1",
+      "sha256": "ff4b87e8c0d5a6559c0dabfc2ac2c5ed836f93c367f524a93eae7d54d9c9a61c",
+      "size": 23650
+    },
+    {
+      "path": ".claude/skills/db-dump-dt/scripts/db-dump-dt.py",
+      "sha256": "ff0493235c3bee0cf52a5a95fb00bdbd030c6f397bf9251b4253fbd29e8df7f6",
+      "size": 26007
+    },
+    {
+      "path": ".claude/skills/db-dump-xml/SKILL.md",
+      "sha256": "014662da5cbd76a5f8647e87823267abb0f862c9196e6fecbbab7c102a353e2a",
+      "size": 6537
+    },
+    {
+      "path": ".claude/skills/db-dump-xml/scripts/db-dump-xml.ps1",
+      "sha256": "e0e25788a0f1dba05f02e72fcc6a4f81d0d78d2f99010775467a73bed310ce41",
+      "size": 38550
+    },
+    {
+      "path": ".claude/skills/db-dump-xml/scripts/db-dump-xml.py",
+      "sha256": "8a516f49ef90ae379019407b31756dc82f0bc9fee56259f8bacbaf9cfb62c968",
+      "size": 39292
+    },
+    {
+      "path": ".claude/skills/db-list/SKILL.md",
+      "sha256": "c3c989946b2948b215e43d1b0efdf0d4516b299a3f31ecd70abe99cd88610639",
+      "size": 12614
+    },
+    {
+      "path": ".claude/skills/db-load-cf/SKILL.md",
+      "sha256": "d66fec6795e01de022e717c39af12c6ff2e9f56d1157bf3fe61e81d80900b9b2",
+      "size": 4298
+    },
+    {
+      "path": ".claude/skills/db-load-cf/scripts/db-load-cf.ps1",
+      "sha256": "16527760f59eeda22eb7adf16cd4bcc439fa2afa8ff1087165bb324fefd8e86c",
+      "size": 30004
+    },
+    {
+      "path": ".claude/skills/db-load-cf/scripts/db-load-cf.py",
+      "sha256": "6e088c32cd162b52787fd4a827f132390e50302ae92855dbb645de1408e8a2c3",
+      "size": 32347
+    },
+    {
+      "path": ".claude/skills/db-load-dt/SKILL.md",
+      "sha256": "7e825fb188583cf62f9e2b6ed7373065e4523b7ef863c3a2d6e821d44602728f",
+      "size": 5705
+    },
+    {
+      "path": ".claude/skills/db-load-dt/scripts/db-load-dt.ps1",
+      "sha256": "27033b4bac28b4506448445f4b81d9e04997063bebd76d0b374273b3c9f22870",
+      "size": 24201
+    },
+    {
+      "path": ".claude/skills/db-load-dt/scripts/db-load-dt.py",
+      "sha256": "bb9b2ce7bde887d43ffffbcc59f4e663502b071a4fbec89f90e2db6a1d529ccb",
+      "size": 26782
+    },
+    {
+      "path": ".claude/skills/db-load-git/SKILL.md",
+      "sha256": "509b740be04410b934fce5c5c9cdcbd34b5f6b4af0d945e0f5e967334cb1abc0",
+      "size": 5851
+    },
+    {
+      "path": ".claude/skills/db-load-git/scripts/db-load-git.ps1",
+      "sha256": "e3f6d0605ee20efa4f52bb6c94f511ebc7686ea5e9c61497c3ce9432b7f2bc55",
+      "size": 53957
+    },
+    {
+      "path": ".claude/skills/db-load-git/scripts/db-load-git.py",
+      "sha256": "619285993e816065f24836800225641f5d7adf6df7514b79b9b80a3435a7f387",
+      "size": 56542
+    },
+    {
+      "path": ".claude/skills/db-load-xml/SKILL.md",
+      "sha256": "13df29b7621de6b3db1830c3d0aae6b49929073e28e34ea5a677d7d3dba7cdde",
+      "size": 6807
+    },
+    {
+      "path": ".claude/skills/db-load-xml/scripts/db-load-xml.ps1",
+      "sha256": "abcfef14188528cad6d80ae1532c243918157d29927b12fc187478f22ed03ae7",
+      "size": 47273
+    },
+    {
+      "path": ".claude/skills/db-load-xml/scripts/db-load-xml.py",
+      "sha256": "e5d1e8baa2376f1ad7aa3418718b2b1e1b58fe8efbaad8aeaa28dbd0aad29b82",
+      "size": 48659
+    },
+    {
+      "path": ".claude/skills/db-repo/SKILL.md",
+      "sha256": "37bd5f44d411c9ba0a28f5c6da949283d33517192c9e69a276587ff4025e16da",
+      "size": 14589
+    },
+    {
+      "path": ".claude/skills/db-repo/references/admin.md",
+      "sha256": "071be312de791a0588a5e1a2e040608b0f76490ef8e25eb29c3c1f4d91504f69",
+      "size": 2685
+    },
+    {
+      "path": ".claude/skills/db-repo/references/connect.md",
+      "sha256": "6c25dc4667a621148895400985a8f1da9fb19e0174354472a7737905b9c5398e",
+      "size": 2591
+    },
+    {
+      "path": ".claude/skills/db-repo/references/history.md",
+      "sha256": "567167331063e7b8487ff225394b16e578a4a85b727906c1519459035c03da70",
+      "size": 1553
+    },
+    {
+      "path": ".claude/skills/db-repo/references/service.md",
+      "sha256": "52cc61189dc5ffed8879e570b0556a7356cae5e90f02c42fbcce3f0bad3a2828",
+      "size": 1343
+    },
+    {
+      "path": ".claude/skills/db-repo/scripts/db-repo.ps1",
+      "sha256": "1172821db8a98b006e0647613129ea289b558724fae2a9a9b17526801abe83e3",
+      "size": 71461
+    },
+    {
+      "path": ".claude/skills/db-repo/scripts/db-repo.py",
+      "sha256": "feb8f2e1d5d64804042d285fb152b79e92b9931c320375d1011451bbad283963",
+      "size": 68143
+    },
+    {
+      "path": ".claude/skills/db-run/SKILL.md",
+      "sha256": "6aac6ecc199ebc868b449399d85a384ae5f0e7ffdf1efa5c5672f0aec5cab96a",
+      "size": 3923
+    },
+    {
+      "path": ".claude/skills/db-run/scripts/db-run.ps1",
+      "sha256": "e35942db44b966528c9685b8d8de4d490e0726b3d34c347b3577f5f9205c9b99",
+      "size": 19119
+    },
+    {
+      "path": ".claude/skills/db-run/scripts/db-run.py",
+      "sha256": "49b404d93f3854c3c72cab254be6bfdc054aa1983b1549b004eeeb5bd60dbe59",
+      "size": 18307
+    },
+    {
+      "path": ".claude/skills/db-update/SKILL.md",
+      "sha256": "fb68b9bd7e2ee540d37d32fbb6a744c3a06bb6ddc531a0bca860e3f7910d7000",
+      "size": 4611
+    },
+    {
+      "path": ".claude/skills/db-update/scripts/db-update.ps1",
+      "sha256": "89353099a613512404b385e21ba542ae4d53c367209891d56d489bfa4761046d",
+      "size": 37342
+    },
+    {
+      "path": ".claude/skills/db-update/scripts/db-update.py",
+      "sha256": "be386f7043a1f04734d652f7cd79139ad547ff96d0a3cbe1b4adbb075fe1457f",
+      "size": 38689
+    },
+    {
+      "path": ".claude/skills/epf-bsp-add-command/SKILL.md",
+      "sha256": "e65bbc9b5984b24a8df74dee56e9d4bf5808386bb8d6401b77cbceaf71d10026",
+      "size": 18485
+    },
+    {
+      "path": ".claude/skills/epf-bsp-init/SKILL.md",
+      "sha256": "6ae518901728b7a2c712dec70409acbd14d37745fd0e57e5c1b634c05dcd931b",
+      "size": 13158
+    },
+    {
+      "path": ".claude/skills/epf-build/SKILL.md",
+      "sha256": "1360c491b6457893966d12cf36086bc0f82e6dd38e834e3c3251b82525207a98",
+      "size": 6746
+    },
+    {
+      "path": ".claude/skills/epf-build/scripts/epf-build.ps1",
+      "sha256": "45909242f703f8e854ad1f2170cb20c79f4d697552dc1e5b2025787d5bab4264",
+      "size": 41113
+    },
+    {
+      "path": ".claude/skills/epf-build/scripts/epf-build.py",
+      "sha256": "b5c420ada07df39c7cf871155e10e4cdd26621b2ea91a7a2140dc06193a25e2a",
+      "size": 44452
+    },
+    {
+      "path": ".claude/skills/epf-build/scripts/stub-db-create.ps1",
+      "sha256": "9bbb1b18f60179a6f7d6bbc37a7a7c8a9bb42f0a9c759812c0200dba5e8d1243",
+      "size": 79570
+    },
+    {
+      "path": ".claude/skills/epf-build/scripts/stub-db-create.py",
+      "sha256": "2c71269033be67933d1e5b6e049d68895ea8ffadd7afd3e0cf4d8836150968f6",
+      "size": 82313
+    },
+    {
+      "path": ".claude/skills/epf-dump/SKILL.md",
+      "sha256": "4059f787b9401d5a2ebee2b3efed4c280a7b1d898a78c0d1fa19052b3523e856",
+      "size": 4598
+    },
+    {
+      "path": ".claude/skills/epf-dump/scripts/epf-dump.ps1",
+      "sha256": "efad9a4f89201a96938abd92cb0ecaec720e4122448cbcb2b39d6a5fba8ea255",
+      "size": 24898
+    },
+    {
+      "path": ".claude/skills/epf-dump/scripts/epf-dump.py",
+      "sha256": "625ba3cc875d0e1a9bbac0da02d2f788b40bd40793e5738b4c9e5298427ecb89",
+      "size": 27258
+    },
+    {
+      "path": ".claude/skills/epf-init/SKILL.md",
+      "sha256": "d9c5743c48ae5c99ab67f0c7657ba30cd44587cc86c8cd1a8af54de7a21f6447",
+      "size": 2613
+    },
+    {
+      "path": ".claude/skills/epf-init/scripts/init.ps1",
+      "sha256": "b546976c2f277e0e03b254c40faae3f5eadbc5d9ecbd5c290e0f684f399ba1db",
+      "size": 7833
+    },
+    {
+      "path": ".claude/skills/epf-init/scripts/init.py",
+      "sha256": "ad20b54dd0d5f450efa4e41d51aa1d6ab451a180d8014bd08aa916a3aada1ce4",
+      "size": 9506
+    },
+    {
+      "path": ".claude/skills/epf-validate/SKILL.md",
+      "sha256": "06e3fe304db9ed9d793e8b2957361e5413b52153402ffda46f86ae4d28fd918c",
+      "size": 1917
+    },
+    {
+      "path": ".claude/skills/epf-validate/scripts/epf-validate.ps1",
+      "sha256": "b76538388bc86412ffd79382e79a1e4f848d2d442433cbc08b453deaf56180bb",
+      "size": 30773
+    },
+    {
+      "path": ".claude/skills/epf-validate/scripts/epf-validate.py",
+      "sha256": "362de5285aec5eee16a50ae4ef943d9888636a2c07d702536fa89e34c4799b55",
+      "size": 34420
+    },
+    {
+      "path": ".claude/skills/erf-build/SKILL.md",
+      "sha256": "650f5ac12e2f761dd96f38c934d32e9679e7ad1a82011906773afe3628362822",
+      "size": 6741
+    },
+    {
+      "path": ".claude/skills/erf-dump/SKILL.md",
+      "sha256": "d069925383ef78bc5ce85412b15883d377e4e64033e908a3338a0b49e78c7c7e",
+      "size": 4618
+    },
+    {
+      "path": ".claude/skills/erf-init/SKILL.md",
+      "sha256": "fe5fa6716399afbd4888fd9dcf0e6a962922b76c1b6bb3acad50db50e5da519a",
+      "size": 2713
+    },
+    {
+      "path": ".claude/skills/erf-init/scripts/init.ps1",
+      "sha256": "5329900fd06f49206c49ad4ce87cedead0a51eb13ed2168c45084449330ca392",
+      "size": 10354
+    },
+    {
+      "path": ".claude/skills/erf-init/scripts/init.py",
+      "sha256": "aa58f1ffa3209fbcf94ce8f0087e478bd4d3ae5700ae530ee13bbd2f8343f446",
+      "size": 12232
+    },
+    {
+      "path": ".claude/skills/erf-validate/SKILL.md",
+      "sha256": "84de67e0b78748fc002b92d91088a53f33209e16272abd91776f108643964363",
+      "size": 2033
+    },
+    {
+      "path": ".claude/skills/form-add/SKILL.md",
+      "sha256": "3eeeefe8dfc7d4c58bd616eac55b4c129f7026d82102aa2c1399f1d633a2ce82",
+      "size": 5615
+    },
+    {
+      "path": ".claude/skills/form-add/scripts/form-add.ps1",
+      "sha256": "8126f718a409b299ace5a713e4cd76b28f318cd11a223dabc0f5c67afec6bf99",
+      "size": 54456
+    },
+    {
+      "path": ".claude/skills/form-add/scripts/form-add.py",
+      "sha256": "6bf95201ee5bc1e3273448f951e224e916baff8537d4672f9dd77aedbe3c1f36",
+      "size": 59849
+    },
+    {
+      "path": ".claude/skills/form-compile/SKILL.md",
+      "sha256": "4a21310b4a8083cbc89dcd65e80f2e62de0cfc53620c1c014ca823ead3a521b4",
+      "size": 24241
+    },
+    {
+      "path": ".claude/skills/form-compile/presets/README.md",
+      "sha256": "c43f12fca2877512bdd5c5e9f25bd4a92d5594392149e72454e8fb4f517f5c16",
+      "size": 6835
+    },
+    {
+      "path": ".claude/skills/form-compile/presets/erp-standard.json",
+      "sha256": "fc47c7372b369b44b0f808eb751281b9e17d85ecf8025d187efa0475757329f4",
+      "size": 1425
+    },
+    {
+      "path": ".claude/skills/form-compile/references/appearance.md",
+      "sha256": "0c561f599315264c0dd732bfa2e95f0f144154b5b5708d6ba13fae1c142ce2c7",
+      "size": 9063
+    },
+    {
+      "path": ".claude/skills/form-compile/references/attributes-advanced.md",
+      "sha256": "71a24eb4fb54b06c49ed7cdd927afb4af108fd76fdde17926bdeb61e8f51eeaa",
+      "size": 3551
+    },
+    {
+      "path": ".claude/skills/form-compile/references/buttons-commands.md",
+      "sha256": "47aeb39bb21540c24c2e1fd6c17e5e2621f33dff97332519f571ab775f91161d",
+      "size": 7355
+    },
+    {
+      "path": ".claude/skills/form-compile/references/charts.md",
+      "sha256": "783c745c85b36457a7d3ad009a3ec644e661e7d320f383ac162a8325e21ea16d",
+      "size": 10887
+    },
+    {
+      "path": ".claude/skills/form-compile/references/choice-params.md",
+      "sha256": "32c433a993af4dc8c6ea84bd02a11757e52bab5320f0182baa3218169d23d2e7",
+      "size": 4243
+    },
+    {
+      "path": ".claude/skills/form-compile/references/command-interface.md",
+      "sha256": "63647434a84c0e8e1e181111c1278555cef16d7eff94b18e2ba745f7a3031918",
+      "size": 4684
+    },
+    {
+      "path": ".claude/skills/form-compile/references/dynamic-list.md",
+      "sha256": "2430c0c231f403095d0983f296667e9a6be697c3af5383319bc6e4261d2075b0",
+      "size": 8729
+    },
+    {
+      "path": ".claude/skills/form-compile/references/form-properties.md",
+      "sha256": "76aa8448aca145e398548aa60a1d030e8d0896799c1377eaf3ef54c4944da4a6",
+      "size": 3770
+    },
+    {
+      "path": ".claude/skills/form-compile/references/groups-pages.md",
+      "sha256": "50df079634b02d2c830214c7e759563dbbb4cfe167fe4b229bb1e89d32a2334a",
+      "size": 5000
+    },
+    {
+      "path": ".claude/skills/form-compile/references/input-fields.md",
+      "sha256": "80409a71162383cb0c960dca88493da459acd9d5145a8bec543b61bdc29e5617",
+      "size": 7970
+    },
+    {
+      "path": ".claude/skills/form-compile/references/layout-advanced.md",
+      "sha256": "7e7e32c31b323d56805484e6c90518f5b5c75e5f58f988b1487ee5f28457a746",
+      "size": 2537
+    },
+    {
+      "path": ".claude/skills/form-compile/references/pictures.md",
+      "sha256": "0259f9839e0cca3efcddb700cc8de0a55093e4181b13780d054112fc5a346bb7",
+      "size": 2923
+    },
+    {
+      "path": ".claude/skills/form-compile/references/report-form.md",
+      "sha256": "02778f58dc220c7ada01931330b158c04a5bd56b7457a23f06f26f4a4ee3649a",
+      "size": 3936
+    },
+    {
+      "path": ".claude/skills/form-compile/references/roles-access.md",
+      "sha256": "45dc2793ac5790e64cc3f13ec6b038fcfe2877908edef77c25b2fa2a46468664",
+      "size": 3051
+    },
+    {
+      "path": ".claude/skills/form-compile/references/special-fields.md",
+      "sha256": "57df16a11dabb7b5e80b32b1b6cc672b42b3fbca9e974cc624a9605a8baf6345",
+      "size": 2294
+    },
+    {
+      "path": ".claude/skills/form-compile/references/spreadsheet.md",
+      "sha256": "56fe66cb7422e46b89f3ae02efcf1a6c096bf3873dd2a1c10c0f8919fb3e48c0",
+      "size": 1978
+    },
+    {
+      "path": ".claude/skills/form-compile/references/table-advanced.md",
+      "sha256": "d3e92342c2731a0e56b7f503f75e56769e4a7cdf8a68483329f78cb636112806",
+      "size": 8471
+    },
+    {
+      "path": ".claude/skills/form-compile/references/tooltips-text.md",
+      "sha256": "4780aeada31236ff5842eb49afe956b10a19c35e59e24fbd613cdacb963de363",
+      "size": 3002
+    },
+    {
+      "path": ".claude/skills/form-compile/references/type-system-advanced.md",
+      "sha256": "e73bb1ac7fa0368b7e07be66cf77fc91e1bc88214d7d2730a5d915bef79e8ad3",
+      "size": 5498
+    },
+    {
+      "path": ".claude/skills/form-compile/scripts/form-compile.ps1",
+      "sha256": "121fa910271658bb00d338f73558686f5a1da30c81cd2991ec1698940af1c690",
+      "size": 430161
+    },
+    {
+      "path": ".claude/skills/form-compile/scripts/form-compile.py",
+      "sha256": "9e9aed089ae037936eafaca671c84f92f59499c33e40de90849ca6c9aa991e20",
+      "size": 439517
+    },
+    {
+      "path": ".claude/skills/form-decompile/SKILL.md",
+      "sha256": "f33ad69235f921ebe5923c7f51c50cc1d9d8ccfd7f2d18b9aff6bfbf7ab03425",
+      "size": 3275
+    },
+    {
+      "path": ".claude/skills/form-decompile/scripts/form-decompile.ps1",
+      "sha256": "1022c31246b2cc6be7762cf0bae7193fc00146596704ec3098e6d5fea2c05c24",
+      "size": 172052
+    },
+    {
+      "path": ".claude/skills/form-decompile/scripts/form-decompile.py",
+      "sha256": "52a92caf13182891393b84b1151ca17a1ed20fd5300c2ff8e2cc20517e38afb3",
+      "size": 154848
+    },
+    {
+      "path": ".claude/skills/form-edit/SKILL.md",
+      "sha256": "41794132d3dec475b91857bd9d51b4fe6dc0e6964716962528ddfcd727ce47bf",
+      "size": 16481
+    },
+    {
+      "path": ".claude/skills/form-edit/references/appearance.md",
+      "sha256": "0c561f599315264c0dd732bfa2e95f0f144154b5b5708d6ba13fae1c142ce2c7",
+      "size": 9063
+    },
+    {
+      "path": ".claude/skills/form-edit/references/attributes-advanced.md",
+      "sha256": "71a24eb4fb54b06c49ed7cdd927afb4af108fd76fdde17926bdeb61e8f51eeaa",
+      "size": 3551
+    },
+    {
+      "path": ".claude/skills/form-edit/references/buttons-commands.md",
+      "sha256": "47aeb39bb21540c24c2e1fd6c17e5e2621f33dff97332519f571ab775f91161d",
+      "size": 7355
+    },
+    {
+      "path": ".claude/skills/form-edit/references/charts.md",
+      "sha256": "783c745c85b36457a7d3ad009a3ec644e661e7d320f383ac162a8325e21ea16d",
+      "size": 10887
+    },
+    {
+      "path": ".claude/skills/form-edit/references/choice-params.md",
+      "sha256": "32c433a993af4dc8c6ea84bd02a11757e52bab5320f0182baa3218169d23d2e7",
+      "size": 4243
+    },
+    {
+      "path": ".claude/skills/form-edit/references/command-interface.md",
+      "sha256": "63647434a84c0e8e1e181111c1278555cef16d7eff94b18e2ba745f7a3031918",
+      "size": 4684
+    },
+    {
+      "path": ".claude/skills/form-edit/references/dynamic-list.md",
+      "sha256": "2430c0c231f403095d0983f296667e9a6be697c3af5383319bc6e4261d2075b0",
+      "size": 8729
+    },
+    {
+      "path": ".claude/skills/form-edit/references/form-properties.md",
+      "sha256": "76aa8448aca145e398548aa60a1d030e8d0896799c1377eaf3ef54c4944da4a6",
+      "size": 3770
+    },
+    {
+      "path": ".claude/skills/form-edit/references/groups-pages.md",
+      "sha256": "50df079634b02d2c830214c7e759563dbbb4cfe167fe4b229bb1e89d32a2334a",
+      "size": 5000
+    },
+    {
+      "path": ".claude/skills/form-edit/references/input-fields.md",
+      "sha256": "80409a71162383cb0c960dca88493da459acd9d5145a8bec543b61bdc29e5617",
+      "size": 7970
+    },
+    {
+      "path": ".claude/skills/form-edit/references/layout-advanced.md",
+      "sha256": "7e7e32c31b323d56805484e6c90518f5b5c75e5f58f988b1487ee5f28457a746",
+      "size": 2537
+    },
+    {
+      "path": ".claude/skills/form-edit/references/pictures.md",
+      "sha256": "0259f9839e0cca3efcddb700cc8de0a55093e4181b13780d054112fc5a346bb7",
+      "size": 2923
+    },
+    {
+      "path": ".claude/skills/form-edit/references/report-form.md",
+      "sha256": "02778f58dc220c7ada01931330b158c04a5bd56b7457a23f06f26f4a4ee3649a",
+      "size": 3936
+    },
+    {
+      "path": ".claude/skills/form-edit/references/roles-access.md",
+      "sha256": "45dc2793ac5790e64cc3f13ec6b038fcfe2877908edef77c25b2fa2a46468664",
+      "size": 3051
+    },
+    {
+      "path": ".claude/skills/form-edit/references/special-fields.md",
+      "sha256": "57df16a11dabb7b5e80b32b1b6cc672b42b3fbca9e974cc624a9605a8baf6345",
+      "size": 2294
+    },
+    {
+      "path": ".claude/skills/form-edit/references/spreadsheet.md",
+      "sha256": "56fe66cb7422e46b89f3ae02efcf1a6c096bf3873dd2a1c10c0f8919fb3e48c0",
+      "size": 1978
+    },
+    {
+      "path": ".claude/skills/form-edit/references/table-advanced.md",
+      "sha256": "d3e92342c2731a0e56b7f503f75e56769e4a7cdf8a68483329f78cb636112806",
+      "size": 8471
+    },
+    {
+      "path": ".claude/skills/form-edit/references/tooltips-text.md",
+      "sha256": "4780aeada31236ff5842eb49afe956b10a19c35e59e24fbd613cdacb963de363",
+      "size": 3002
+    },
+    {
+      "path": ".claude/skills/form-edit/references/type-system-advanced.md",
+      "sha256": "e73bb1ac7fa0368b7e07be66cf77fc91e1bc88214d7d2730a5d915bef79e8ad3",
+      "size": 5498
+    },
+    {
+      "path": ".claude/skills/form-edit/scripts/form-edit.ps1",
+      "sha256": "70937ed5cc17aaa3fcc86c1713067d9de3a0529e9731a6a9e661716173c504ac",
+      "size": 431338
+    },
+    {
+      "path": ".claude/skills/form-edit/scripts/form-edit.py",
+      "sha256": "04a60fdd56cce5872d58cd39b8f6c04dec41aa706f29ce1522be7490d2c1959b",
+      "size": 456090
+    },
+    {
+      "path": ".claude/skills/form-info/SKILL.md",
+      "sha256": "246cfab9e53d8c32478657589132f424adfb380bce2264e84a1668d2cc64d531",
+      "size": 2004
+    },
+    {
+      "path": ".claude/skills/form-info/scripts/form-info.ps1",
+      "sha256": "ad9d6881bf4d6c57c04f17cd76802d2d332afa575117c8d1e87cd7e608ac4727",
+      "size": 26577
+    },
+    {
+      "path": ".claude/skills/form-info/scripts/form-info.py",
+      "sha256": "45c75e136087c9f97099ed8dc1ae3bf512ff85d45ef7da2ae3f47a0cfddc2eb5",
+      "size": 32006
+    },
+    {
+      "path": ".claude/skills/form-patterns/SKILL.md",
+      "sha256": "621ce47632f77a92cb098054bb7a51fc196824a1776c1fdb9b71a43ac761fe4e",
+      "size": 12748
+    },
+    {
+      "path": ".claude/skills/form-remove/SKILL.md",
+      "sha256": "b29d2959f3723af85436f9938b4d627f91c756292ecdb5a2db38a73bb522682f",
+      "size": 1827
+    },
+    {
+      "path": ".claude/skills/form-remove/scripts/remove-form.ps1",
+      "sha256": "5c0bcc3fc41902eca339a3d32a8462cf53408622c45ba28e331069182a818800",
+      "size": 11729
+    },
+    {
+      "path": ".claude/skills/form-remove/scripts/remove-form.py",
+      "sha256": "824479dc0dbe3d55cdf35ea7f6171886b28ab8be98919609bed6adb5bff01b2c",
+      "size": 13816
+    },
+    {
+      "path": ".claude/skills/form-validate/SKILL.md",
+      "sha256": "56c79f2b1c6b294efdce46f0574df899c7a2267faa247aec030ebfb1685ae9fb",
+      "size": 1430
+    },
+    {
+      "path": ".claude/skills/form-validate/scripts/form-validate.ps1",
+      "sha256": "f5d66f2cdaa818bf0c5d661a6885e9dba7cd23a362ec702414915a751fc2b021",
+      "size": 97896
+    },
+    {
+      "path": ".claude/skills/form-validate/scripts/form-validate.py",
+      "sha256": "b66a48ad67de7273a26d52b9ffbca026de89c3faa707023f4e56b70d2747f4df",
+      "size": 107774
+    },
+    {
+      "path": ".claude/skills/help-add/SKILL.md",
+      "sha256": "9a37b0aca6dcd7537eb46fab1307a2d025fddbeabc266f1c55fcaba68af0e834",
+      "size": 2309
+    },
+    {
+      "path": ".claude/skills/help-add/scripts/add-help.ps1",
+      "sha256": "04b8d382c6ed19e8713e6e2e73a435e00bfd83cc84cf1d542e4575698af4e25b",
+      "size": 19320
+    },
+    {
+      "path": ".claude/skills/help-add/scripts/add-help.py",
+      "sha256": "edc4bea6c97ac1abe829b92cc191419e96caee427efcce25986164c632d1542d",
+      "size": 22527
+    },
+    {
+      "path": ".claude/skills/img-grid/SKILL.md",
+      "sha256": "29ed421c80e4aec8d7a96800b1b6329fd3c584a6981ce7d469028d3f65aaa74c",
+      "size": 3975
+    },
+    {
+      "path": ".claude/skills/img-grid/scripts/overlay-grid.py",
+      "sha256": "baa90000f8f28ad9e78f8c3e9f7bd1ed41baf41c5884ba41ff48fa2a65b3a519",
+      "size": 5446
+    },
+    {
+      "path": ".claude/skills/interface-edit/SKILL.md",
+      "sha256": "0e9c9c29c4f62e3e9698420bc30011a38a595e7362c060dad7130f857b153987",
+      "size": 2959
+    },
+    {
+      "path": ".claude/skills/interface-edit/scripts/interface-edit.ps1",
+      "sha256": "8dd4b158d3a9a30f0c49c3e905942dc2731bc85b49389e30b9f5849cc0324c39",
+      "size": 36432
+    },
+    {
+      "path": ".claude/skills/interface-edit/scripts/interface-edit.py",
+      "sha256": "1a27aaddde0e25bd463de77c4860232ed9439df522afc8505e0dc5970ae1c712",
+      "size": 39494
+    },
+    {
+      "path": ".claude/skills/interface-validate/SKILL.md",
+      "sha256": "d5544ad353aabc922f5d37b5d89dbf95e22d52ca81f7b61602a6965d5b3583f6",
+      "size": 1555
+    },
+    {
+      "path": ".claude/skills/interface-validate/scripts/interface-validate.ps1",
+      "sha256": "76795dbb7c2e50d81dd8354c3e18ed990f940671b05883526762da4475b87ebd",
+      "size": 17469
+    },
+    {
+      "path": ".claude/skills/interface-validate/scripts/interface-validate.py",
+      "sha256": "094110db52b745c498ab1d074be48c1ef0c8a9224804494d68374d2143a648ff",
+      "size": 20505
+    },
+    {
+      "path": ".claude/skills/meta-compile/SKILL.md",
+      "sha256": "7905fd495c2faa5569a32d14ecb1a609fe8d6ec92df2fc363436faae9eba5686",
+      "size": 7760
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/attributes.md",
+      "sha256": "242780aa3d37387c1ca215a63e77fc178f4e16729d88390fb089d349d77a1ee0",
+      "size": 8736
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/blocks.md",
+      "sha256": "bad87d86e1753198f6ef78a6f6f231cd8dbeb95feae69a80c926549d67e0b781",
+      "size": 6935
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/catalog.md",
+      "sha256": "292147ff60d42f11cc8e64f23591dacfe49e24324e3df618eea958ef91275c89",
+      "size": 4350
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/charts.md",
+      "sha256": "2f35fbe9dd6bc8a0c2dc2cbe9b71a0e851870cf4d7aad326b4ac34a4a8c06f15",
+      "size": 6610
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/code.md",
+      "sha256": "4c90d823b8e182e4444f1b506092ec34987004b9414da07223333ec08efd57ac",
+      "size": 3130
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/document.md",
+      "sha256": "30ecfd7d8341af866896cd6e50aad3d59399e7fd34cf67de46718090bc1c79e5",
+      "size": 4605
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/exchangeplan.md",
+      "sha256": "4455df64c7d1285f604a24e31796015971880cc54d691881723563b9067a9ef8",
+      "size": 2544
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/external-data-source.md",
+      "sha256": "5e4495cc7571c4e7f7951ea9cc0ab3a47a73e69e8c7dac20aed694b92c726863",
+      "size": 9021
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/other-types.md",
+      "sha256": "7bee66a951a0243b7b8578751bd701138954865363611d2cb456efffbe41e872",
+      "size": 6212
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/process.md",
+      "sha256": "09106cb9831ff6a48ed5645e1af0c9f900faf939edebfae9193966897497238d",
+      "size": 3020
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/registers.md",
+      "sha256": "a1dca8c2eed872af1f188da46a15ffa13a23a66c220a91d7872ef083d95f3dfa",
+      "size": 4508
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/report-dataprocessor.md",
+      "sha256": "95b98663a468ee4b38b028124172670f0efc09152a7b493dc79f5cf66e293175",
+      "size": 2998
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/simple.md",
+      "sha256": "6050f4e42467c752f7bbcaf8a28f761ad44be316f916eccb86b722e3b524e381",
+      "size": 1611
+    },
+    {
+      "path": ".claude/skills/meta-compile/reference/web.md",
+      "sha256": "c68c49be29f7126c05324f02201a6d94ec095ae053f945d19d2685e86cf7962c",
+      "size": 4210
+    },
+    {
+      "path": ".claude/skills/meta-compile/scripts/meta-compile.ps1",
+      "sha256": "cd948ebe5c4b99ec72ae7311591f48b4008005977fc586dc0b7f5cc4ac9a0c8f",
+      "size": 356791
+    },
+    {
+      "path": ".claude/skills/meta-compile/scripts/meta-compile.py",
+      "sha256": "5c40b5c658fb2cb16c98c028800d7a84442e0dcb60f732fb55572d1f39e883c4",
+      "size": 353534
+    },
+    {
+      "path": ".claude/skills/meta-decompile/SKILL.md",
+      "sha256": "4aba0c528138d95dc6020e307a1fffb2a90018a7255f49a0640b49c6a56eaec4",
+      "size": 4800
+    },
+    {
+      "path": ".claude/skills/meta-decompile/scripts/meta-decompile.ps1",
+      "sha256": "42c2a25bcd1dee4db07fe3ffac78422e04d3104122ed00f0c1dc3fc7d2323c21",
+      "size": 117628
+    },
+    {
+      "path": ".claude/skills/meta-decompile/scripts/meta-decompile.py",
+      "sha256": "2cc3eaf2fb2b1655fdaf676e19d4d4fa1bc288216618b9376a83447d31664bd7",
+      "size": 113517
+    },
+    {
+      "path": ".claude/skills/meta-edit/SKILL.md",
+      "sha256": "c75f61de70383e218f203ed3e0305b40be4d8c6a9e7a0f63810154d7205189ad",
+      "size": 5869
+    },
+    {
+      "path": ".claude/skills/meta-edit/reference/attributes.md",
+      "sha256": "c76f7213eb97069d8a42f7560a04b63fc5e35b914e46aca4524123873a4f7035",
+      "size": 5291
+    },
+    {
+      "path": ".claude/skills/meta-edit/reference/external-data-source.md",
+      "sha256": "82107914f10d2839bd9af23f473a9d4614717aa243dc4bc352ab85d5c5851cd5",
+      "size": 2753
+    },
+    {
+      "path": ".claude/skills/meta-edit/reference/json-dsl.md",
+      "sha256": "9fb166d97bf9171634346c7729b38154c6524c9a7803fb38791db09e01740741",
+      "size": 5194
+    },
+    {
+      "path": ".claude/skills/meta-edit/reference/other-children.md",
+      "sha256": "6cc1a7560537ebe02bc43286add1ec987743a71099a88dac96d03e97a7504b60",
+      "size": 999
+    },
+    {
+      "path": ".claude/skills/meta-edit/reference/predefined.md",
+      "sha256": "53632ce9f7d6aeb1229e3229feab344674ed5ae7b3d3bec0abfdce0e0fd6201d",
+      "size": 1109
+    },
+    {
+      "path": ".claude/skills/meta-edit/reference/properties.md",
+      "sha256": "11c69f4a40cf59d5ff531aa26d58017d3ba47e3e460b4ca2d036106ccb57b286",
+      "size": 4232
+    },
+    {
+      "path": ".claude/skills/meta-edit/reference/tabular-sections.md",
+      "sha256": "ce1f3ada74ab5ebd5b8b7b485e4b527966649fb0579b678318fe29a7b8901d26",
+      "size": 2478
+    },
+    {
+      "path": ".claude/skills/meta-edit/scripts/meta-edit.ps1",
+      "sha256": "a00226d34f64ea0055e513670f40cb21a5e9c39f28d2c05e25d5b71e6feecad6",
+      "size": 205283
+    },
+    {
+      "path": ".claude/skills/meta-edit/scripts/meta-edit.py",
+      "sha256": "890c8bba7bc6a1c3f7e57fd184f9235e0da6f9b69951239767cad6b306fccaae",
+      "size": 209561
+    },
+    {
+      "path": ".claude/skills/meta-info/SKILL.md",
+      "sha256": "77042097ff2699b8cc2bb359de222f144f1fd7852f9d9a6d8c95d77ad6093bb8",
+      "size": 5373
+    },
+    {
+      "path": ".claude/skills/meta-info/scripts/meta-info.ps1",
+      "sha256": "7ca179021cad602bbf326a483229d56e4c0a8ad9733137bd10049ee75eec815a",
+      "size": 81605
+    },
+    {
+      "path": ".claude/skills/meta-info/scripts/meta-info.py",
+      "sha256": "b50780e32f2301b2c9922077b58f0efcfaf0b77b0278e6ea666d0078be50acf4",
+      "size": 89488
+    },
+    {
+      "path": ".claude/skills/meta-remove/SKILL.md",
+      "sha256": "4f8e56ac5b839159bf85bef0a4b62a0d285d2868a53d87cb387ae29ade003afc",
+      "size": 3356
+    },
+    {
+      "path": ".claude/skills/meta-remove/scripts/meta-remove.ps1",
+      "sha256": "f166d98b0c94c35715b49ca31269d38d7bbd3fb29e5c0af57320362ef8c99569",
+      "size": 36558
+    },
+    {
+      "path": ".claude/skills/meta-remove/scripts/meta-remove.py",
+      "sha256": "3b46bc6d344fa8e635a3c6eb67e7bc223009c1123c4be0b6cea573600ce9c107",
+      "size": 37960
+    },
+    {
+      "path": ".claude/skills/meta-validate/SKILL.md",
+      "sha256": "ade2ca8f3785e4e4b351ed5223f508c19f5e9b8fbd062e6bc4762d46ed0180c5",
+      "size": 1588
+    },
+    {
+      "path": ".claude/skills/meta-validate/scripts/meta-validate.ps1",
+      "sha256": "c981b2621e37ff7e6174a72a5c09752c239e4bc4a0edb91bdbfb9f4f7210a658",
+      "size": 120770
+    },
+    {
+      "path": ".claude/skills/meta-validate/scripts/meta-validate.py",
+      "sha256": "10eec35fb1252e39519d7d9f1de9183b69ec52a711b2362bfd6f412f075ff787",
+      "size": 129427
+    },
+    {
+      "path": ".claude/skills/mxl-compile/SKILL.md",
+      "sha256": "0591684d9100de7723790de80f1935e282ffe0e4f8ec6091a56e3192a4db89ab",
+      "size": 13196
+    },
+    {
+      "path": ".claude/skills/mxl-compile/reference/drawings.md",
+      "sha256": "fdcb3556e3b1cd1473c18634697646821cac4ec86210612c4f77dbc5b29f3a01",
+      "size": 5178
+    },
+    {
+      "path": ".claude/skills/mxl-compile/reference/groups.md",
+      "sha256": "05f1c361907a7186e7bf02bd63735fbda08cb5bd88981b478a62ea3a598c6b23",
+      "size": 1377
+    },
+    {
+      "path": ".claude/skills/mxl-compile/reference/input-cells.md",
+      "sha256": "a3a7de9555c7d7c7a3d41753378fb022de9dca9ebd0e2e36d80415b3a0517e60",
+      "size": 3265
+    },
+    {
+      "path": ".claude/skills/mxl-compile/reference/layout.md",
+      "sha256": "c32c58d24e9ef336e43f10c4ea7909ac43f4e6e4161baee87ab8a08e688618a0",
+      "size": 4957
+    },
+    {
+      "path": ".claude/skills/mxl-compile/reference/notes.md",
+      "sha256": "9f1a10ddf943a3f1ee069b63b28f45dd98f54645b89b9e6774eabdeae295907c",
+      "size": 1977
+    },
+    {
+      "path": ".claude/skills/mxl-compile/reference/print.md",
+      "sha256": "32f38446e91fd92cd570f213606175b7be682c4941d90e1ae732729f5dc0e023",
+      "size": 3313
+    },
+    {
+      "path": ".claude/skills/mxl-compile/reference/style-properties.md",
+      "sha256": "3131417c813dcd6d33916081476cbecaff9b96915d9f1b82efd1f1a91f68c34c",
+      "size": 4977
+    },
+    {
+      "path": ".claude/skills/mxl-compile/scripts/mxl-compile.ps1",
+      "sha256": "f7699bc90688b739a1d023ea9619aa2a9535950cc6370a266fd4d89c3997d6a6",
+      "size": 132489
+    },
+    {
+      "path": ".claude/skills/mxl-compile/scripts/mxl-compile.py",
+      "sha256": "8dd848b3586732a92e974a1cd21ccc3b4a93be566f654722db79abddb0314cda",
+      "size": 142594
+    },
+    {
+      "path": ".claude/skills/mxl-decompile/SKILL.md",
+      "sha256": "706b007b0e86822c4a1749c8bfb50904cd1e26c33280f610a54bd74e23249812",
+      "size": 4362
+    },
+    {
+      "path": ".claude/skills/mxl-decompile/scripts/mxl-decompile.ps1",
+      "sha256": "68ec25cb0a6cfb3a945c4b619a5955918aa636bed25dc1686fe29e83fc609cbc",
+      "size": 82191
+    },
+    {
+      "path": ".claude/skills/mxl-decompile/scripts/mxl-decompile.py",
+      "sha256": "5d955c52d2d06a333b0bf2060d7fdf58f81963d272b9a12442a2fe4e1ee28678",
+      "size": 84533
+    },
+    {
+      "path": ".claude/skills/mxl-info/SKILL.md",
+      "sha256": "ffb22fef1bb8d73675f83aceb77da746aa1f095d353804e131db1ce4b07ab2fb",
+      "size": 7272
+    },
+    {
+      "path": ".claude/skills/mxl-info/scripts/mxl-info.ps1",
+      "sha256": "6e838250e8339434e777a34743d990e81b6ac53bdfb05d5769fe5580856b7af6",
+      "size": 20606
+    },
+    {
+      "path": ".claude/skills/mxl-info/scripts/mxl-info.py",
+      "sha256": "d795211af5bb3767e38643eb33c0b36bdadc9ef03493c38892b2e92217cde8a3",
+      "size": 23581
+    },
+    {
+      "path": ".claude/skills/mxl-validate/SKILL.md",
+      "sha256": "ef1db33617c16b9a0227eb1ab2f8bf418cedd8087b5e7ee907ee12c8c73657ca",
+      "size": 1588
+    },
+    {
+      "path": ".claude/skills/mxl-validate/scripts/mxl-validate.ps1",
+      "sha256": "6e0b768f3e35ec0bb3123119d89f0032a6500df56ff2a97de0e0ea46822d387f",
+      "size": 23841
+    },
+    {
+      "path": ".claude/skills/mxl-validate/scripts/mxl-validate.py",
+      "sha256": "452d7154a47fe5e0f3cc52908998c7ccf665b6ae934b730f1af3f8160b951c23",
+      "size": 28392
+    },
+    {
+      "path": ".claude/skills/role-compile/SKILL.md",
+      "sha256": "6d3e6eb0dbd4abc0d9759259b9859abd104b68c7ae9b987386ffda587dc33b5b",
+      "size": 6931
+    },
+    {
+      "path": ".claude/skills/role-compile/dsl-reference.md",
+      "sha256": "a9dc03b78f6e1bd9929e9bb95e7bbe3ddf0aeafd91d178928c91b8140ff49a8f",
+      "size": 11522
+    },
+    {
+      "path": ".claude/skills/role-compile/scripts/role-compile.ps1",
+      "sha256": "9a6b34bda3da75e8d7617897f70254ca88b3885ca6f93224f3977af5a2d6cd3d",
+      "size": 96924
+    },
+    {
+      "path": ".claude/skills/role-compile/scripts/role-compile.py",
+      "sha256": "6086f6dc0d502a841b394ee63d16b5b75a11a269a1759bf8fb62a269e4a1d1fd",
+      "size": 101678
+    },
+    {
+      "path": ".claude/skills/role-edit/SKILL.md",
+      "sha256": "761da9000f3bbbeedc0a9adae4e4bbfd7b19fe21a528bc69e135bbdbde082f37",
+      "size": 7831
+    },
+    {
+      "path": ".claude/skills/role-edit/scripts/role-edit.ps1",
+      "sha256": "9d6a287e559612ec8f35a5fbccdbb78e69f1170250be3fc6b4fd5f0ddaa2a55d",
+      "size": 118437
+    },
+    {
+      "path": ".claude/skills/role-edit/scripts/role-edit.py",
+      "sha256": "301a935e850496d0b381605e90b81ad028f7214bcfe16d64a08a343fe4f070b1",
+      "size": 119060
+    },
+    {
+      "path": ".claude/skills/role-info/SKILL.md",
+      "sha256": "05d14a1594c36a287b7e357b305f69b4d08cde2cceeb04bb5aaecc4bf11513fe",
+      "size": 2124
+    },
+    {
+      "path": ".claude/skills/role-info/scripts/role-info.ps1",
+      "sha256": "2db95b3636784ccb6d609ebac56e904148e77b7b9fca9033492abca6b47b8ebc",
+      "size": 10639
+    },
+    {
+      "path": ".claude/skills/role-info/scripts/role-info.py",
+      "sha256": "819954f760fb473702ad750191f95e749aeeaa701950338f238c25b58667679e",
+      "size": 12570
+    },
+    {
+      "path": ".claude/skills/role-validate/SKILL.md",
+      "sha256": "1695b9c0888ceac008c8b09c38fb0465336420ffcbac63cf6e1e752642bcc183",
+      "size": 2754
+    },
+    {
+      "path": ".claude/skills/role-validate/scripts/role-validate.ps1",
+      "sha256": "a04f3d763ea691af6d327ba48acd9bb1d31caf314ed4efc1e4b0193f12da8021",
+      "size": 29271
+    },
+    {
+      "path": ".claude/skills/role-validate/scripts/role-validate.py",
+      "sha256": "dbf0f7f02caa7fa1efd58121b336bf83289431bcc8dffc8df3c4fce8be83dc6b",
+      "size": 33491
+    },
+    {
+      "path": ".claude/skills/skd-compile/SKILL.md",
+      "sha256": "a4cb5c0624f3d5a6e71cb49791e860ff13487e0e3d4b9e3d325be6053110b95e",
+      "size": 23173
+    },
+    {
+      "path": ".claude/skills/skd-compile/examples/skd-styles.json",
+      "sha256": "22749790d05cac5b82b12df642e2359fe412b9e2d016101c0df4f8c075bc74be",
+      "size": 628
+    },
+    {
+      "path": ".claude/skills/skd-compile/scripts/skd-compile.ps1",
+      "sha256": "17cc8d1e436fe17e12f4cada766798515f8669c1c2cb87815f43f65aba85bf27",
+      "size": 179692
+    },
+    {
+      "path": ".claude/skills/skd-compile/scripts/skd-compile.py",
+      "sha256": "079dd8db2d6f95405fc6c1654daa64a454181360c0106ffc51b0aa0e7db53fa1",
+      "size": 191468
+    },
+    {
+      "path": ".claude/skills/skd-decompile/SKILL.md",
+      "sha256": "a3df232a794bd4bd742f69d49ea0c0b032d742b0c08709b503c3e7d668b17007",
+      "size": 4724
+    },
+    {
+      "path": ".claude/skills/skd-decompile/scripts/skd-decompile.ps1",
+      "sha256": "7e6decd57bf490360e5be57bf41c3dab2712b9effff02f246f2a44d79bb741cb",
+      "size": 150027
+    },
+    {
+      "path": ".claude/skills/skd-decompile/scripts/skd-decompile.py",
+      "sha256": "e32303b0b4aef171ae7e221710b1111a60aefbff1a95cc6bb426a73feb566323",
+      "size": 140120
+    },
+    {
+      "path": ".claude/skills/skd-edit/SKILL.md",
+      "sha256": "73253dbe3033673b15d03f3e3757a927471061c000f362169fc85a3074dd83c4",
+      "size": 23288
+    },
+    {
+      "path": ".claude/skills/skd-edit/scripts/skd-edit.ps1",
+      "sha256": "4bd9f8a8728fcf0d60fdd7d58bf0b1fcf8030ebb92a5aba46a781f55016fa5f9",
+      "size": 161363
+    },
+    {
+      "path": ".claude/skills/skd-edit/scripts/skd-edit.py",
+      "sha256": "629815d9df6dd8be15d508ee6c041eb2637ff7b9b606259b1015448505c60689",
+      "size": 167326
+    },
+    {
+      "path": ".claude/skills/skd-info/SKILL.md",
+      "sha256": "bc53993e751bdcfc5e34a8f5f7d97695a6dfb9c2bf34cb269ee425b7cda7aa8c",
+      "size": 5309
+    },
+    {
+      "path": ".claude/skills/skd-info/scripts/skd-info.ps1",
+      "sha256": "08e0a2fe15fac506e1a301a95c74013bb7a7c003424555006f48f421f8070a1b",
+      "size": 66673
+    },
+    {
+      "path": ".claude/skills/skd-info/scripts/skd-info.py",
+      "sha256": "52ddfe7a302381e46b897afea44f5669ba26067bf6a4ee9f8a29b066f1f028b5",
+      "size": 81301
+    },
+    {
+      "path": ".claude/skills/skd-validate/SKILL.md",
+      "sha256": "3dad08fac1c2366060b6e504da2ffeb71d0aef6110c284928ae23d7dd47dcd51",
+      "size": 3309
+    },
+    {
+      "path": ".claude/skills/skd-validate/scripts/skd-validate.ps1",
+      "sha256": "9afef3075ad60d86cdf4524a7787c7e948475cf145a32a8f02a1b80c7bf6c86d",
+      "size": 52072
+    },
+    {
+      "path": ".claude/skills/skd-validate/scripts/skd-validate.py",
+      "sha256": "c43b279dd7294b1082adfb90a5be2d6575601fc7a2351163e1d841e45193a2d1",
+      "size": 55810
+    },
+    {
+      "path": ".claude/skills/subsystem-compile/SKILL.md",
+      "sha256": "b2bec4ee0566fb49f75b67e6c5cb247d13ef2c5bf519c4a83fede94d47b8c2ff",
+      "size": 2358
+    },
+    {
+      "path": ".claude/skills/subsystem-compile/scripts/subsystem-compile.ps1",
+      "sha256": "6160fed96df02290941f9ecce3e51826ef5e57d789a56dd92bbbc9fb647146c2",
+      "size": 39722
+    },
+    {
+      "path": ".claude/skills/subsystem-compile/scripts/subsystem-compile.py",
+      "sha256": "154d0aa1c44bbce1656da3a564c049be18511d470211e34ff2f1a91c4baaeca0",
+      "size": 42844
+    },
+    {
+      "path": ".claude/skills/subsystem-edit/SKILL.md",
+      "sha256": "83bd7ab3ae4041a5db9406cb862938df44870f0249271ec3d3e610b0f8e9f90f",
+      "size": 2867
+    },
+    {
+      "path": ".claude/skills/subsystem-edit/scripts/subsystem-edit.ps1",
+      "sha256": "5ac0ef4ff8ea5afb4550cd925154adcf18724874a2cbd8a0058f830f1a95c51e",
+      "size": 38592
+    },
+    {
+      "path": ".claude/skills/subsystem-edit/scripts/subsystem-edit.py",
+      "sha256": "3465f6e05cb9d11ab0e685a66c99ccb28a6396230481973ace10de2a7d6f5612",
+      "size": 44767
+    },
+    {
+      "path": ".claude/skills/subsystem-info/SKILL.md",
+      "sha256": "a441792f0a9108136a87da514b7d6bcbaed3577152507d7c77114f32e778b7f0",
+      "size": 3153
+    },
+    {
+      "path": ".claude/skills/subsystem-info/scripts/subsystem-info.ps1",
+      "sha256": "c9b990892861f03dba1c974a905951e19b3b5a9fd81b311727846f631a395ae3",
+      "size": 21204
+    },
+    {
+      "path": ".claude/skills/subsystem-info/scripts/subsystem-info.py",
+      "sha256": "4383d81ad21d68a57ff4daff1cd63eccf9a1fb06b7cbb71752fdf348fa92f0f7",
+      "size": 25309
+    },
+    {
+      "path": ".claude/skills/subsystem-validate/SKILL.md",
+      "sha256": "b9d8fb78051e5bf4221278c61c537b0005896c25f564f626c4f519c315cc5d20",
+      "size": 1469
+    },
+    {
+      "path": ".claude/skills/subsystem-validate/scripts/subsystem-validate.ps1",
+      "sha256": "420984f7b330a5e8bdf2ea62b1e7b596d83ec0fa559596a973840979534f8c8d",
+      "size": 16540
+    },
+    {
+      "path": ".claude/skills/subsystem-validate/scripts/subsystem-validate.py",
+      "sha256": "74882f3d3b5ed947eb62b13c87bfaae7dec9a4f112bf5240f5ac82364dd459d2",
+      "size": 20190
+    },
+    {
+      "path": ".claude/skills/support-edit/SKILL.md",
+      "sha256": "c9f0b547935925f55aa919904c04e9e916974bc3cb296b8ad341e399be2275db",
+      "size": 3515
+    },
+    {
+      "path": ".claude/skills/support-edit/scripts/support-edit.ps1",
+      "sha256": "535589113e6040d26952f2f071e35aeea462332612f70cfc828bf3254df689cd",
+      "size": 6059
+    },
+    {
+      "path": ".claude/skills/support-edit/scripts/support-edit.py",
+      "sha256": "a41b8b6add176be8d25043c56c9d7c465683578050183e7ab74a3d5c1b772d4a",
+      "size": 7063
+    },
+    {
+      "path": ".claude/skills/template-add/SKILL.md",
+      "sha256": "514c40a193647cc02123fa22194fae1a27e93590a672ea66b47fb640d42c501c",
+      "size": 6098
+    },
+    {
+      "path": ".claude/skills/template-add/scripts/add-template.ps1",
+      "sha256": "f65824a0fb50e65e5b1496a82c90e254bad778c86443bd453e431d615d28d3e4",
+      "size": 38630
+    },
+    {
+      "path": ".claude/skills/template-add/scripts/add-template.py",
+      "sha256": "db9b0dcfdf0350f59f993c3c6cb9dd85a7c5f018a3c752291d588102efbed47d",
+      "size": 44481
+    },
+    {
+      "path": ".claude/skills/template-remove/SKILL.md",
+      "sha256": "b849bb5198f10facc50a988af7a70afd924602615e86ec3cbc67d850719fafd1",
+      "size": 1780
+    },
+    {
+      "path": ".claude/skills/template-remove/scripts/remove-template.ps1",
+      "sha256": "1090d5060ca2738d80e6f61d251c0366b23c601899ceaea23126d9921c97a3e9",
+      "size": 4875
+    },
+    {
+      "path": ".claude/skills/template-remove/scripts/remove-template.py",
+      "sha256": "26b82e18b8890ee9e5506dcbfeaa461b0a5f7bee7d8d5fe52c8928f290aa6764",
+      "size": 7138
+    },
+    {
+      "path": ".claude/skills/v8-xsd-fetch/SKILL.md",
+      "sha256": "350bd334cc5448ad13e8f56d15fc11bc8d9860a05f955c33ca12b32576e5cef3",
+      "size": 2214
+    },
+    {
+      "path": ".claude/skills/v8-xsd-fetch/scripts/v8-xsd-fetch.ps1",
+      "sha256": "583466895477d07d366fcce855b6c1b46435897046ab688f472b7a4d51b7c0f1",
+      "size": 8201
+    },
+    {
+      "path": ".claude/skills/v8-xsd-fetch/scripts/v8-xsd-fetch.py",
+      "sha256": "da0d596cdba22382af724e4a365fb90ecf0e2ef100ea7e6dddbca874224bb033",
+      "size": 9942
+    },
+    {
+      "path": ".claude/skills/v8-xsd-fetch/templates/README.md",
+      "sha256": "962d1d0078f99e296186af12673831f55ea2463aa98548495449eaf6cdf80156",
+      "size": 2133
+    },
+    {
+      "path": ".claude/skills/web-info/SKILL.md",
+      "sha256": "528aa5d0073c49aeb04e6ef82d8c8b05adfa1b907502c5ef8860b6b417190f45",
+      "size": 4136
+    },
+    {
+      "path": ".claude/skills/web-info/scripts/web-info.ps1",
+      "sha256": "7d7f3a7f98d40c26efecb7916f775b87e0ed11716484ed1344e099cf33b7aca2",
+      "size": 8526
+    },
+    {
+      "path": ".claude/skills/web-info/scripts/web-info.py",
+      "sha256": "a6626c95397cde3ab7132f7c1c4971869a05b2c1b174128abdb26c7508b74f52",
+      "size": 9656
+    },
+    {
+      "path": ".claude/skills/web-publish/SKILL.md",
+      "sha256": "76d487fa114c17405d7e8c92ba03e74dc35aa334b1d61ff0ae527be9e3dc81fb",
+      "size": 6376
+    },
+    {
+      "path": ".claude/skills/web-publish/scripts/web-publish.ps1",
+      "sha256": "0f70e212cc256b3e28bafd57c61e1a00366eebec126ca900f1aed66cdeefc917",
+      "size": 19268
+    },
+    {
+      "path": ".claude/skills/web-publish/scripts/web-publish.py",
+      "sha256": "cb4073c34c42682f845dcec2193d8035dea6757e3a482d5da3f968df6b9fa362",
+      "size": 22888
+    },
+    {
+      "path": ".claude/skills/web-stop/SKILL.md",
+      "sha256": "90227fd22b85ddbe77e61b689cfb0b7bb4b6c737ef0378e6cc78a0e8b8e8d7e8",
+      "size": 1761
+    },
+    {
+      "path": ".claude/skills/web-stop/scripts/web-stop.ps1",
+      "sha256": "8a00ad56565c39b19c6a6e7c5af508e7a3e9d467cd4ff960f1f95f6b659be7e1",
+      "size": 3121
+    },
+    {
+      "path": ".claude/skills/web-stop/scripts/web-stop.py",
+      "sha256": "1bf3379a823d1fe1dc1058abcf9cc455dee7a4edfc88869771b336317becc73a",
+      "size": 5283
+    },
+    {
+      "path": ".claude/skills/web-test/.gitignore",
+      "sha256": "3100d1f31a98bef14018fff3c2f129dd2407955ffa1a83e190cc71f39d750b0c",
+      "size": 56
+    },
+    {
+      "path": ".claude/skills/web-test/SKILL.md",
+      "sha256": "287a84c417d0780bd719befefea16dbcf495dc1a9aa0fa34f64ee315c8f56497",
+      "size": 35046
+    },
+    {
+      "path": ".claude/skills/web-test/error-shot.png",
+      "sha256": "cc7525002f341a53312e184b6b52a91775e9948010b939259dce2a1d4a15ab4d",
+      "size": 139797
+    },
+    {
+      "path": ".claude/skills/web-test/recording.md",
+      "sha256": "5682b9ecc2c7b6b72cbb1860b0f4377299a2f4ca68fe1094f055538d4de8fa8d",
+      "size": 15172
+    },
+    {
+      "path": ".claude/skills/web-test/regress.md",
+      "sha256": "570eadee1938d8475029175f721af665e2a81472862eb2e8b805b04f8ecd4a41",
+      "size": 23991
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/browser.mjs",
+      "sha256": "ea7c56b5bdc1770a8172535b67d0321d0b3218080cda5491c2448e7ddb6b485d",
+      "size": 3460
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/commands/exec.mjs",
+      "sha256": "695639ac901d04f98c5843cd5480d274bd0091d371bd53fb7390501384b4696f",
+      "size": 1359
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/commands/run.mjs",
+      "sha256": "9060dcdb0595575471fd6f47308d43288e378c7fc824ac4bdfa2fcbd427069bf",
+      "size": 1078
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/commands/shot.mjs",
+      "sha256": "d5ea3c28aea4d36bc148d8db14aa53f6207afd5b6c1f03d8f6e0560bc123e483",
+      "size": 638
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/commands/start.mjs",
+      "sha256": "fe4cd4d4430fc82d42c1b3c0c865fa715ea76e561153afa2ae9468b986280af3",
+      "size": 1340
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/commands/status.mjs",
+      "sha256": "50903396c5408fe3c685c6351442025827d6777dd23bd55d278b556d8878a866",
+      "size": 1360
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/commands/stop.mjs",
+      "sha256": "55d8e8739158b92ec55122f768fe4b9b4f3d212dfa9a9338434b2e9c04862e1c",
+      "size": 555
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/commands/test.mjs",
+      "sha256": "d40e79abfdb799110df624b5baf835a6bc208abd00c61a6a4ca935747c28223a",
+      "size": 43348
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/exec-context.mjs",
+      "sha256": "5e34dba848d3d0a075920b8aa514a79aa95f57ddbf157f7c504a06f21276e893",
+      "size": 5925
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/server.mjs",
+      "sha256": "1c2c88b5176f4d33e4fac1648f557bc185f6948982810a5dc28396f3a2ee50ea",
+      "size": 1296
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/session.mjs",
+      "sha256": "3ed53222b46e22082e104505ee234a308f22a78ca3a2141347437d4ac1cb5b05",
+      "size": 724
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/test-runner/assertions.mjs",
+      "sha256": "e355d834dd31f511691d41291e40a860a826893aefd789b75145af5defb8173b",
+      "size": 3607
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/test-runner/context-pool.mjs",
+      "sha256": "a4bec4668365390eecb79164b80fc9e09f5631dd9a740332f63707d94fc3a63f",
+      "size": 3759
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/test-runner/discover.mjs",
+      "sha256": "0ae72679d1d0eeec29918098626028fff1f612b6229d679e65c2d29fb291646d",
+      "size": 4272
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/test-runner/reporters.mjs",
+      "sha256": "8bb350c9384ac3118549bcbd32be147d6d16f991c0416dece4498ffb7f3d3e17",
+      "size": 4684
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/test-runner/severity.mjs",
+      "sha256": "f5a696065d9c080c53e3bee37553b9840655686c07ef3c061be93500011acb1c",
+      "size": 2636
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/test-runner/suite-root.mjs",
+      "sha256": "a40bb712b603c4250e28588d69aa79af411f3dae71664523edd68420676e659c",
+      "size": 2553
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/cli/util.mjs",
+      "sha256": "dba825550bcbd18f16598270cc06fcbaff6fb054ba3e3d598f36aa2a683fbd8d",
+      "size": 5217
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom/_shared.mjs",
+      "sha256": "fe73ec4c2ec7ea01f0ca6a6b110455275b940c6e754f5abeb7f0378c6e18c8d3",
+      "size": 44638
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom/edd.mjs",
+      "sha256": "e681023f306997fc67314d4128c7cf623dd6eb212c0e92fdbabbf29ddbfb190b",
+      "size": 4259
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom/edit-state.mjs",
+      "sha256": "a8c1083527a6854c3b187a3755b1d213afa6a8a55e2850c04349c430c63d95cf",
+      "size": 2040
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom/errors-stack.mjs",
+      "sha256": "a9fc2db8f58420f85946a64eb9317f3980cefd4b966832d031155835ef4e9e36",
+      "size": 2681
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom/errors.mjs",
+      "sha256": "414e46792ba9fa9b2a8f43d3ab1a15e1d6c5a127fd3416b2f8548093360ed6fc",
+      "size": 6563
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom/filter.mjs",
+      "sha256": "a346e7ddc6960800b1a1ff885f2b3a2085486a526a454e190616362281f29f79",
+      "size": 8255
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom/form-state.mjs",
+      "sha256": "29b07d9eb552b7b3164bf86ec5c3cc82c51311a94beb52318015b1739fbbe94b",
+      "size": 2957
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom/forms.mjs",
+      "sha256": "c70b7c870b7a0936c1a106e1a3e1a16e66e5df08041067d60b3744838bddb7de",
+      "size": 39285
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom/grid-edit.mjs",
+      "sha256": "70142a82d09588e66bc28d0cdeb97427333c84a150b3c3227b8241b39ec3ec87",
+      "size": 14013
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom/grid.mjs",
+      "sha256": "f9c7e3dea88cbc14e2cb1f3a170b62df0c1f99b3e7a38c0d795c169a2280ed36",
+      "size": 37191
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom/nav.mjs",
+      "sha256": "c0889c93bff586eaf4526dee5c5fcbeb7627f29bf0a304f4b4372380e1566165",
+      "size": 4002
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom/row-state.mjs",
+      "sha256": "928b6f40066afd3950589cf267761284661e54d6cd463c4c9f7a30307f7db60e",
+      "size": 7522
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom/submenu.mjs",
+      "sha256": "af3fd06e204fb21c51695c183f1b3aeaa61119ebd1d6ac3285508539a4d462fa",
+      "size": 7890
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/dom.mjs",
+      "sha256": "f31dfc02a89ec482adc61bd22e0e6541a5524aea7ebc79f8846b953f1057d648",
+      "size": 2533
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/core/click.mjs",
+      "sha256": "56227aaffc1166597b3f17a2bc2c6aac739eadff3d3e63ab8438d9e6f9edb222",
+      "size": 6629
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/core/clipboard.mjs",
+      "sha256": "54f4bd4fffdd688c74bafe8f8489d6ce844a712bc45fdb8a78173062d1598a58",
+      "size": 3719
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/core/deadline.mjs",
+      "sha256": "9ba3d7124c8fd4f9210fa9c9f740432178f0a86c683db80583d0af80335eef90",
+      "size": 2062
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/core/errors.mjs",
+      "sha256": "270aa8b70a1b11352a356a9979ae19f04a8b955d713d59217fd383887312a0a5",
+      "size": 12664
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/core/fsutil.mjs",
+      "sha256": "9e237f5134767f7eba5b3e2988493b6f320228f38b3be57f14415dfb5f0829c0",
+      "size": 6721
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/core/helpers.mjs",
+      "sha256": "96d335b6a639bd8aee2de75770f6a89e2efb1581fdd96f964659300edf8cde87",
+      "size": 6497
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/core/scroll-horiz.mjs",
+      "sha256": "1b4a6543213bfc292f8328401f608f9800124a026d4e0d8fa1946c15a79b84fb",
+      "size": 2093
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/core/session.mjs",
+      "sha256": "dc983d8ac806856b29f6f463dc2f564b24bdb39856c15af5189f05187313fb26",
+      "size": 33888
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/core/state.mjs",
+      "sha256": "24c816a2aee4139d1c0a10ac837703309ed80f4917429ec14aa2420a61b20bd8",
+      "size": 7167
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/core/wait.mjs",
+      "sha256": "102bb336b90f77c4e85cf7a4139f8a9a5965f5b7cb28850d609bba138d5bb9d0",
+      "size": 5482
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/forms/click-form.mjs",
+      "sha256": "3730c86365698e3d802dae7fbd47b82925aba2703c732c93eb181013f6b5a307",
+      "size": 5861
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/forms/click-group.mjs",
+      "sha256": "0bd555f4e0d6a9fe5e9a7621944ad9432d49851316e69e3109f6ec6942e96a45",
+      "size": 3632
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/forms/click-popup.mjs",
+      "sha256": "dbb4f1debafd27c746198111c965a20381e82d02d75bfaee3949860a735c722a",
+      "size": 4429
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/forms/close.mjs",
+      "sha256": "c11dc0b6eacc5b3edbab6edfb1e217e2a1e12b6cacaedd44fffd11893d452f1c",
+      "size": 5311
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/forms/fill.mjs",
+      "sha256": "0d81ef44027e13f600bc6d5afd511c7d5d7ff99210788698d04a5c1f3c3a4d04",
+      "size": 8117
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/forms/select-value.mjs",
+      "sha256": "678940074efa33d3a90414b7824129d2336b3878e53b4e2960cb5b20b11a8535",
+      "size": 55330
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/forms/state.mjs",
+      "sha256": "ae9615987fe1dac6b88d97343fb253c83a4ca7460d1d91a44b0df59e358469e6",
+      "size": 1464
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/nav/navigation.mjs",
+      "sha256": "cbe73bf0de26d1d6ebab194cf5baabef7c2e2b71f7aab24f8f4d2caf53c1e899",
+      "size": 10681
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/recording/captions.mjs",
+      "sha256": "0ee3207624604aed4e6dde4caf6ce81ea0b3514e85f7afda327f981bdf5b1b26",
+      "size": 12067
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/recording/capture.mjs",
+      "sha256": "5b9f8be04167448bddd4385684f87fd73b4f2859980442fe73859d8ec38accad",
+      "size": 8813
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/recording/highlight.mjs",
+      "sha256": "c549baa9ba269fb8604d111fe2a16886d253abceeb3006fdb50b58e9fa12ff60",
+      "size": 16062
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/recording/narration.mjs",
+      "sha256": "e00c366034c5d50005c218c38f7cb75c085422659591266aef5daa463885a6ad",
+      "size": 8461
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/recording/tts.mjs",
+      "sha256": "57d4ab93317db8aef69d44c7afdb23b57db67d93477f94dcff22bacf545b6731",
+      "size": 6948
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/spreadsheet/spreadsheet.mjs",
+      "sha256": "5a166105f43781edcda44c7e43a7f2254600e1f9462740951fba884e48ca37cf",
+      "size": 22521
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/table/click-cell.mjs",
+      "sha256": "ca785ae0ea5615f76dfdcb0dede230f418263a0c940b87d82220ede090ebbe70",
+      "size": 11051
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/table/click-row.mjs",
+      "sha256": "81562ab09f3ea93a76cd0683ecbbdb78c06e4a8c318e2faa051be950835b2563",
+      "size": 4446
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/table/filter.mjs",
+      "sha256": "66de3489901d420b1697a7583d6f79927b4d02dba50f03a042b05adad70349e0",
+      "size": 11064
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/table/grid-toggle.mjs",
+      "sha256": "6843e0a160767ceb7814f8bd5d3650c3ec0d9de0e7c9f9863787de0a15176e6e",
+      "size": 2938
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/table/grid.mjs",
+      "sha256": "b3777ce4ac4c7e015ead88c3b437423fe787514b398606f6a21b14deba3f144c",
+      "size": 4249
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/engine/table/row-fill.mjs",
+      "sha256": "771954d9e31b8729e6af49192cd1f60709a8f6a2cad0d9e122c48b89afa2af3e",
+      "size": 45514
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/.bin/playwright",
+      "sha256": "5e79302a6aad7d835d92d5ae6b4244c91cf61b28e94d7917279090e6c231f7a1",
+      "size": 698
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/.bin/playwright-core",
+      "sha256": "a0ef30b76aa5d64d49b74f454a15cb5fdb063149f3cc4758446941b724851f38",
+      "size": 713
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/.package-lock.json",
+      "sha256": "7f5656358814c3e88dcf063475c70baa20ac7863ebda63fce54719c3cafb19e3",
+      "size": 1080
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/LICENSE",
+      "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+      "size": 11601
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/NOTICE",
+      "sha256": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d",
+      "size": 254
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/README.md",
+      "sha256": "f699095e95d7f38dd8e6827233281f7190cd51d3bbcdac7ce3025b7213f0769b",
+      "size": 8124
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/ThirdPartyNotices.txt",
+      "sha256": "18941cd3a3ec2b1a1620de589f4cafeff4135a74cab18c79a0008eadfcb3ddcd",
+      "size": 262774
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/cli.js",
+      "sha256": "5e79302a6aad7d835d92d5ae6b4244c91cf61b28e94d7917279090e6c231f7a1",
+      "size": 698
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/index.d.ts",
+      "sha256": "b07f64ff6ec710998a62b07377fbda0ab4c313ba1f0055bfe9faa22cffedd47c",
+      "size": 636
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/index.js",
+      "sha256": "4e98f65f0a9d9bcab8cffc0c5cfdd87fd3f5b0be74fc494ff166a466b204cd44",
+      "size": 648
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/index.mjs",
+      "sha256": "a0f5715ea22354f922791a9c53dc012d5d5c067ff9cc4cd35ffb7cd272071a9f",
+      "size": 704
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/jsx-runtime.js",
+      "sha256": "2fefb7ec3a42dcf1cea35ca7e3eb107507c4d80821b1d6abf6cfc9bca36498f0",
+      "size": 942
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/jsx-runtime.mjs",
+      "sha256": "a6ae8df3a36f154f433b01fe1592170500f5fbe7798f6dacdfea5b492f31d1a6",
+      "size": 764
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/agents/agentParser.js",
+      "sha256": "dc6d10ed4fe562d412b5e0ebf61ed0a2cddf0621c0a42ac9384ed949b85c3bef",
+      "size": 3501
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/agents/copilot-setup-steps.yml",
+      "sha256": "57f0fa74a9cc9e5abdf46846167d6e7d5a5aa274399cb5896616530db7b85da1",
+      "size": 646
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/agents/generateAgents.js",
+      "sha256": "d497a764adbe1953c0c755d37266d359efefa3394d21f5487db27e318f1143aa",
+      "size": 14301
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/agents/playwright-test-coverage.prompt.md",
+      "sha256": "8e8a32e98c7069c8af29a088a91999c81dafbeb09a144b143ebe888b48b94355",
+      "size": 1294
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/agents/playwright-test-generate.prompt.md",
+      "sha256": "6031c3eacf1e55d527a0397066b64d134d9f925fd7286bcc78646e714611da10",
+      "size": 175
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/agents/playwright-test-generator.agent.md",
+      "sha256": "0a61b313ff2573198fc89c7ab5b7e7db1c557193a470104ac90b2d6a0332be80",
+      "size": 3336
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/agents/playwright-test-heal.prompt.md",
+      "sha256": "19f2bea9648ddac89b90b40a3f87b50c276d416677f8bb2fbcdac894cdb6946b",
+      "size": 105
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/agents/playwright-test-healer.agent.md",
+      "sha256": "d986bf509c43315abf305679822097adea3f5add0478c5e6ea0189e992896848",
+      "size": 2847
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/agents/playwright-test-plan.prompt.md",
+      "sha256": "6ce2c51b356b4e89ac1e3c2b8b3ff0a390c7b518c1d4d24f019f9eb179cd6669",
+      "size": 196
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/agents/playwright-test-planner.agent.md",
+      "sha256": "cd76956e549efb978227992e137b14cb123dc2a08e936dcc42b322228f3897b4",
+      "size": 2757
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/config.js",
+      "sha256": "50e911dae86336ba33c5c83a4c63486049205f29fffa09e8c1446d437dd235b4",
+      "size": 13777
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/configLoader.js",
+      "sha256": "5008b4596bbaf0d18cee9ca546690ee8b062999024c643b1241634de0e6dcdac",
+      "size": 16819
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/esmLoaderHost.js",
+      "sha256": "e863288813564cc1d4ccb186dcc9225b272b8211c3e077f75e0d1d5d935cec43",
+      "size": 4240
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/expectBundle.js",
+      "sha256": "3d768c33e09242a01cccb8415c7fa7a6537b1bd16db8cfc6a55e0ec5d5bb80fc",
+      "size": 1096
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/expectBundleImpl.js",
+      "sha256": "19f55e9574dc01b4718547b89f20e71cc54882c5d610139c383fbeb44f4cf8d1",
+      "size": 254330
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/fixtures.js",
+      "sha256": "b0bb8f17fbdc7fdc6baf2c9baec65acbbd5f5f5204425d337d0e74bf3717d19f",
+      "size": 12524
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/globals.js",
+      "sha256": "f5922eb1fb6051900157492eb9c218e62d07378eed135bca4b2f173ed1184d1c",
+      "size": 1935
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/ipc.js",
+      "sha256": "a269d9593ed064a6470d1a1be87734dfae7a26d5cc47b950d295889c071f7cf4",
+      "size": 2527
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/poolBuilder.js",
+      "sha256": "440b997cac3377ef819accc3f1232d67a8b13cb6690e22ca508feaec80ef7d42",
+      "size": 3234
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/process.js",
+      "sha256": "683f2e676ae1cfc2d25a2990492cf535ba32c4087d6f67db17436438a7979ec9",
+      "size": 4561
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/suiteUtils.js",
+      "sha256": "f8e143ee92b2fb16994349ae1ab1cdaf97408fc2e1b35f6d884307c8dadac8c5",
+      "size": 6820
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/test.js",
+      "sha256": "62cc89af2853b9c3828f2a1d365b3e5e05aa76c55ac57d0849a4a2ff9cd10886",
+      "size": 8896
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/testLoader.js",
+      "sha256": "c4354ad0c4bc5a7f0edf1e6867a3b656deea6be8d034edcc363f5affadf9b70a",
+      "size": 4045
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/testType.js",
+      "sha256": "e94541fa5ec3b75e59f5d268142706a77ea63a18e30b794b043e5529e9409e44",
+      "size": 13797
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/common/validators.js",
+      "sha256": "3cdc187db102ee0d3de84be49d30fc0489ee073f1f5108df55ab6ed2ed5dc239",
+      "size": 2529
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/fsWatcher.js",
+      "sha256": "e34e4e7258c9f84a049cad166be425f4790072526e7752b4d9b305e1556cfbfe",
+      "size": 2527
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/index.js",
+      "sha256": "674b6f22b0a2be1dc726ce98026f1cb7bbb2fa1848a2577b02d09ea0c3b6d177",
+      "size": 31981
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/internalsForTest.js",
+      "sha256": "5fecf6833d085bdc9c2f7069f9b04329dc5a7efe1536a33063187ede22b4aadd",
+      "size": 2052
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/isomorphic/events.js",
+      "sha256": "8b7a735555e2b4f91ddda540c639ff96fc36236405d6460c73b569a84d28bccb",
+      "size": 2392
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/isomorphic/folders.js",
+      "sha256": "63f1a6c0b087d9d6b6459dda086e8bcd82a6025a23ba6971abe60a0d03094bc5",
+      "size": 1162
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/isomorphic/stringInternPool.js",
+      "sha256": "f81ce1b0f97aa43b8803a4c352966a063b6612bb52f548c0d55990a52f70bb38",
+      "size": 2079
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/isomorphic/teleReceiver.js",
+      "sha256": "106576fa4d7319f01a093f39886c3df85a7df4c05422d628595ac0d38ff5a4b4",
+      "size": 16148
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/isomorphic/teleSuiteUpdater.js",
+      "sha256": "8d706abcf3564442ff6bf3f4d46d5417f28fb84ff026616f9e7b294f925ae6dc",
+      "size": 5275
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/isomorphic/testServerConnection.js",
+      "sha256": "f220e23e1d8322782b301129a3190ce7ce93e0aa556d96a2baf3350f62cf494c",
+      "size": 7606
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/isomorphic/testServerInterface.js",
+      "sha256": "4e005b7e54ef7ce9030b764a81aa755cd38e5eb9d5ed434d225cb5aaaff31c23",
+      "size": 769
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/isomorphic/testTree.js",
+      "sha256": "17b8f20b2a58a150e536990d2a9c7811036ffe0bd5c6ad517e8b5d15bfdd1040",
+      "size": 11608
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/isomorphic/types.d.js",
+      "sha256": "8f641402c16f437444d5720953fd76e6b533dc4d704412ce84a33ec2c8ec8ddc",
+      "size": 745
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/loader/loaderMain.js",
+      "sha256": "1997b460f690dfce183c3a8ccbe17547a4a6b3a9db554dcd3852d515736917fe",
+      "size": 2397
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/matchers/expect.js",
+      "sha256": "ead37c04d2ecf35e1be21e0cb88280fb031c072442a2c3a18d4a75adce7a9e6f",
+      "size": 12887
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/matchers/matcherHint.js",
+      "sha256": "fe7cdcdc4a67c6276ef8f19cf7d756dee1f600431b8c2b43aeec3caba26807f7",
+      "size": 1698
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/matchers/matchers.js",
+      "sha256": "707fcaf9bda762ab7fdd8c588307b9c07c50f2fee8389f96e61d1cdaee82adc7",
+      "size": 19250
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/matchers/toBeTruthy.js",
+      "sha256": "d7d4b5a9c4a635dd5767d63bfad596e624acf882d2fa68a7ce47d28726ab5a99",
+      "size": 2398
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/matchers/toEqual.js",
+      "sha256": "bccbddb4792bb8728e1edb667b2ec925d51db3af3c35d21bf9f4f169e842a5ae",
+      "size": 3104
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/matchers/toHaveURL.js",
+      "sha256": "49b747bca041369bffe558e5dd751179808d7aac08b5167776d87e87e73301b2",
+      "size": 3555
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/matchers/toMatchAriaSnapshot.js",
+      "sha256": "3cc8043f1d826cefdcbda76d6c1ee52ba3b52752bcc0be37bb140aed6c8f5830",
+      "size": 7022
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/matchers/toMatchSnapshot.js",
+      "sha256": "eeed15ef535b8cd8e68f8efd56f1d5bc57cd231fb9d9fe97b4cd93a5231aac73",
+      "size": 17372
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/matchers/toMatchText.js",
+      "sha256": "4f34a0d3bdfe0e82c92fbd456814b52ef907b2d33cd92f584e3a68547c47cd16",
+      "size": 4174
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/browserContextFactory.js",
+      "sha256": "4b879bbbb8c3d6757ce6845c994f6da9f5edda7e7c5b692d7f79c2ca3e2247ce",
+      "size": 13747
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/browserServerBackend.js",
+      "sha256": "a6b962eeddad444d5ca9d5ead25676349827eff5f54a51f5470fdccdcf43606a",
+      "size": 3067
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/config.js",
+      "sha256": "c11f1eaed9c4160d30cc3dddbc2f6d252020fb6025925924b3bb68873997285f",
+      "size": 16029
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/context.js",
+      "sha256": "848e70cf101dac8126d861952908a8ea9aca2582f3ff0d9976c8890a43605f18",
+      "size": 8962
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/response.js",
+      "sha256": "d2158655eda1fdd80072200eaabb098f3ff89b9a2c698baddc6e0535b9fbc3bc",
+      "size": 10705
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/sessionLog.js",
+      "sha256": "9259b8ca6265d548ab0b4acf376666c450bd96dce16fbf1a543534f78d05ef5d",
+      "size": 3046
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tab.js",
+      "sha256": "e76730c18b4b0662601c6f89f7b381e041ac33d7b41b3c358b6ae96058f111bd",
+      "size": 11909
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/common.js",
+      "sha256": "a4612bbb46604d232db2c24a3cffdf9150a33fec6046ccbde128294b396c28f6",
+      "size": 2353
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/console.js",
+      "sha256": "a3795169ea82d7c0efe8d18243700c30e5d09c85e7958ffdebc2268e1f19a27c",
+      "size": 2006
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/dialogs.js",
+      "sha256": "4eee779effc583848cc2bf26f01218cff7ccd30b40a41641ab8f914378244e2b",
+      "size": 2196
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/evaluate.js",
+      "sha256": "8d33009e2a69004afab3a4d9f52ef883215e33ebb3ed234d49d36b82210b66d3",
+      "size": 2813
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/files.js",
+      "sha256": "97358a8e69bda2aecff958324b75d3a51953e6c5d712c3e9d7a52492058583f0",
+      "size": 2231
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/form.js",
+      "sha256": "0127c47c0d016dea7e891fb083f75c9807dbac757766796f0107d0a84a7ecd20",
+      "size": 2942
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/install.js",
+      "sha256": "63927829b69ebdd48cd381365acbc9a91de78c3464dfad38d7ef05584bce9f05",
+      "size": 3197
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/keyboard.js",
+      "sha256": "f902225c424fcf83995acdc0978864c722d6455bc07d6f2ffb667c07750b7258",
+      "size": 4169
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/mouse.js",
+      "sha256": "73af17ab3cb141666cfb154b836e6f9dab30347001dea812e2abb10be9774cdf",
+      "size": 4188
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/navigate.js",
+      "sha256": "c14a2a4c1aa0badbca62edcbc9e0e689cb9075f7b4f94b7452d56aa8fb0fc7f1",
+      "size": 2264
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/network.js",
+      "sha256": "71baac039ac5332f67b710f34958b441f5ab196f9e25f51a509a89f7fa567ab8",
+      "size": 2728
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/open.js",
+      "sha256": "d75254f398675aa1d2d186c820e2733939636b78a6e78fd29f2059e9684a85eb",
+      "size": 1971
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/pdf.js",
+      "sha256": "aa3682b398100a4a3e968f90750208deb22b80407bc364774431f43f2001b3fd",
+      "size": 2004
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/runCode.js",
+      "sha256": "ee4d1f2178dd17c7525cc4e5442aa12793cca471165b9e4301a1afe8e42f9abc",
+      "size": 3362
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/screenshot.js",
+      "sha256": "f9e5e68cbb7915548f6453edb59516a097918f517def7a905ce17d3d55d17fcb",
+      "size": 5263
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/snapshot.js",
+      "sha256": "efdb52295dc95b8038ec6a1ceb239d1b49926de418c12ef4d7324e336498a456",
+      "size": 6769
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/tabs.js",
+      "sha256": "2edeae158d7c3a506af8a16b543d227673b3b23c5ba433867bcab291ead665ce",
+      "size": 2378
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/tool.js",
+      "sha256": "eccffd6da540de2b6f824a1b3e53f48c474c660103eadeb2d0ceaf7aa6573a2c",
+      "size": 1796
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/tracing.js",
+      "sha256": "071ff23406cb8cb51dc72413b2582ab8e5362d6dc8a931a81c19f46ec56f2042",
+      "size": 2678
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/utils.js",
+      "sha256": "4ed91bbafb27881ff3403ddfcbd578c905d061ba9d482b1d58aecabba274f7bb",
+      "size": 3326
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/verify.js",
+      "sha256": "91133219caf06310e3430d4472c75a364a1e4634b864f89e5c5c724519f6bab4",
+      "size": 6336
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools/wait.js",
+      "sha256": "fcb792c5a09281bda0c91d2f0304d80073fb1b682671cca844671ef3008e002f",
+      "size": 2768
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/tools.js",
+      "sha256": "b993d3ccd80140f710ce9fadd55183876358fcfe32a92f34e23aecba36723c15",
+      "size": 3573
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/browser/watchdog.js",
+      "sha256": "eb0d0be5b4090fe19226f53ce2cbe3a3cb0de45a8c570ed6821490d8093793be",
+      "size": 1629
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/config.d.js",
+      "sha256": "119a9c523c4c68788c3a0aa2e40fc681dafd1a820342601d5a36d3b904cb4216",
+      "size": 747
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/extension/cdpRelay.js",
+      "sha256": "da28a34712efb41eb01bee88dcd37fb232fd44eb3d3d74d986004fdc48552f70",
+      "size": 13461
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/extension/extensionContextFactory.js",
+      "sha256": "fc604228c6c075514b8d1519e98d4931b85dfc471cbfabeb21fc243b967ed9b7",
+      "size": 3493
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/extension/protocol.js",
+      "sha256": "8138333821d6b5cb5a2bfb8d466ff6dbcd6ebe6fda0a28d8a71965ef7fea06a9",
+      "size": 1053
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/index.js",
+      "sha256": "4b151e0cb9a44ce9115aaaf2676638f102d81206d0446ff262a72d25226c1dd0",
+      "size": 2760
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/log.js",
+      "sha256": "9b049cfb8610c7954ac4b564bd6bf54943d87529dd75edd0c710623e331a2b19",
+      "size": 1350
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/program.js",
+      "sha256": "c75163c9a37ffcb323a5e6540bb73dddf349de142937f357e699436eb90bb4c2",
+      "size": 11071
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/sdk/exports.js",
+      "sha256": "a9e01be9278f99fff3982021c5c624963ae5a9a52795ece6a3037495935d7b5b",
+      "size": 1365
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/sdk/http.js",
+      "sha256": "2e09925d6a876fdcd0c37c7a776e8cab5f9dfb946b3e8449cfd3bdb587988ea7",
+      "size": 6256
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/sdk/inProcessTransport.js",
+      "sha256": "3914192f563aa08e1b2f83c4ec5b62b6d55bb55eb6f52ad531cedfcd68c1812c",
+      "size": 2208
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/sdk/server.js",
+      "sha256": "4e09243dec28968e9932a720cf9708ed311c4ac07681783ac7c68cd54056dc9a",
+      "size": 7600
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/sdk/tool.js",
+      "sha256": "0cf0601d706587963f878a1a6109f01fcd8ce24a47864794f87727f57574e2b0",
+      "size": 1591
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/terminal/cli.js",
+      "sha256": "b0b14a2482fa7f1957e2710de36f1a7537b66f75000241cf318b9ba76641340f",
+      "size": 10303
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/terminal/command.js",
+      "sha256": "90c07435ad18e867ad9b84d5751f73c3976c641c14d13d4ad742ee8df03e4ff4",
+      "size": 2074
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/terminal/commands.js",
+      "sha256": "dbddde60ab011095c25ebb9b39f7d1ae5e6f39b7a52f30c5990b6a920c5acd4b",
+      "size": 14072
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/terminal/daemon.js",
+      "sha256": "a2f89a926662bfcd1f6a077cd5959f7246660cd145127787b8dc218394734694",
+      "size": 4845
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/terminal/help.json",
+      "sha256": "bb5027ed9aed135a8819376eed871a2414516cd355101312921d40bf60448806",
+      "size": 7895
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/terminal/helpGenerator.js",
+      "sha256": "1b653b06738eaa975ad5ba178ff275bb11975547eba9ea97c0644b362feb66c7",
+      "size": 3547
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/terminal/socketConnection.js",
+      "sha256": "ff7c032848a90d841f9bd90cc703d708d61f995c0beedcfd6a5c6a7798e0b1fc",
+      "size": 2579
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/test/browserBackend.js",
+      "sha256": "84065d7301c9148f72af88f19639d3db35dee0b948d69f3b2a2edec19c7c4634",
+      "size": 3836
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/test/generatorTools.js",
+      "sha256": "1487df9df0f5c9a6053a014e126ae4810c52359058deb955aed75e07326393ba",
+      "size": 5486
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/test/plannerTools.js",
+      "sha256": "50c93bf9c397c5a688962c5864abcf2c639ede69a3ba4f5bb43bba227cbf9134",
+      "size": 6350
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/test/seed.js",
+      "sha256": "6137db08332656ca6c771d5215759b261b7182d4a188cfdf571d8c5d711f4f1b",
+      "size": 3242
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/test/streams.js",
+      "sha256": "8affc240a6a90ee2dbdedcde9927018efe426ec0d390bcd1ee4f0464e75adc0f",
+      "size": 1577
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/test/testBackend.js",
+      "sha256": "6761956e8b7ee16538676fc962a9498cc99b332685f2cfa9638b1d70850c3419",
+      "size": 4006
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/test/testContext.js",
+      "sha256": "6c7afa6c29667f498f386d2ffe66789e7aa0150411a1d1d148d8a070d2dd0be7",
+      "size": 10864
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/test/testTool.js",
+      "sha256": "2a8f17d0a61ccb8a4ca9c52a3255d624deca989c0b06281d579629c664f8cc8e",
+      "size": 1104
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/mcp/test/testTools.js",
+      "sha256": "b6a18e0f7c3c5a20dafe93eb2b405cc27a38eb8e4da41ba64d559c115122ccec",
+      "size": 4498
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/plugins/gitCommitInfoPlugin.js",
+      "sha256": "27db5a3e473bafcbd361328782cb79bb1a7382ea83556b2dee06758bacc0a0e6",
+      "size": 6841
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/plugins/index.js",
+      "sha256": "cad728275c4cf4ff5fbb1da363fb29d1a47752859b274eb5d3a8ee26010a0e25",
+      "size": 1119
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/plugins/webServerPlugin.js",
+      "sha256": "198ea0731c4f7352f8c407b8d4ff2501f9d067d75afe29ab9e248805a05b3b93",
+      "size": 10150
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/program.js",
+      "sha256": "66bad6afce5b3de94ae1c3ed62a38b074aee451944ec06eefa3c833aa7b93d8f",
+      "size": 22671
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/base.js",
+      "sha256": "e28f9fd60fdd47a0481de2cfa5e6772abaa3a4e26970f4ecbfc5c4b037ed0d10",
+      "size": 24353
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/blob.js",
+      "sha256": "2c940026c02f05f081a0a8789d56d6ef24256cd31f2ffe5ed5d1f333e3b0d46f",
+      "size": 5810
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/dot.js",
+      "sha256": "3da98727cfa5b8501678408435fdd1cfa2af7257bb31d5267eb6cc82fcfda876",
+      "size": 3374
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/empty.js",
+      "sha256": "21750ef83dcae5d0fe6f88af85576cd079d6142c15b03f1499f0c93cc9c791a6",
+      "size": 1066
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/github.js",
+      "sha256": "9b8fe1a5bc3e01401dea511c6224f4c5894b5eb0f98ca7244454a96835e158cb",
+      "size": 4898
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/html.js",
+      "sha256": "fceccfbdcbebaa26949290ff8231a73be59f792a91b753782fd495aa32bac74c",
+      "size": 25599
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/internalReporter.js",
+      "sha256": "3886f0d25eb6a8cb952077a4ff9f002a496d7fbcf0d53e2a1cd59be34df81d2f",
+      "size": 5172
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/json.js",
+      "sha256": "a5119d9da4c221b4cecf42d27a882deaecc7d90903571b735b9c7f91578f5003",
+      "size": 9054
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/junit.js",
+      "sha256": "960599572671a8b3508c541bff81a8958f739fe6406fef2a1c2edd1094bbaa87",
+      "size": 8580
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/line.js",
+      "sha256": "927329b6547286de7b7ed995b5fda04f0440839f95d512e81d8c6c50b771315f",
+      "size": 4922
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/list.js",
+      "sha256": "ad7718d6b51fa08de6a95e7da8ff7abd2ad09231fd30ac03bb1e9479ab4239df",
+      "size": 9854
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/listModeReporter.js",
+      "sha256": "3dcc6379559ede5b94c53b9608fe55d5318b44868de594b9d0842735db93444e",
+      "size": 3058
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/markdown.js",
+      "sha256": "bc1ed1055d427d916ae72e86528838e16392717702033c352f49acfa60866eb6",
+      "size": 5459
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/merge.js",
+      "sha256": "31d6f8f53a4f1dbcd38c0a6b0cf05dad4124431c85da34f56003ff51b296fc9c",
+      "size": 19823
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/multiplexer.js",
+      "sha256": "153b3ed948f7420f06ac0dbeebe9d90f8501e45740eeffe1e7c5629ee2ddc79d",
+      "size": 3440
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/reporterV2.js",
+      "sha256": "40f32222daad206445ead610cd2f4df1c35122836c79cec66d4993abd1d4e2e9",
+      "size": 3037
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/teleEmitter.js",
+      "sha256": "cd84e1378505f50d78de05e2645d21313c4ffc2a65c3d93a5d822a926cda0c09",
+      "size": 10449
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/reporters/versions/blobV1.js",
+      "sha256": "c5f964f8b08ad4a3c23c5afc0931fdfc0732bf80ab4308e239f53e8d9b817900",
+      "size": 743
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/dispatcher.js",
+      "sha256": "f9c2f9d8a85a410e03740611bee53b5a9e9fac2470eeab311cc8e69ed1cb8e1f",
+      "size": 20801
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/failureTracker.js",
+      "sha256": "1094605e133cbd2925768129162f7082efee719a6efadaf11978e597e6d83899",
+      "size": 2462
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/lastRun.js",
+      "sha256": "cdc9e33c6179486867921fe1fb4112569dc17f2fd54e5f8f8361b084a2af62ce",
+      "size": 3042
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/loadUtils.js",
+      "sha256": "ac08e7c06d3db10951ba60297c249584cb677034be41d97a2d19add9d8bed7cd",
+      "size": 15954
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/loaderHost.js",
+      "sha256": "b847470947460d7de38a617cb34d5a3626ffc637df4ae128a2a57cadf2bbfa44",
+      "size": 3683
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/processHost.js",
+      "sha256": "50c7c682fcc7e569d01fc3c8bb2ca55d8cdbbe4133be8d302e2117931d7c233a",
+      "size": 6813
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/projectUtils.js",
+      "sha256": "316828f9b1caa7672f2727840828d915d6cbd4c7870dc739c7a1cb029be956c3",
+      "size": 9688
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/rebase.js",
+      "sha256": "71fcea1a6de780c81811e27ae0ba25d8397bd6186db25c44f187e314c172abbf",
+      "size": 7609
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/reporters.js",
+      "sha256": "a37e65479b7566bc94101f92b0387ab2c797bf12c8e50429940978d6c8b6b2d9",
+      "size": 5892
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/sigIntWatcher.js",
+      "sha256": "44cd434cb058c634173dbe49bd4d03965b667ed95d7f0c8a0c2baf5f430b45eb",
+      "size": 2726
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/storage.js",
+      "sha256": "4c53acd648f2ac25560e663d6a25080bb1768243be6f5ca5fe2447b26f2c36b8",
+      "size": 3707
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/taskRunner.js",
+      "sha256": "fea2278564de5e4b7595f90c6d33ae23e3a815eb976f0d2cc22d18f96e8aeb29",
+      "size": 4662
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/tasks.js",
+      "sha256": "4f12251be3262263041bf407b2fb20e74a26ac6feeb75d99c7308ccddb4fbdac",
+      "size": 17284
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/testGroups.js",
+      "sha256": "dbbc01d7d26a7266b9ec7dd18bab75dcf38b628f47fcb41ab21933be9d565588",
+      "size": 4775
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/testRunner.js",
+      "sha256": "f53f27938457ecff67e6dd28d67a0a7bb9f1e7a2da82c2619f7181a9680c9994",
+      "size": 17764
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/testServer.js",
+      "sha256": "b634843d0cff6dab444ae488e9f2ea3748fde83a8663c753e234f61adad94815",
+      "size": 11073
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/uiModeReporter.js",
+      "sha256": "fbd1b095ed8e05b893f3fa06a37770a778444e836c1f0d6f7ab7025f08ff80b1",
+      "size": 1223
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/vcs.js",
+      "sha256": "27ab889e48a3a33be1427a6e2881a460f49c772d498470310671a962e203113f",
+      "size": 3421
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/watchMode.js",
+      "sha256": "2d800dbfe56d5c4cf60becba4f46fcb8f1f03f1692fd4d630cd2a55cb90f89e1",
+      "size": 15810
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/runner/workerHost.js",
+      "sha256": "e11580c6797ec8d9f4cfcc1bfc57286c916f6b4761d3f20ce0624c263ec782c5",
+      "size": 3979
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/third_party/pirates.js",
+      "sha256": "de4fec3a8764849058dadebc3287c4f92f86410913ce1b115b0549c025c68027",
+      "size": 2735
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/third_party/tsconfig-loader.js",
+      "sha256": "4cf1127eace1ab01fb66a51de543d1e1f5ab71d9bbf0fc71e52198974f31e9b3",
+      "size": 4645
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/transform/babelBundle.js",
+      "sha256": "a982f980c34b5d468ac89a8cccfe173e8d8e6385f7a7c764b307d6de35118804",
+      "size": 1748
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/transform/babelBundleImpl.js",
+      "sha256": "ef13b6ad8a95605c899fc4f39dda8a286bc3dc548c520ad4f4d7bef8254c0daf",
+      "size": 1401933
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/transform/compilationCache.js",
+      "sha256": "61a34de896df729cd8e05de34977ab37a020669fc6792db4c37cb0a4955bd5b1",
+      "size": 11108
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/transform/esmLoader.js",
+      "sha256": "f809c1675a70fb697f3061f4a170adae28506930adf050db4dd9a0756cf855c8",
+      "size": 4648
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/transform/md.js",
+      "sha256": "907a9036561a6bd353d8593a6856522da9a942b45581e0046436f8d35bbac843",
+      "size": 10550
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/transform/portTransport.js",
+      "sha256": "c07149321dde88e46b654ee3a1e627f1842b4873f69386bcfe7f7cb8240949ad",
+      "size": 2157
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/transform/transform.js",
+      "sha256": "95c7c66f478b125cd3dc8904052fd2c352e58fa7845c1edad0b653dda5914bac",
+      "size": 12442
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/util.js",
+      "sha256": "deaaf8e3101448ef847e2d619402f1f1587231a12d3bdfcf316436e54b5978f1",
+      "size": 15311
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/utilsBundle.js",
+      "sha256": "4e672741e1200746db255254c230ab313ccda5441d0fe7000ac20147c85df80d",
+      "size": 1920
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/utilsBundleImpl.js",
+      "sha256": "06ce639bbf1b11dda400e4a3c7130bd4b544f4ff3c1d70e6a2441d7699d7a0ec",
+      "size": 316730
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/worker/fixtureRunner.js",
+      "sha256": "e1945bdb9b18b533e7733f74f57d492973275d360bafb254ee3a19a564230443",
+      "size": 9868
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/worker/testInfo.js",
+      "sha256": "4b5b18dc41e80934c8b627afcb93592baf8f17d6a710334c8a9223a3c935a8b9",
+      "size": 23425
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/worker/testTracing.js",
+      "sha256": "2e88907a30dfde8b39a671ea4967dfd49037ffa6d98d870a39fa8a1eeebbcb22",
+      "size": 13164
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/worker/timeoutManager.js",
+      "sha256": "8144c97e77b26d44cc3b4b3683478af1ab8286deca6b6d79b8b5cf0d104b0ad3",
+      "size": 6467
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/worker/util.js",
+      "sha256": "65a9f65abc76f783c50968532b059a5cf19983b55df6799d02e6481bdb29bdc7",
+      "size": 1161
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/lib/worker/workerMain.js",
+      "sha256": "1cd04668c4bf6bb49e60fe6c28531c5b2cf68a4bf02752a05d21a5d6e6fffd42",
+      "size": 22366
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/package.json",
+      "sha256": "718c91812946dcfbb4b724cfa0084ee3be205c571df09094f218bc4571f43c2b",
+      "size": 2238
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/test.d.ts",
+      "sha256": "3f00324f263189b385c3a9383b1f4dae6237697bcf0801f96aa35c340512d79c",
+      "size": 673
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/test.js",
+      "sha256": "b97fa53a6ab864f51c9c48b5e4647d0acae45ba2948c5d78e38bfeb56755d974",
+      "size": 806
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/test.mjs",
+      "sha256": "f8fcc383bdb4dd97c951ac18a6d4f9171ee8e8c95b9c3bbb43aa09eff65aff2f",
+      "size": 1347
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/types/test.d.ts",
+      "sha256": "b05adc58d29cc06ef2cac72df7539527ed2b5af140cfded332f0ba2351731cb4",
+      "size": 365726
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright/types/testReporter.d.ts",
+      "sha256": "c8157d69eb490e98eedc0ed369bbe381ee4eae08be1b8aaf35aacf9bddd7a589",
+      "size": 27881
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/LICENSE",
+      "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+      "size": 11601
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/NOTICE",
+      "sha256": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d",
+      "size": 254
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/README.md",
+      "sha256": "d16ff7f8e38fa1fc954f695ad551cdc118d9c9bdd5f3d83203901f4c317d7d7e",
+      "size": 120
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/ThirdPartyNotices.txt",
+      "sha256": "36aa7e5d56f9a7d4cdb85e570500e0dcdd36799c0e937199dd6cb9813a8fdce9",
+      "size": 198280
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/install_media_pack.ps1",
+      "sha256": "bc20f049badf021e3a53bdb4156603caa5ef482c9a9a251f927605e676a44171",
+      "size": 174
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/install_webkit_wsl.ps1",
+      "sha256": "bc61beda37a808eef27d39ce684baa792f6d17737a25a432b1a84d3b591ab815",
+      "size": 1464
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_chrome_beta_linux.sh",
+      "sha256": "1516fd36def44bfcf87855850322a54e3b26e863a82fbdf2a44a5f5134f7eedf",
+      "size": 1214
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_chrome_beta_mac.sh",
+      "sha256": "42d0572860dcecb094d409b879e469292c58a7645085357156453a6299315770",
+      "size": 560
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_chrome_beta_win.ps1",
+      "sha256": "b6d9e44742feafb98d5edc56fa20042949973cf30d141a1c5b4fb384096967c5",
+      "size": 957
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_chrome_stable_linux.sh",
+      "sha256": "8b578baa16f286f17d6a29cc8998a7a16f2635b7fb018f9473d5c498e0be450f",
+      "size": 1209
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_chrome_stable_mac.sh",
+      "sha256": "8532b8ff7600f208aada15584978fa91baffb0d4bb77bd30332ec827de501d72",
+      "size": 516
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_chrome_stable_win.ps1",
+      "sha256": "3d96c4e2f4ebbb3fad44cf3ba58d9cf90af1c9fb3073e3b27d45a74cf005515b",
+      "size": 923
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_msedge_beta_linux.sh",
+      "sha256": "50a5fb48211ce0dc524e17e18547f40e863c1732555ca288cbc69cd6cb55ae2a",
+      "size": 1491
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_msedge_beta_mac.sh",
+      "sha256": "a280a4d02c2c908a6a523b781dd953bcf438689ceb4723133255b0d11955b124",
+      "size": 374
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_msedge_beta_win.ps1",
+      "sha256": "b173c378a59f0cc38033cee702de1f44f09276c9b2270d1a650ebe66ee312433",
+      "size": 874
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_msedge_dev_linux.sh",
+      "sha256": "38e74c2ac8a403c512590d11d20742773d338d8b68b02022b209a9d8a6e03d7c",
+      "size": 1486
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_msedge_dev_mac.sh",
+      "sha256": "48d96b6d58b4a1a42e116545b523f4efd25edac1f3fa323a97eb596fa3bb654a",
+      "size": 369
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_msedge_dev_win.ps1",
+      "sha256": "46f7f98c81cb0abe687d7f4a5afea9b897a38d2a6dd6f6662fbd847f7a22bd51",
+      "size": 869
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_msedge_stable_linux.sh",
+      "sha256": "db2fb3492a689ee5472ec159fef6a5efb7a62f1f513339350813c9d1334ba8d2",
+      "size": 1504
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_msedge_stable_mac.sh",
+      "sha256": "e176bc37da1a3e5b5cde36b941ed6134f7d5ee784587d034140cf40c53456b27",
+      "size": 368
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/bin/reinstall_msedge_stable_win.ps1",
+      "sha256": "40bb5fcbfcebbbe2ce43c6e736e7c5deefc5be03b6e9c6914423c06ec1f591be",
+      "size": 856
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/browsers.json",
+      "sha256": "6b6e0538d6e46eef71d3e1a0dcb65f8f5ea7914033c8150529d8e207afb6030c",
+      "size": 1883
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/cli.js",
+      "sha256": "a0ef30b76aa5d64d49b74f454a15cb5fdb063149f3cc4758446941b724851f38",
+      "size": 713
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/index.d.ts",
+      "sha256": "7a8ec10b0834eb7183e4bfcd929838ac77583828e343211bb73676d1e47f6f01",
+      "size": 634
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/index.js",
+      "sha256": "a4f83b5b2915b43bddd5384d963a66d1fd4d978a3db8059969fb78de65bc519a",
+      "size": 1095
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/index.mjs",
+      "sha256": "3d36e2132d3c8b62397d23f0bb4177336aaee503203ae2a2c90fbeb5bf3317dd",
+      "size": 1063
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/androidServerImpl.js",
+      "sha256": "d00fd955f77ce3aa3deea6f12083773443fd24089e1426b51d01926c2f951441",
+      "size": 3036
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/browserServerImpl.js",
+      "sha256": "fe91e82ae655a4b9f2e9f411a201684e2029684d5b13616c28e655f63bf111f6",
+      "size": 6063
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/cli/driver.js",
+      "sha256": "f86aca7cc5acc30c07e9b46fee077fc53e0f97d238124d8695c7ee82e49362ae",
+      "size": 4221
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/cli/program.js",
+      "sha256": "84680447675991eb5e58c24e526ec215911974c0f3a8ac7026df1f0465eb07b9",
+      "size": 27374
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/cli/programWithTestStub.js",
+      "sha256": "65b7251f44d41bcb1f742716d70a7ee1edb7fc3a2b8c9b7244f68e804184fd88",
+      "size": 3192
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/android.js",
+      "sha256": "dee4274366dad011c01a89e8463ab6215c24efcfc7d880a4803b35ef5e4d2e92",
+      "size": 13665
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/api.js",
+      "sha256": "5a1b7c22df9ba9c601dd562de42ab8e8aac945313d79c3e593666e463c2206b4",
+      "size": 4762
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/artifact.js",
+      "sha256": "b8e65f541e490d65b0f888ea96ea97c5f5091342e5ac4a39fa88cafd72e3e04f",
+      "size": 2756
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/browser.js",
+      "sha256": "f83e3a90c706cfae4b548311be902c2dbeb2f79cf561ea7f9b785057f7c57b7f",
+      "size": 6111
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/browserContext.js",
+      "sha256": "6ea97975a148f6c5b8706d9525bf2a665494091558dc1497e96373c16537613b",
+      "size": 25667
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/browserType.js",
+      "sha256": "930673dc3ee55d6fc136b43968af36e4e702323d370bd1f961267cdabc133471",
+      "size": 9014
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/cdpSession.js",
+      "sha256": "b69012f85807ae8ad8a5363f82868f86b9d8a51ce35c9cf6c863e1badec0ba2c",
+      "size": 1790
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/channelOwner.js",
+      "sha256": "7052cae26b3fc156572494b9cf8a6cdddc8d3845aea7dec9ef7642f44f866c7e",
+      "size": 7703
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/clientHelper.js",
+      "sha256": "350fde8c4b69208fccbc286e628eeb8d9048b4d7c6ac48ca7e9bb6f54addc2ce",
+      "size": 2318
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/clientInstrumentation.js",
+      "sha256": "badcec6bef9fb68dcf04758fd36df6a64c551aff1d8bca5fc98f2e4d756e8d3c",
+      "size": 1986
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/clientStackTrace.js",
+      "sha256": "8390cf4c31d627df070e174f7c6db879576deec9df07a1bf1779b6bcf65a7907",
+      "size": 2525
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/clock.js",
+      "sha256": "b2b57e1023b837e75d73476efd4d29145950b39f3583b7967d55d19165a2e3e4",
+      "size": 2316
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/connection.js",
+      "sha256": "e063a23c7fb0ed81e7a09baa0844851c660b3cba1c39176963f17b10a1bf1526",
+      "size": 12449
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/consoleMessage.js",
+      "sha256": "a0a7d1ce5c009fecba5f0ff8b80834861afc9e2943832da803c16e61fc004444",
+      "size": 1703
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/coverage.js",
+      "sha256": "72eb9fa60baaa1336e800cc2aa24a907b415d58d9f5186edbd471434879f32ad",
+      "size": 1486
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/dialog.js",
+      "sha256": "6fd36243bec2aaa83f0ccc6ffb922f161c2f0facbee21b713ad3f8b8fb9a540e",
+      "size": 1741
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/download.js",
+      "sha256": "4da5bba721c27be59a3c8a66b6965568bb8739104f59595348a66d4db2ebb239",
+      "size": 1807
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/electron.js",
+      "sha256": "d6e8f20cf628d0251725295dd4cb97fc817791d6146c5c0f1e3743c8a601a698",
+      "size": 6154
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/elementHandle.js",
+      "sha256": "36d76c1d1be976189b7b9619b19e3651fd040dd576c0d0fe22d80ad0ccb15033",
+      "size": 11782
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/errors.js",
+      "sha256": "13ec20bbf18461690043785515025bd3d3bfff8b51afcbf8c4e06dffbc014347",
+      "size": 2683
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/eventEmitter.js",
+      "sha256": "6d2f3acbfc9cfee5002086dbe676580353b97ce40b3eabf9382d832b04ae3e0b",
+      "size": 9931
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/events.js",
+      "sha256": "2639f620223924bff226c8849c9217b23b4b191b85f15dfc2771a111784e9f57",
+      "size": 2862
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/fetch.js",
+      "sha256": "27690689a46bf22b838c39a6712ed2af1bfd3e6ac1956dbe7905bc8bb5d28fa6",
+      "size": 13552
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/fileChooser.js",
+      "sha256": "e4d9ee9810fbfc558327eb154b1a9489324d7389c6cb9d813fa8b1617ca21f0c",
+      "size": 1474
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/fileUtils.js",
+      "sha256": "1650724633ab1e7c34ef4e27bcb83df383ad488172292de0621963ded2cd22e9",
+      "size": 1340
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/frame.js",
+      "sha256": "f3eeec1734312b518d488763365f7b3f877284bf92c01edc267bdbb1648ef8c7",
+      "size": 19494
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/harRouter.js",
+      "sha256": "576628bfac6c968c08f081f224a56c9cb852faf6c2de6eddbc299a3eaa9d0689",
+      "size": 3035
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/input.js",
+      "sha256": "d590372703575ba281e1e4f0652d857aec5f7b95ce2376ae98130789ff5e0353",
+      "size": 2503
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/jsHandle.js",
+      "sha256": "473be495eee4daf8942798fe1007f40992411965363db9109eff7fbc7e950416",
+      "size": 3947
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/jsonPipe.js",
+      "sha256": "4cddb6608f39eb8f3e33b3db894015b1be4aed20d9cd908c6042efbd0afe9e40",
+      "size": 1350
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/localUtils.js",
+      "sha256": "cd64b11c889400f8446ead1cff8d91c1ddae2c2224436aa6df56d4bc849de00c",
+      "size": 2079
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/locator.js",
+      "sha256": "9c4fa569fd160b2f5a3204615967499f925deca68fc6846af13e0cdbfde87135",
+      "size": 15282
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/network.js",
+      "sha256": "385cd7a58fea3cf46d82533b7c041eee41c903cf9179a810da11f4953df4d9e3",
+      "size": 25064
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/page.js",
+      "sha256": "409b11561b319e8dfb4d1ec3f8b126fb32ab19e894fae529edbeae57c056ae84",
+      "size": 31020
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/pageAgent.js",
+      "sha256": "4ad23b52595dbd985de6aa7f49281218e9a6475b7a80ee99334917a9407da00d",
+      "size": 2450
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/platform.js",
+      "sha256": "df6677444b1d374f9e464d721c3f4685845c13cc2e71ac3867fd8c20672712f1",
+      "size": 2307
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/playwright.js",
+      "sha256": "e0674a5c72654b25d716aa7130c878b588f89e0f59b8476496e76e351618ba94",
+      "size": 2923
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/selectors.js",
+      "sha256": "ebdb098e84de852a5b64553182ce41d4de9d19f3421f554107028764d9638850",
+      "size": 2337
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/stream.js",
+      "sha256": "04b3d600ed3ad591e46ec6b4ec71dfde90cf64d07767dd0cf9e6cf8308271ee1",
+      "size": 1364
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/timeoutSettings.js",
+      "sha256": "3049c9c53cb5c4f84d0fd00d237c2f78ddb70b8ac60908790b8ef28eb0b14ef0",
+      "size": 2654
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/tracing.js",
+      "sha256": "337a43b0ef24664069724ccd28198b3f5ef5bc1da9b7c1fa05d1e0b4e517a1f5",
+      "size": 4393
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/types.js",
+      "sha256": "8daa2915fbdf51c6e3a08e0e4d808d672bdb5166f719a9157c343e64d87550cc",
+      "size": 1157
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/video.js",
+      "sha256": "5370019ba5b7d9d0e2ec22e24c1275f44e02f063e2f7a9604a067712413287a6",
+      "size": 2124
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/waiter.js",
+      "sha256": "3b060a8254cdb6fa35b09379ad0a8de906ffa682670be339207d57736bc9f562",
+      "size": 4841
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/webError.js",
+      "sha256": "7ed3830da0b42ef8c3cf22fa1872d43449c6cb51e166feebdd0cfc323dcc04eb",
+      "size": 1215
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/webSocket.js",
+      "sha256": "e7fb652df9909cf11304b056c151450d1630635b834d47f90682eac4a4a75cba",
+      "size": 3118
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/worker.js",
+      "sha256": "4826d37b86fef9ce75f12860717df848058614cf07e86c563919eb8185ce42a2",
+      "size": 4062
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/client/writableStream.js",
+      "sha256": "62d9d8e4be5975d3a1f948a80a99a149351382abc019fc8d5696b1311a107977",
+      "size": 1418
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/generated/bindingsControllerSource.js",
+      "sha256": "e42c78e7d5ba661ff2b10d85fe08cc6a02a550e5209df6c218c212c9c5322c78",
+      "size": 9144
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/generated/clockSource.js",
+      "sha256": "9925d686b9c1d582e7e9fa75de8f61ec977dd8bccbcb0b2a5fb5cbcf168ad0e8",
+      "size": 21308
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/generated/injectedScriptSource.js",
+      "sha256": "ea0889cc1b0efba61511dd640e658ca965aa8d5ae20eef8e608fd651b85390ca",
+      "size": 314611
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/generated/pollingRecorderSource.js",
+      "sha256": "4f2417800b178c212e1287ccc8333755d0ff0c3211d4d7a89f288602e4d4bdc5",
+      "size": 72840
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/generated/storageScriptSource.js",
+      "sha256": "e8a1133e3d51c03fd29d773693db051ce94dfd7ef83e53530bfb936bc871ef20",
+      "size": 15484
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/generated/utilityScriptSource.js",
+      "sha256": "6706bdf9fc43d4573e14f456fbc541858a4acf89e3e43c7dea9ff455bd276af6",
+      "size": 11527
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/generated/webSocketMockSource.js",
+      "sha256": "9f3f74d671223b5b312083670f686c7b23948a8cc47de14fc4f303a75d019375",
+      "size": 12109
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/inProcessFactory.js",
+      "sha256": "406a2ce0e50bf6c695a0fa018ac3dec505b60836710bbab797e11730c51917cc",
+      "size": 3146
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/inprocess.js",
+      "sha256": "edd68f73a21a646edaf8af34714cfab01598763c446590e0070fb2efbfc3a8d9",
+      "size": 150
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/mcpBundle.js",
+      "sha256": "1a13a3b4c7e63878b84f5a075a1f9f437b0d60228fa38ad9440cc5a7e3664aec",
+      "size": 3561
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/mcpBundleImpl/index.js",
+      "sha256": "341b006d9f83e103e329acc9eb855a3098aef478902099fff1051a245bffd2b8",
+      "size": 681755
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/outofprocess.js",
+      "sha256": "72af122d479e3d7f6eb6b8950825a3b2be5c7f9451c7f08754912da9723fd3e2",
+      "size": 3350
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/protocol/serializers.js",
+      "sha256": "63c1855617a06cd971bf9e3eb1e6fc4d02665c4d870f348c4f2506f3a952a6fa",
+      "size": 6919
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/protocol/validator.js",
+      "sha256": "6643ff17117b16115867af7c647bbe5de151682d9cc8d7998db343405e465c59",
+      "size": 224835
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/protocol/validatorPrimitives.js",
+      "sha256": "a3abe78847253497de04ea6f329a925df66c9a2dd62a5830aacaf1461d4128b3",
+      "size": 6051
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/remote/playwrightConnection.js",
+      "sha256": "a5f44b644efc49cfc9c8d308dd6be0fa039cd3c2f4cc9bb326e95482802a0987",
+      "size": 5916
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/remote/playwrightServer.js",
+      "sha256": "72ce7f7088d1b888428ef1492fdc546e8819ba5f3adf33538ccb8e4aca1d3c17",
+      "size": 13231
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/agent/actionRunner.js",
+      "sha256": "3d5109e6c2b912938eb1b5e29450ab818c1386581cb0a2414967f1a2fd5a87c6",
+      "size": 13325
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/agent/actions.js",
+      "sha256": "64a58a0b889b44334f92b05826e5a0304ee3ef4d31f247dc7014c8c5c341b73f",
+      "size": 4998
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/agent/codegen.js",
+      "sha256": "e14eaa453c9475ae40708599ac09720650ceba32788d776e8aa5726074fc4018",
+      "size": 5291
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/agent/context.js",
+      "sha256": "740ab4e66d5659561599dae59bb02bbabeb3817b63b58079133e380f542ef7d2",
+      "size": 5313
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/agent/expectTools.js",
+      "sha256": "505f1fb3cdc1d28abaa20e606815a3d651759ca62fe1ce7a2de2dd6e1da7a206",
+      "size": 6871
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/agent/pageAgent.js",
+      "sha256": "6b0dc981d6a11735c041b6372ed2d9c0cae25b5a66fb68b5b1e87e7f9f145b04",
+      "size": 9120
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/agent/performTools.js",
+      "sha256": "7b9c72c145517001d1ac48450e052c078b8595a9eba7819f2fc15742eb3b79e0",
+      "size": 10142
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/agent/tool.js",
+      "sha256": "38f4cc818a8bb54af2bbefdab6a531ff482060b433e6a3244f1618b009c9b8b5",
+      "size": 3489
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/android/android.js",
+      "sha256": "7abf032259dbc0519befa528add221474fdc945723116e98e7f2465f8638958c",
+      "size": 18859
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/android/backendAdb.js",
+      "sha256": "b08cfc57edc963933597f26c7c8559a251d7094128887358d198278db0c3899a",
+      "size": 6531
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/artifact.js",
+      "sha256": "576cd18550cd5d6b752699130885d44fc53593ee20a445bf91f0989692f47a4d",
+      "size": 4485
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/bidiBrowser.js",
+      "sha256": "655a3adf5b18e179585db4bda7cce9ff5881ef682a42a3a481a8666a03925701",
+      "size": 20325
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/bidiChromium.js",
+      "sha256": "92ac12f9e650fd8c4d67316b959a4c1c449ace3ad86bff92c4debd83cf099e08",
+      "size": 6803
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/bidiConnection.js",
+      "sha256": "6c8a0aa3b3a970d28fa8308177b9b0f1eeecc9af53b65a6d3e0b7cacaa288e21",
+      "size": 8276
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/bidiDeserializer.js",
+      "sha256": "1c07ac3ee4995d06cae848a13b0fde3a5f3e8208d5c2906c72b518f66a45e4e0",
+      "size": 4270
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/bidiExecutionContext.js",
+      "sha256": "271f48e6b5ed7268db6e5261fa1af5e471382a9faa502b4ac5929067164beb5d",
+      "size": 10613
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/bidiFirefox.js",
+      "sha256": "751b1622319bff47ced114bf77637e28540ec5fecf86ce17671e737525fe892b",
+      "size": 5553
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/bidiInput.js",
+      "sha256": "e79b48cc5c6a9d9794398ff1ba507f454878cf9d33264c01c88fe54843edc150",
+      "size": 4987
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/bidiNetworkManager.js",
+      "sha256": "c770e509530a722f2a2404b5576a29dd24f3ac57b870d35a82232c0cf8de6fba",
+      "size": 15009
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/bidiOverCdp.js",
+      "sha256": "c53568fe671ac09c49bb513d1d029775c05bed301bce9706a6e1792b8d37e89a",
+      "size": 3555
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/bidiPage.js",
+      "sha256": "d5539300c8a62368afa7910b1ec5719c9b6fcefc4acdde77b45ba02b073f62a2",
+      "size": 23095
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/bidiPdf.js",
+      "sha256": "7e71375faf7415debddb5a0dbdb381cc1836718c2c00c2b533f4455d96175b11",
+      "size": 3537
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/third_party/bidiCommands.d.js",
+      "sha256": "2c19fb6cbf950b617fa03de12bc1afca627d2edd39a20381710a05f9ae2d74ef",
+      "size": 902
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/third_party/bidiKeyboard.js",
+      "sha256": "a74c4ebcdebf0345217ef8d3e7439633be22ff446c074d75872b61ae74ee9d92",
+      "size": 5606
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/third_party/bidiProtocol.js",
+      "sha256": "c61ae2a96f5b2eab30d20996f6bf568ec23d0e2c581f3a397fd67229b7d00ec2",
+      "size": 1239
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/third_party/bidiProtocolCore.js",
+      "sha256": "a300d9667017b3d90f90b4d3f777dd170d128ea3c8f0624b21a8ead95c96a2c7",
+      "size": 7106
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/third_party/bidiProtocolPermissions.js",
+      "sha256": "fac350bc073d54e293f11e8fe2f31afbf8d67bd5f831f4e0f53c0ed86874bc65",
+      "size": 1585
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/third_party/bidiSerializer.js",
+      "sha256": "47e69152456f92ff99400f1487030c812c7e85f3c231e523a28eb35c4519b830",
+      "size": 4093
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/bidi/third_party/firefoxPrefs.js",
+      "sha256": "93af4d43b84b7eb42345d0216b72ef7d0c085e6e649d40517bde54471404c84e",
+      "size": 12079
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/browser.js",
+      "sha256": "4f461d840a29f0eac9fe2a0f10f7cf97c06b2d5ee37f17988540abbb85fae19d",
+      "size": 5788
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/browserContext.js",
+      "sha256": "2e3cc0b77b6fc4c47a7abbb142f2c037baaf7c7ba003840d0aadc210a9ba81ff",
+      "size": 26900
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/browserType.js",
+      "sha256": "08266f672f1ba9dedd77fb30008c7590e6400dcf9bf497fe3fe61ce0e74bcbf0",
+      "size": 15435
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/callLog.js",
+      "sha256": "72b8c4d2b140ff16ac4eae3fecf34d76cae14348e42696715d58d780aa89b298",
+      "size": 2861
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/appIcon.png",
+      "sha256": "6ba994f05c5cf18e22d9b6bef9898fbdec6ad4d4d77f5187d0609cb42d72d01e",
+      "size": 16565
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/chromium.js",
+      "sha256": "3da2c7355ea37fd89c072680cf559129943730b2a684809b1dbe43d19cabc745",
+      "size": 18246
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/chromiumSwitches.js",
+      "sha256": "37d1a75c1c4e0cbc02b31d65f3b80d21b1bdf227a09146603e181a6ec54f293a",
+      "size": 4566
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/crBrowser.js",
+      "sha256": "f614dfd5875ea41bcd98d1f16b789c41e24c50298d32d63aa06731cbc580736e",
+      "size": 20452
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/crConnection.js",
+      "sha256": "0d41a058ad1f5c897329a9c821c52b952e0e709ab38c3e6e355224b167922f13",
+      "size": 7512
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/crCoverage.js",
+      "sha256": "8bd8e0330abbaf605603315e414132d346a1bbfe33fe55f8fb69389457a0e620",
+      "size": 8886
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/crDevTools.js",
+      "sha256": "89277af38609c541356dedb04d280a21f7877b0491e34640ca13b19c6b16494e",
+      "size": 4426
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/crDragDrop.js",
+      "sha256": "4920b5cc049666f56dc0a9d75ad59b1e9000b62af97dec92cd3908d7a93570cc",
+      "size": 4972
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/crExecutionContext.js",
+      "sha256": "4b4da27c16c2ec7094dcc3cc78313eb9ac8f15a9ed3b7589118a883d6d339b7f",
+      "size": 6627
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/crInput.js",
+      "sha256": "3dcad19b8f52f3f1f9787c5fff350607e242cd0d0c6911223c9d44bed9a75432",
+      "size": 6600
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/crNetworkManager.js",
+      "sha256": "ad55830a87387450440a4b372ae6a93a6c91c089ccc1e72ffeb298662dddb744",
+      "size": 31556
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/crPage.js",
+      "sha256": "08f14f9abc4bde5b36a0679889de05e8c3c0ebbf7e15c3bafc3639830e01c174",
+      "size": 43750
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/crPdf.js",
+      "sha256": "821fc8d7d58a91fbf6b1298617c3f37b4f4557a64b8ba2c07ae75f9090e9d606",
+      "size": 3954
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/crProtocolHelper.js",
+      "sha256": "1c35341f0f086fd4a5b9b3f80508039814d59d563e1775506228d74341e111c7",
+      "size": 5456
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/crServiceWorker.js",
+      "sha256": "31f02cbb18100ae55eca5785ae81021bf7970fd342fe2d42014245fe76ca3f95",
+      "size": 5853
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/defaultFontFamilies.js",
+      "sha256": "61838aa599e7da94c003162976003e8cdefc029bf5896b82bce3683489f52f44",
+      "size": 4406
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/chromium/protocol.d.js",
+      "sha256": "6b7467f93c2627e3833867266eca9c25639231878e0544a2dd08c23e2ad07ff6",
+      "size": 751
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/clock.js",
+      "sha256": "cab36df101d3f651ee917842fccba9c62568a09587e18f0b0d932fb99bf6edf4",
+      "size": 6495
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/codegen/csharp.js",
+      "sha256": "dd546e17850fc2a398ac5345545769722d955d9cbb38739bab32d45a7c79dc3b",
+      "size": 12857
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/codegen/java.js",
+      "sha256": "f5602fcfcf73f66c54ab32cbb1a593b670f47da11abf6d4a26e00d3ac8a5943c",
+      "size": 12089
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/codegen/javascript.js",
+      "sha256": "b3b9300cef3c58d3f64d7629e6cb44e73b52d6d4363ae3e9880e31aa98071e9c",
+      "size": 11168
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/codegen/jsonl.js",
+      "sha256": "823edb38c5b9804e51c4e8df1d42cea79332b4664d5c1b7704d6f0317775d47b",
+      "size": 1751
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/codegen/language.js",
+      "sha256": "2b474f802c0c65ff2b30403962e3ffea6d7eac4ec46d2a899bf5bd13a20a1ca9",
+      "size": 4183
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/codegen/languages.js",
+      "sha256": "983e97d682bbfa9f60e23a9f4865112a91cbd21d8823cf079a1290cc55e58165",
+      "size": 2210
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/codegen/python.js",
+      "sha256": "b94d0de4b61422f86d688b65645b9593109cdeeed1d39bd1218117f75ba18393",
+      "size": 11133
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/codegen/types.js",
+      "sha256": "4e4d8fa8a86983748bad7e158d3e58b2ba98806699a7fb66d04a644b7ae01e45",
+      "size": 741
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/console.js",
+      "sha256": "413bd0bb7ae2895f2cf36637f3ef0b8ddba9b737b4d887ac03e96494038316d0",
+      "size": 1676
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/cookieStore.js",
+      "sha256": "eca3a2db95aa593443bc2bdfca182e003aff837feb554dc485fc16780a1777f1",
+      "size": 5881
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/debugController.js",
+      "sha256": "4cc042576e97a16ed1f4df1dd063cb6c01710eda3e6ed1658daf7022fb6c9b52",
+      "size": 7975
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/debugger.js",
+      "sha256": "fa3d2b8d268850e9e9a39b44e86de11e5cafd054240ec788bc1b2938d4f73487",
+      "size": 4112
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/deviceDescriptors.js",
+      "sha256": "a3b02cfbcaf3704055e9ddec3f31780b7a624116fd2b04ff296a98c437b1ab98",
+      "size": 1843
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/deviceDescriptorsSource.json",
+      "sha256": "ceb47c6d0366b273151121ade0217f1e96a4043594c8188fcc12c0c9b30f9353",
+      "size": 54125
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dialog.js",
+      "sha256": "ab5418c584a1ab1931b553b0bf340c48be5b3cff3fdf5e226cbddac88ce35bfa",
+      "size": 3677
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/androidDispatcher.js",
+      "sha256": "2c112dcbdafaff6c01e6873cca79806b2a804833996f81d50974bd405f8a2cf9",
+      "size": 9938
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/artifactDispatcher.js",
+      "sha256": "2d433905daece8a356e9706ed02a7f31e3b0f51b091bc177917858f4ac057ab3",
+      "size": 4542
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/browserContextDispatcher.js",
+      "sha256": "44f83a2f6ae9333337ebe9d23ee27f666c94e0bc62713b466106f0f6bcb42d83",
+      "size": 19759
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/browserDispatcher.js",
+      "sha256": "cdb74c1daea7c06a6c1e89ebadf26055b2a9912e5efd0a69216d78781603010c",
+      "size": 5727
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/browserTypeDispatcher.js",
+      "sha256": "e6765d006d98b873ea33ca91dac5f19db81ceb81a306d159d04c0be4cc2265cb",
+      "size": 3023
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/cdpSessionDispatcher.js",
+      "sha256": "a8e89e19d8a40e2f838f3e794d2d548488498491a85281c07b73f30a5630abd1",
+      "size": 1904
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/debugControllerDispatcher.js",
+      "sha256": "ce29b9ac6545d6174befd6f8f39eacecf2a5edb7b6331b48eca003dae259f82b",
+      "size": 3449
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/dialogDispatcher.js",
+      "sha256": "8d2f52c5e795f988d663803132876271c973ddd4b4bacb199ab60ace6807bea3",
+      "size": 1795
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/dispatcher.js",
+      "sha256": "628c39de7799325c589a6f62e642324cb61b8d6fdaeec6bc29b40b0f0a76dc58",
+      "size": 14828
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/electronDispatcher.js",
+      "sha256": "5ef8a222206fef9a4f2b445c3c6fcb46739809f54528c4c99c4992e4a5634ded",
+      "size": 4180
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/elementHandlerDispatcher.js",
+      "sha256": "bc342fc6972c1dad024f71936112b1d8e3e60ea7f6545946caaca464c6f76dc7",
+      "size": 7941
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/frameDispatcher.js",
+      "sha256": "59c3fd3d39f0dfe8424c50810d035cf74ad44d845d143b7ca7dbcd6d5ead6096",
+      "size": 11406
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/jsHandleDispatcher.js",
+      "sha256": "750f3fff764f517913a90e61e04b000a7d777e4ef947fca5bc03b43b8ff70c74",
+      "size": 3784
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/jsonPipeDispatcher.js",
+      "sha256": "da633da72760ed6af4bb16543fc7be5367e2fbc3a4bec403ed435011bb0df7e2",
+      "size": 1940
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/localUtilsDispatcher.js",
+      "sha256": "7b036251d665842fb1f6af7cd975512c6d17482bf4e4bf6c28f88fd8cb5ea248",
+      "size": 6427
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/networkDispatchers.js",
+      "sha256": "2cfe9170ee8a1519166bc3da8138b7b711518253a0fae2ca750a8228aac643cf",
+      "size": 8420
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/pageAgentDispatcher.js",
+      "sha256": "284f2e238b97196e450ec5d1cce9df2c78e90136ead6e2bb12955ef6d50c8459",
+      "size": 4381
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/pageDispatcher.js",
+      "sha256": "b11d9dd2eb7b0560f95a54cff4aeab9a9b3c76d84d6ae507b396aed2914cb3f4",
+      "size": 17481
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/playwrightDispatcher.js",
+      "sha256": "0105dbd04d075ba0e12abae7ce7b463538a9b2f70ce3040b815488d9ed66a0b9",
+      "size": 5368
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/streamDispatcher.js",
+      "sha256": "28cc8af93733615527b421bf7aed0ead37fe6803f20866b1e087040fb8c6b764",
+      "size": 2553
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/tracingDispatcher.js",
+      "sha256": "d33e000446bef59df7e5f580bac29247309974dac3543da0fc562f5de85a85b5",
+      "size": 2553
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/webSocketRouteDispatcher.js",
+      "sha256": "a12eae11b70dc583d915d498771a65d617e13a10ea90caca2f7f1b364e13d5ea",
+      "size": 8325
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dispatchers/writableStreamDispatcher.js",
+      "sha256": "40db3a11b797690f9b5f583056ad37f2fec9e70dd1d24584cd28744ad3da20f9",
+      "size": 3463
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/dom.js",
+      "sha256": "33f502d6319a4e2539a4020c4983045f30d3d1cbed5d7610a32d9f89cbf8823d",
+      "size": 35176
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/download.js",
+      "sha256": "8c09c06cd71ff9c45572ca5eec076c180ae43ec0359c7005b7f9678d31cb9687",
+      "size": 2931
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/electron/electron.js",
+      "sha256": "d230157151a460582734ae2ecac319b86f1b2b466864a083adfca71d4f80203c",
+      "size": 11952
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/electron/loader.js",
+      "sha256": "f92981c101d9d2b137f545e8aff1fbfedad7f65bbf69747ed6087c691b18898d",
+      "size": 975
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/errors.js",
+      "sha256": "883a5e30085bb7a39f003bca462da5191ee3e9e002298d3ad5250296896afa5b",
+      "size": 2459
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/fetch.js",
+      "sha256": "4763a8d6e07088d702b667f6ed9c54eb0a92328032df6ff4d8fc806e1db53f04",
+      "size": 25100
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/fileChooser.js",
+      "sha256": "64aaf685f90359c3bc123cf4a4f0bba6a0b4e6e6b42788bc3227076c4b12af70",
+      "size": 1367
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/fileUploadUtils.js",
+      "sha256": "5b39d9bdc8e65564b1d830e02f7ce71302656df765f35c90bbc1cbf38794bf32",
+      "size": 3938
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/firefox/ffBrowser.js",
+      "sha256": "77c540947bfd14e4ccdbd1da7173b6d6eb120b3558299f9937f204c52965e950",
+      "size": 18333
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/firefox/ffConnection.js",
+      "sha256": "66aa4b74f3419b85931aba9bbc43badc3d90269582656acb1ed26b97c2427416",
+      "size": 5187
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/firefox/ffExecutionContext.js",
+      "sha256": "0f60d7ec29590aac2a7480545da2fa0397ecd0a0a14928f97d13671740dbbcfa",
+      "size": 6489
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/firefox/ffInput.js",
+      "sha256": "039993e94c894af993c015ab2297c5c452b2770523e896cb69f0e98df6316e43",
+      "size": 4582
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/firefox/ffNetworkManager.js",
+      "sha256": "cc4fec183d13c6a95a27fe0c0bd5a711566a04521ab3b28723559fa1985d9693",
+      "size": 9970
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/firefox/ffPage.js",
+      "sha256": "a1ba687c2737d6b54361c850230adce62f2cb4455d4708580fbb0bec5c2ec5e9",
+      "size": 22526
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/firefox/firefox.js",
+      "sha256": "5574f0c1e07f905ae44d50483bc99ec53388c889e3bb8d10321574e749c67f53",
+      "size": 5221
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/firefox/protocol.d.js",
+      "sha256": "6b7467f93c2627e3833867266eca9c25639231878e0544a2dd08c23e2ad07ff6",
+      "size": 751
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/formData.js",
+      "sha256": "3a88e088f8e649d03f3eeb66695fecf73767fe5dc378454b19eb07ec1465277d",
+      "size": 3220
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/frameSelectors.js",
+      "sha256": "e78a076ee10ebd6127e092229b70201603ded190322e4d76e6f0cdcbb2517723",
+      "size": 7506
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/frames.js",
+      "sha256": "fa67e7a3755a79cf0e0ac96b6930987ec2bcc643f60735c6ec748066f7c3e16b",
+      "size": 62048
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/har/harRecorder.js",
+      "sha256": "eec7d85e5566cad437488c8cf98efea014997bedd8f815abb84a7ea1f04152a1",
+      "size": 5692
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/har/harTracer.js",
+      "sha256": "8c78682cd64c794187ab90e174b8c3b03422b01573236eb09edd20f8387c408f",
+      "size": 24339
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/harBackend.js",
+      "sha256": "f98df2109b57c23f324f3864077c1806dd8e62e778e538acfaa51eb7f3a17643",
+      "size": 5977
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/helper.js",
+      "sha256": "2d65592d34fb1e1a43adc6d2cd9d60ce0ff6b3c3b9b9676a61e4d2647dceaa94",
+      "size": 3886
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/index.js",
+      "sha256": "0fca958ba03b99078f318c7b6e9c7940427f369137ae96baf204679fcff0ec80",
+      "size": 2501
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/input.js",
+      "sha256": "9bab3cbf128c2338d3eee76996ea9cd7044d27cd9b0c6bf7b1786669354e9d1a",
+      "size": 10219
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/instrumentation.js",
+      "sha256": "01ce66950019581d375e2ad81d95eb23ab9de8a57a2a595c3da421aee25a5d4b",
+      "size": 2690
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/javascript.js",
+      "sha256": "134f2aae953ca802c3d8c4da2ddb0857129ae3044f8958cdb857993341aec257",
+      "size": 10769
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/launchApp.js",
+      "sha256": "523ebb02ea8c2368c3120b82124a4db28dd9fe79a6a19da175bb5d703e13b29b",
+      "size": 5636
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/localUtils.js",
+      "sha256": "9c08f299a6e763b8d55ad5e58a644e9f4b08dc994d439804bb9b0ca7dd7f33a0",
+      "size": 9017
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/macEditingCommands.js",
+      "sha256": "ed19a42c03283c800f5d80bf7afd72c927a726cd25b639e6092e08ba7e2da7b1",
+      "size": 6337
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/network.js",
+      "sha256": "679bd2f9566d39b2ac16bba525b6d40c9f250463dc00b84a71fce226a1e41cd0",
+      "size": 21960
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/page.js",
+      "sha256": "9cdfc88c5718ddcdc4c8205dabc3cfd68378699d7bef1b5017a28e74eda6b226",
+      "size": 33146
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/pipeTransport.js",
+      "sha256": "9ab01b72ead31eb7a07a439bc983d6e1738dd876dac7ec7a4e205d23563293c4",
+      "size": 2989
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/playwright.js",
+      "sha256": "ef391cb7c445bb8174df3feecb315987d21bb9e4966fbd56c62b8658fabc9841",
+      "size": 2950
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/progress.js",
+      "sha256": "beddcd9db1f3882d7c57282ce19158b4b774416fd8843e3f884488625d4c9ae5",
+      "size": 4736
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/protocolError.js",
+      "sha256": "2b6d9bd97aaa6ab39b66968aaa734bc5c1520f38b3820e0d481f2a18063dea3d",
+      "size": 1842
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/recorder/chat.js",
+      "sha256": "1966533863de1077a2c31f0750c08bd60fe123ab6a953247e777dcf101ae9243",
+      "size": 4751
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/recorder/recorderApp.js",
+      "sha256": "3914f1389af377c42bd17a2f473b97a1524cdb2c96d5bdc34b023f2f77e44ae1",
+      "size": 15754
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/recorder/recorderRunner.js",
+      "sha256": "d23a6c081a874fa83f199cbc1c201fe97f6d998982e76ee68e48cd4732baacca",
+      "size": 4911
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/recorder/recorderSignalProcessor.js",
+      "sha256": "7911eec57ca89d252f8177cfd916a79e52bb17ccd58eb71f02a6502525ef1a2a",
+      "size": 2873
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/recorder/recorderUtils.js",
+      "sha256": "c7e93d651108cc86f0836e6dc7acd7f560505f15f9ccb8fec8c53772e3ac0715",
+      "size": 6104
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/recorder/throttledFile.js",
+      "sha256": "75f1dc25dc7c07ffbacbe85b5bcccc56fd81d10140b2bc6efd42710b205e3e89",
+      "size": 2118
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/recorder.js",
+      "sha256": "204aae1ef479c47f13d816a2177e91608ac5227acfa9add1fb57592f547c2aa7",
+      "size": 18720
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/registry/browserFetcher.js",
+      "sha256": "86b5170d25a9c331c3d52c1107379c2e14e07ded2dfbe38b784abe99d539c622",
+      "size": 7536
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/registry/dependencies.js",
+      "sha256": "e1da2edeb0ce13b3828501ee92b980cacbe7956521544b3bc68a350ad40df2dd",
+      "size": 15869
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/registry/index.js",
+      "sha256": "0a35b418606183a0f64b977f2b467e0f7ffd874cb2ad077ee21aa6d72fa3d625",
+      "size": 70280
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/registry/nativeDeps.js",
+      "sha256": "9d3adab0fedfc5f6c48217582fe34624875dad22b3537925bc6f81140c94ed6a",
+      "size": 36477
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/registry/oopDownloadBrowserMain.js",
+      "sha256": "671cd299ea86b7d3463521abc09657c4e657a0201edf1594b73b596dfab69980",
+      "size": 5276
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/screencast.js",
+      "sha256": "d7c173662281a322fad3a6c414af91767e05ff07e14a543fe5acbe87182e06d0",
+      "size": 6901
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/screenshotter.js",
+      "sha256": "9aaff6c173c6a9a1c80e831dd92ccc24097243d49ad600dc87c4bc1fad9c625b",
+      "size": 14430
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/selectors.js",
+      "sha256": "b2edcf2a1cf2a04e82de47df2e1e5807c7342f38516a4c963afff0194a54b897",
+      "size": 3851
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/socksClientCertificatesInterceptor.js",
+      "sha256": "efa8de1d21be81f9e27515de9abb0d507e5269341d0cc14d722fa3df0d97c2a9",
+      "size": 15409
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/socksInterceptor.js",
+      "sha256": "3ade31d7175b24336af1be1065d2e7b8f1a44c78b9b98ee55f2fd3391c1afffc",
+      "size": 4641
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/trace/recorder/snapshotter.js",
+      "sha256": "3dc3f996abc0201edf6b254b0943efefcdc516ec9c6661d45cf587285e72702f",
+      "size": 5843
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/trace/recorder/snapshotterInjected.js",
+      "sha256": "ee026cff521488ea7eb2b81822e17dfd01f33aae337dad846f379192d76be7bb",
+      "size": 22105
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/trace/recorder/tracing.js",
+      "sha256": "5c960b763611230f08a5bc4b008d5bd80c2b4a5832db79ed089abbe3eea74ea6",
+      "size": 22429
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/trace/viewer/traceParser.js",
+      "sha256": "fb66c1838f6d606c6f7c00995d46a8b8d34671daad781a8edb544916083e68dc",
+      "size": 2579
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/trace/viewer/traceViewer.js",
+      "sha256": "be49680c54bfdb4b6e25db552e4927dba97a1a86c9e51ce78d164f56ff10ef1b",
+      "size": 10061
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/transport.js",
+      "sha256": "2b06df2a0ef2340852b693ef5bba3b98f8a988cbde5dfd0d6e6ad62e08e25276",
+      "size": 6697
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/types.js",
+      "sha256": "8daa2915fbdf51c6e3a08e0e4d808d672bdb5166f719a9157c343e64d87550cc",
+      "size": 1157
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/usKeyboardLayout.js",
+      "sha256": "d0c424c2856f64c1abfafb1b01985e32c027c364d41af29519a891a1b5ec4ed0",
+      "size": 7907
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/ascii.js",
+      "sha256": "0b7ad5b4adef3d0f64a5372ed2ad9cd778743474e4cef7fd9e68e825c07e1bad",
+      "size": 1751
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/comparators.js",
+      "sha256": "751e40a504202e06e2e0a7298a66ca1ffe27e7026cf8c6206c9679b87a7c9639",
+      "size": 7082
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/crypto.js",
+      "sha256": "0c145da88e7300555b77c10b6b1fa1090529019e11268d298a00514894c5f44d",
+      "size": 7581
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/debug.js",
+      "sha256": "7df4ded3602390556958cf4a9795b06217cc5ebcd17af7a3a7dfdcb2a56f4b3f",
+      "size": 1494
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/debugLogger.js",
+      "sha256": "0fb0eadc66df2ef6537bb873b7e2f278c2b2389a2bbb2cdc908c02dadd0cce79",
+      "size": 3838
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/env.js",
+      "sha256": "7606cb0eae1b89ce5e8b45399efbaf16723779a2714e74858eca9bb56f93e5ea",
+      "size": 2500
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/eventsHelper.js",
+      "sha256": "adbf2d345865f2c4156086345bc780f695659359ad110f32c58506f7a95eacc8",
+      "size": 1465
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/expectUtils.js",
+      "sha256": "e12b13057408c90c5bd92ce721ee2cf455c3ba0816017e16800ed49dcd7e901f",
+      "size": 5190
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/fileUtils.js",
+      "sha256": "33dcc28aa06a85e9eed175f1210a8142ea9bb495520e993403e390aba117c572",
+      "size": 6681
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/happyEyeballs.js",
+      "sha256": "09b06ef645ea809df49f26aa5c10d703b38abac286536c27672cfb709efacc42",
+      "size": 7423
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/hostPlatform.js",
+      "sha256": "c08f01de2ed3496e4cb6134b669562fd3b23e43da676f67cc83e2818a2654cc1",
+      "size": 6612
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/httpServer.js",
+      "sha256": "b346ea9ef21cc04a44e36615ef410c36f6c72caa86fd670380adf8277fdd7484",
+      "size": 7714
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/imageUtils.js",
+      "sha256": "4f1422b374bbdc903bff891d34c5144456e447e90e30ebff8a2b1fc1d426c168",
+      "size": 5468
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/image_tools/colorUtils.js",
+      "sha256": "dfdddc79f4559a097b5f1bb46dcafb3c823c63c78574ebd0941b3d61668b1f9e",
+      "size": 3015
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/image_tools/compare.js",
+      "sha256": "038688ba4f1a888e33f7538d325a39d8207a7ddf1e725f4b3060b7284ac537fe",
+      "size": 4607
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/image_tools/imageChannel.js",
+      "sha256": "dd5f5ca4e228aece109162686d103f53bb2e0fa2c0fb0208bddf450677809c7d",
+      "size": 2903
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/image_tools/stats.js",
+      "sha256": "5f4acfe8490fd1c7a8569274e2812f4bbc1adfa800647517e5c01c11c3ac95a0",
+      "size": 4019
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/linuxUtils.js",
+      "sha256": "4f507e66ec0bc8bf63d494d5d2bf1633691c7434483912507e7a5eb9337a50bd",
+      "size": 2740
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/network.js",
+      "sha256": "46a49a1c43e939051f2cf9fb3d19d3e2766d871878833166dca5fc70a0c855b5",
+      "size": 8787
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/nodePlatform.js",
+      "sha256": "e9f6eec0825b7c0740b0be7aad05ab61d3cb51632c6c11f5f8b79c1d1b0bdc0e",
+      "size": 5392
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/pipeTransport.js",
+      "sha256": "0f3d17e585ab0551a0b3f34c5cc54415b9cf52d7c81b43a3ee68039b3fe95dab",
+      "size": 2848
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/processLauncher.js",
+      "sha256": "da9cb41cc1605fca1e26c6a6212f01ef0af0125a9e97eecb70671bb3a8f1fd07",
+      "size": 9325
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/profiler.js",
+      "sha256": "449487e915ff08ff60642e3e8a01067960985adc201573d8608e44ec7fc0d4e7",
+      "size": 2516
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/socksProxy.js",
+      "sha256": "504def4ec741feedeccac03f08dfee735686c7f4846f110fb7563aa83d63bd99",
+      "size": 17519
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/spawnAsync.js",
+      "sha256": "217bb7d22c0b8a73ba06d8cd42bc55a443c2089db353d9fa80e284f6fd03944c",
+      "size": 1683
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/task.js",
+      "sha256": "957a25d42b68fe708b30f27f57cd0333a978591f0a1aae13378a921d929ea92a",
+      "size": 1607
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/userAgent.js",
+      "sha256": "99dc708b2ea62c14e7e18415a8223262becd1e77b9abcbc9a14f740f51ce9635",
+      "size": 4151
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/wsServer.js",
+      "sha256": "1d109f356be4cda23f284ba053f16fb91087335171e0038ed45849a4aec056c1",
+      "size": 4569
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/zipFile.js",
+      "sha256": "2d7e3104842f03c3569798d34f52ad1a653debdc670302da2d38c68b11659a3e",
+      "size": 2399
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/utils/zones.js",
+      "sha256": "493b0939e412239080b134e68c4845d625f66ed77b373cc2eb8059b7335c0669",
+      "size": 1916
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/videoRecorder.js",
+      "sha256": "381de6ef36a9d0cff708840a18db9cab91d9eb2e867146dcf871be260df58832",
+      "size": 4886
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/webkit/protocol.d.js",
+      "sha256": "6b7467f93c2627e3833867266eca9c25639231878e0544a2dd08c23e2ad07ff6",
+      "size": 751
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/webkit/webkit.js",
+      "sha256": "b909650336cb30edf5bcc137ff9a686fa65be4f1efe5f4359058667bda37213d",
+      "size": 4954
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/webkit/wkBrowser.js",
+      "sha256": "34527742e629cb7c2f9157caa6431fe8f32689b22b35f818024d3b81676f8882",
+      "size": 14081
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/webkit/wkConnection.js",
+      "sha256": "1bc8ffdff9701cda75182e8a18a90e7dce06c73eec5420f038cefb0295065dc8",
+      "size": 5206
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/webkit/wkExecutionContext.js",
+      "sha256": "04d8f0c073d10678357c1bd50885b13a5ac0434249e8283911e4b8cfddfe53ed",
+      "size": 6316
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/webkit/wkInput.js",
+      "sha256": "7fc2709e6a26e60d005d1458f0df3160f69a7bf7a2db55b739e69222e8ce800e",
+      "size": 5876
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/webkit/wkInterceptableRequest.js",
+      "sha256": "9a893ab1527cc4eae0d7b17c3e2004bbd3b44124a0ad042804ac68155c2a1fae",
+      "size": 7645
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/webkit/wkPage.js",
+      "sha256": "6bffed124c7513ff91df9a30d3f71887e57bfa4c15646ef9d8d846502bdb9749",
+      "size": 52314
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/webkit/wkProvisionalPage.js",
+      "sha256": "3c1f7b53ac2391c291e0b2783f19f62f1b9a25d1389a6b587c70884e00df84d6",
+      "size": 3648
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/server/webkit/wkWorkers.js",
+      "sha256": "68f773aa74de0565a31a4122a61df1aca13388bf026fea7f8d6131f97e1ae85f",
+      "size": 4353
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/third_party/pixelmatch.js",
+      "sha256": "7383ae817a69534f6e6729e654f7013c54cb863b0e2c65465213f3de83c327f6",
+      "size": 9501
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/ariaSnapshot.js",
+      "sha256": "96cf7f8e39a5c9bd912c65f8293cd118908fa532edd29f5e263f666b36bbe4b0",
+      "size": 15015
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/assert.js",
+      "sha256": "918208119d469550f0384c8858d3b5cb4cb0d7c81b4890f50e234ed74787db0e",
+      "size": 1126
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/colors.js",
+      "sha256": "455701e3f7323b4742fecca2ea67eef41b819bc05ea0dc3ee6af4a076ce58564",
+      "size": 2395
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/cssParser.js",
+      "sha256": "a1a47a8c04ac4456f29a9bb8516eb3bb4b131828a70f41b7f8d01565229aedd1",
+      "size": 9239
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/cssTokenizer.js",
+      "sha256": "12e589bbfc994957d0f8b18efb451ad173af6a36b54772cfb6f87ae31c3aeca3",
+      "size": 26850
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/headers.js",
+      "sha256": "41304e0bb0a0e9b0ee0b4a167bbfacd1592f1bc4d99b3c9c18dc93b7b5f93af9",
+      "size": 1895
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/locatorGenerators.js",
+      "sha256": "6821d0569a9cead7a7d356d70f4d4531182178cd7616277d68c778874aa95ca3",
+      "size": 26382
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/locatorParser.js",
+      "sha256": "19039d596a64ce77e62f0cace1ca3411946c68834a165914a610e589dad1e007",
+      "size": 9681
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/locatorUtils.js",
+      "sha256": "a82004d8937628c05bec84c61f245d7d027624b58c08abf91ed2319e63742670",
+      "size": 3503
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/lruCache.js",
+      "sha256": "6b7ca49c88c7d501884d1052d45289f2ef65ac7c2f15533deec4a3192c8b6d2f",
+      "size": 1721
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/manualPromise.js",
+      "sha256": "941649e4378c7acf507ba9fb87002715cd43bda58359edc827434c09cb48060f",
+      "size": 3402
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/mimeType.js",
+      "sha256": "9286025386f8c41bcbbeb3ffa1fdc6e2fc3737c339aa44a6b419095079714631",
+      "size": 15301
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/multimap.js",
+      "sha256": "eb2840c1182931cfb3bfb62ce4817003c52d3642e05d17fe02fc54f462cd25c0",
+      "size": 2095
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/protocolFormatter.js",
+      "sha256": "b7a554306caaaa94a99ea9d127c6718d44d2fb8ab61e6a2c57cf4285650e2e3e",
+      "size": 2944
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/protocolMetainfo.js",
+      "sha256": "0eadf5e883ff3999a6115ed6fce72492609d6576c57313b29e81bcd6b54f4add",
+      "size": 24476
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/rtti.js",
+      "sha256": "e376d934dfff437be1ffc3e8f23eed0e4ea4a27f2e2e3a0b0df288ec54bdd765",
+      "size": 1521
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/selectorParser.js",
+      "sha256": "6205503cbc67a66e548b996859758ded44f63a0ece91b2c9dff5807f66a9b4cb",
+      "size": 14046
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/semaphore.js",
+      "sha256": "39623fdc9444c0a8c9efe5d86e6c5d4d854e13b2579e884e63f390cce596e790",
+      "size": 1598
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/stackTrace.js",
+      "sha256": "ed6e3bd91d339584f7b3dc207c66de9e4fcf5cd3a76b7691828e489ac59397ea",
+      "size": 5326
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/stringUtils.js",
+      "sha256": "d31444e0e754c453d767e96f21c8cd842542d4d10e9f9911ec72dd6637108257",
+      "size": 7225
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/time.js",
+      "sha256": "0eebe61ffd113084f595545209536b7b354bff04faa0f8a7e0ab29ebc5fcc179",
+      "size": 1759
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/timeoutRunner.js",
+      "sha256": "614259ae1c7e2e0edb1e8c22176f2872de9aac4682b22be1d611dbe3bd3b9720",
+      "size": 2516
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/trace/entries.js",
+      "sha256": "c077f139a28b3fc903a587b42d8adfe4b99c4f2d2de94521ee2d4556a7ebe061",
+      "size": 745
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/trace/snapshotRenderer.js",
+      "sha256": "b11546188a376a5086974f167900780c2645e8a8905a58cea056be04106bd278",
+      "size": 23006
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/trace/snapshotServer.js",
+      "sha256": "d389439b7e6bba5b800373871612839bc4f2bb10497ef7ea2c619a25b26ba5b8",
+      "size": 4691
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/trace/snapshotStorage.js",
+      "sha256": "8185874e2f40ae3ed9da8de3d345a95a5e8fba92513de38ebe5e0203f5706d9b",
+      "size": 3588
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/trace/traceLoader.js",
+      "sha256": "09a27503602c6faa086792f2851958d6f8bbb808694868d8bb1b357c293c673f",
+      "size": 4902
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/trace/traceModel.js",
+      "sha256": "ac5da2665250e55b1aa6e5d56f04deeba9d4d8ceb34c2968d9b3c320a6030d9e",
+      "size": 13380
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/trace/traceModernizer.js",
+      "sha256": "b7be86aad989007300c1a31832a26e7faa93284af7c1baf4d1b5dbb43baec271",
+      "size": 13191
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/trace/versions/traceV3.js",
+      "sha256": "a86246b64ce1d1a753cbe3919f0771f0338e19cd08bc19a4355706370baa64bb",
+      "size": 745
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/trace/versions/traceV4.js",
+      "sha256": "89ea6a6dc71ed5656aaaa82ac170b8f5b3eb9c3c0873c1955c8e07bee2a91485",
+      "size": 745
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/trace/versions/traceV5.js",
+      "sha256": "334ab274ba96d2b17668047d1cc67711c7a16663aaf58ee7216152def33b94ed",
+      "size": 745
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/trace/versions/traceV6.js",
+      "sha256": "7bdc118ec31d991c49aac851a6df5e26a69d2a5751ca764f77341e0c0ddcb17e",
+      "size": 745
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/trace/versions/traceV7.js",
+      "sha256": "c89446f860232f81b5e997f840c427034d134da8ad23520bbed7c18f0dd18201",
+      "size": 745
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/trace/versions/traceV8.js",
+      "sha256": "b9bce8183651c45a703ab6ffeb6526da0e029b62cfb73af0e7f12e6c3a382dcc",
+      "size": 745
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/traceUtils.js",
+      "sha256": "c291f5bd2d74a85ffe088abae4eb582a460508ed5d2ddacc1a48fb6f64f9f07b",
+      "size": 2175
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/types.js",
+      "sha256": "4e4d8fa8a86983748bad7e158d3e58b2ba98806699a7fb66d04a644b7ae01e45",
+      "size": 741
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/urlMatch.js",
+      "sha256": "d612c86ca0ead7d61797966aac91c958fa6100f83026be963aeea3da713a7e3b",
+      "size": 6179
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/utilityScriptSerializers.js",
+      "sha256": "5dcac17c30fe7d83c7b279b4293dc624d42fb9cc269bd5e4187183e32f41508b",
+      "size": 7923
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils/isomorphic/yaml.js",
+      "sha256": "c789d8f3ad319f5336cc112a837661d11a6b6a54a7b949f60468f7c42a365102",
+      "size": 2520
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utils.js",
+      "sha256": "695e67505a0580f25dfbd6b263f814d8aadd4c55232a3dcdfa035388ee268fbd",
+      "size": 6392
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utilsBundle.js",
+      "sha256": "c14bb0a089f12a0ba43def0cfce6e8253148668046ec958f08dd734a6281d894",
+      "size": 3461
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utilsBundleImpl/index.js",
+      "sha256": "9aade0b0e00de83f90863d6bd915c9fc545f722657f7d925d4d3534569c65aee",
+      "size": 470200
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/utilsBundleImpl/xdg-open",
+      "sha256": "2e79a4d5171dd384d20a75b023dfe0e9f4330cdb5d441f6c3859a11fce3db51a",
+      "size": 25778
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/htmlReport/index.html",
+      "sha256": "fe70d3e2ebec9546a93622fb5c6020730e597412cdbfdaafce6a9fba1a2103db",
+      "size": 527464
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/recorder/assets/codeMirrorModule-DYBRYzYX.css",
+      "sha256": "70bf421a13e87857ca684bfa2cc55f06d7c5a50f71253a3ff1d74769b14a957e",
+      "size": 6421
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/recorder/assets/codeMirrorModule-DadYNm1I.js",
+      "sha256": "29576ea1ecb65a5886f6c53974b221395c520f9b4ed97adc3bceee5a6caab90a",
+      "size": 313009
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/recorder/assets/codicon-DCmgc-ay.ttf",
+      "sha256": "0f1d5219934e96e83b8db162d60b4d8c09b5de1e7d38031cbafe4a3c0f2889c9",
+      "size": 80340
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/recorder/assets/index-BSjZa4pk.css",
+      "sha256": "afa7d89ede13ec11ac07f8492b96fab3466d2ac71ab65682380881e6eae3d440",
+      "size": 92055
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/recorder/assets/index-BhTWtUlo.js",
+      "sha256": "c909272a4446c228fce4a85814aaa9ada47091df58cb5b09d545ce148937ace4",
+      "size": 363108
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/recorder/index.html",
+      "sha256": "f66c25f8e267679b96209f8f0e1eecfdf41e662fb1892b398a55ffba8acbc549",
+      "size": 1078
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/recorder/playwright-logo.svg",
+      "sha256": "6b0a4367bdeab10995bc239278f04c68c10e48adbec15e799e01909a0d66dcb9",
+      "size": 5033
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/assets/codeMirrorModule-a5XoALAZ.js",
+      "sha256": "7fa7b36aa0539fcfbc08a2410478610ac59db22716a5093b506430baa7a9f7d4",
+      "size": 313023
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/assets/defaultSettingsView-CJSZINFr.js",
+      "sha256": "212b6c02335b370bbc200c211ade1b44748db88f3232ff370b192c6aee551f18",
+      "size": 640870
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/assets/xtermModule-CsJ4vdCR.js",
+      "sha256": "4aa82b0448cef1cf951bbe0ac80bf2d2b7c5d279dd74bcc798a9e563e98e5295",
+      "size": 292244
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/codeMirrorModule.DYBRYzYX.css",
+      "sha256": "70bf421a13e87857ca684bfa2cc55f06d7c5a50f71253a3ff1d74769b14a957e",
+      "size": 6421
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/codicon.DCmgc-ay.ttf",
+      "sha256": "0f1d5219934e96e83b8db162d60b4d8c09b5de1e7d38031cbafe4a3c0f2889c9",
+      "size": 80340
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/defaultSettingsView.7ch9cixO.css",
+      "sha256": "720aa332b48bb329475a42fe0c1f94ee69ae54cff40550bf0e3422db49db4bc9",
+      "size": 110370
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/index.BDwrLSGN.js",
+      "sha256": "ea9dc27cc67a69c2f49d418da3f339c66a9e1ce3dc2eb14b201c7271995a41e4",
+      "size": 6492
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/index.BVu7tZDe.css",
+      "sha256": "d2c1b8bd3c3a95602fbab460860b5239f6baf6d6b70bc9a2a68ea88f5ba9636a",
+      "size": 1893
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/index.html",
+      "sha256": "9b5c3f348e8b07cf57b94cb92897b0f929e9e836ed444e9e1eeef86f6329e8da",
+      "size": 2283
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/manifest.webmanifest",
+      "sha256": "d8540500603a32a39fe7e5a0375dc0f9ebafd11118e06a846db7efc608223ab9",
+      "size": 429
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/playwright-logo.svg",
+      "sha256": "6b0a4367bdeab10995bc239278f04c68c10e48adbec15e799e01909a0d66dcb9",
+      "size": 5033
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/snapshot.html",
+      "sha256": "e192546675329f804bb9d4afbd96f7a1368e53cc42a05f0cc4a57949df7bc245",
+      "size": 935
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/sw.bundle.js",
+      "sha256": "7802aa86c13b0bbee2f7bf0584686b685914c271677889864af18f1670ae2e2e",
+      "size": 95179
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/uiMode.Btcz36p_.css",
+      "sha256": "bfe8330cc78eeb1b1c4d8983aab7068d725526e407903ee19e515996250cb221",
+      "size": 60239
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/uiMode.CQJ9SCIQ.js",
+      "sha256": "b252aab460c320d77954e5a0fb588a30dce98ba1e95b41f855b97709ebcc7524",
+      "size": 37370
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/uiMode.html",
+      "sha256": "34f183da065bf3c736ddab89752f0418989a50c5aab836445cffd6e8e217fe9b",
+      "size": 647
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/vite/traceViewer/xtermModule.DYP7pi_n.css",
+      "sha256": "7c5a01f382f76539fc9b4db6b18e18a7035741845fd14968c5cdc0a7e373d817",
+      "size": 4150
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/zipBundle.js",
+      "sha256": "90e428a7004452929e811020e788c749aa08132d618ec77759af79c1e4b53536",
+      "size": 1242
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/lib/zipBundleImpl.js",
+      "sha256": "9552c87b175ac3ce5a1eade1e3ebde4e7c2a37031253e4ecabecc51b4a24ddf6",
+      "size": 54340
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/package.json",
+      "sha256": "16a25dbd7368a87af8b58a45c6216b9cec5a91a72cf704533344701997ebde22",
+      "size": 1499
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/types/protocol.d.ts",
+      "sha256": "99a323dc5a6e506c78b69913b32beba93453bcd87aae8b507520234f387a4c30",
+      "size": 787755
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/types/structs.d.ts",
+      "sha256": "32727845ab5bd8a9ef3e4844c567c09f6d418fcf0f90d381c00652a6f23e7f6e",
+      "size": 2103
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/node_modules/playwright-core/types/types.d.ts",
+      "sha256": "af3c4dcb64b945e01285bc0494e1cfa384fac43b08713a56fc3043c8f861553a",
+      "size": 944714
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/package-lock.json",
+      "sha256": "a145fe8ed7808bc6bd212eb0bc2f92bfedcfa636a8fae3509e994d818c374f70",
+      "size": 1672
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/package.json",
+      "sha256": "bd1f0d3d2ca71eeb759d8fb311ac66eddeb54b13f8b08d897bba2c96d18cefc0",
+      "size": 219
+    },
+    {
+      "path": ".claude/skills/web-test/scripts/run.mjs",
+      "sha256": "73e5b87f5f2ab00254d817eeb708ada59df07e5bd4c66124d9d45e3a31554731",
+      "size": 2973
+    },
+    {
+      "path": ".claude/skills/web-unpublish/SKILL.md",
+      "sha256": "0529b00832663258678d7117db105cc0bf8cdda6c3df12ff1c63c614b41a7eae",
+      "size": 2727
+    },
+    {
+      "path": ".claude/skills/web-unpublish/scripts/web-unpublish.ps1",
+      "sha256": "5b11ed97c4e0a9228339b35a1cba6bb9e42200fa706ccdc8a63193ca44268d77",
+      "size": 5860
+    },
+    {
+      "path": ".claude/skills/web-unpublish/scripts/web-unpublish.py",
+      "sha256": "99907624f2a6979c920cfab8eb9d61d92cf75a8cc07f816c3ad98d828dc0cc1d",
+      "size": 7631
+    },
+    {
+      "path": ".claude/skills/xdto-compile/SKILL.md",
+      "sha256": "a2bf76f4dcccbb4679e8bc9759f95f5935fb3e6b1e8e4daae2331f6cd6d66727",
+      "size": 7202
+    },
+    {
+      "path": ".claude/skills/xdto-compile/scripts/xdto-compile.ps1",
+      "sha256": "574992c288989620c8c21e3eceb5e67ed0bf52e8ac4aaf3e9ce31dc23a3f7382",
+      "size": 59621
+    },
+    {
+      "path": ".claude/skills/xdto-compile/scripts/xdto-compile.py",
+      "sha256": "e89cce5c954c11851f805691a7a3156fe2c3c758bb3a05ff225b2a6a1d66df87",
+      "size": 61329
+    },
+    {
+      "path": ".claude/skills/xdto-compile/xsd-reference.md",
+      "sha256": "b15352e9a966d1b3730f1ab2396b73189d646b5ad8ca16867528e1cc5328ed3e",
+      "size": 5884
+    },
+    {
+      "path": ".claude/skills/xdto-decompile/SKILL.md",
+      "sha256": "5f3cf60c99d5163675217e06e03f49acab8d5dc4982c8531d886118732e40ef0",
+      "size": 3947
+    },
+    {
+      "path": ".claude/skills/xdto-decompile/scripts/xdto-decompile.ps1",
+      "sha256": "7622555294f9dc5ec4b50eb14fe6119e6ccda8304218d481dac4f00cea7bdac3",
+      "size": 21954
+    },
+    {
+      "path": ".claude/skills/xdto-decompile/scripts/xdto-decompile.py",
+      "sha256": "e9be26334e124449da8d6d086e8905c23d6b1097d0381e5d29e1a64d4f871a61",
+      "size": 23085
+    },
+    {
+      "path": ".claude/skills/xdto-edit/SKILL.md",
+      "sha256": "8abeffbf9a7b5112a2fbede9766aa5b112ae64fc0ca7672bb07e441d73ef8da6",
+      "size": 6313
+    },
+    {
+      "path": ".claude/skills/xdto-edit/scripts/xdto-edit.ps1",
+      "sha256": "1483b620c04da96b3a0043fa90108990ed1107336c360d4a4866c76eb43957fc",
+      "size": 33467
+    },
+    {
+      "path": ".claude/skills/xdto-edit/scripts/xdto-edit.py",
+      "sha256": "0bcc28ee710c9e769f6c34a9b1eacee203e9b2ca703fb3b147f15b1d033669be",
+      "size": 32378
+    },
+    {
+      "path": ".claude/skills/xdto-info/SKILL.md",
+      "sha256": "59f9e073a35a7c79a69612e65637ca130e162ae3938515e5b497a274a738ab68",
+      "size": 5557
+    },
+    {
+      "path": ".claude/skills/xdto-info/scripts/xdto-info.ps1",
+      "sha256": "6086df477b9e6e98d986c59375e88d036c8bdd32eff5da588b6502a0765d3946",
+      "size": 30033
+    },
+    {
+      "path": ".claude/skills/xdto-info/scripts/xdto-info.py",
+      "sha256": "7781da874169ec5b5e62bcc01cdff316c7bd8a459e54ba0294220bd20694944e",
+      "size": 30261
+    },
+    {
+      "path": ".claude/skills/xdto-validate/SKILL.md",
+      "sha256": "0c05f405ed473bc6d551f67d565587c8d538c9cb6402b1b371c58a8d0bcb0553",
+      "size": 2608
+    },
+    {
+      "path": ".claude/skills/xdto-validate/scripts/xdto-validate.ps1",
+      "sha256": "f9b4e757a1036fede800e78451c30deac858f7568854f5a59eb99ca016caa951",
+      "size": 23241
+    },
+    {
+      "path": ".claude/skills/xdto-validate/scripts/xdto-validate.py",
+      "sha256": "15ba9d3d5e017d64b31bb77ed300e8501e1f3644c2b2bb562e6cc3da92d813d2",
+      "size": 24894
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "d6d444f62e9061f7be575550b5f6fa163085ab696cadf0cc5022f21eef951e1c",
+      "size": 964
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "e1d8517691002bad67293250bd76338b34e4891698707d9fcbdc488f6e51bd79",
+      "size": 1096
+    },
+    {
+      "path": "README.md",
+      "sha256": "d7aa558fafce2f6ee179fde8082db35fe9a7fedfcf7572fc46f334f6f3cd4fec",
+      "size": 1464
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "0355a47719b18c703661167848e2ae18928e84abf41af4dc8034a0ab678f9856",
+      "size": 390
+    }
+  ],
+  "license": "MIT",
+  "localChanges": "none",
+  "name": "cc-1c-skills-py",
+  "runtime": "python",
+  "schemaVersion": 1,
+  "source": "https://github.com/Nikolay-Shirokov/cc-1c-skills",
+  "sourceCommit": "b024bf7291658584ea6c1581e253771d7b90f0f1"
+}

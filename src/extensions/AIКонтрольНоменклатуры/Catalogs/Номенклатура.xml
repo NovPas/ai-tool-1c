@@ -1,0 +1,981 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Catalog uuid="1b9706e8-dad3-41c7-80db-dadefe3497e0">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.Номенклатура" category="Object">
+				<xr:TypeId>86507b57-7762-4cd4-82f5-99be38c53bac</xr:TypeId>
+				<xr:ValueId>26cbe457-0744-4d4c-b84e-f75b9fd4935c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.Номенклатура" category="Ref">
+				<xr:TypeId>06b5cae0-dfb3-432e-abb0-7ffe4085fced</xr:TypeId>
+				<xr:ValueId>2444bbf8-8dcb-4c79-b0b4-0233374443c2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.Номенклатура" category="Selection">
+				<xr:TypeId>9c16e890-854b-4377-8383-c3453d0e9d73</xr:TypeId>
+				<xr:ValueId>4fb1c9a7-a99d-4727-b65d-d4b6f1a1f6c0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.Номенклатура" category="List">
+				<xr:TypeId>5aa17273-8c9c-45fe-8c62-6bf54f3553f3</xr:TypeId>
+				<xr:ValueId>ed445e0c-3ae7-4d3e-98bf-de53a2ec8e3f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.Номенклатура" category="Manager">
+				<xr:TypeId>1940f942-e29c-4b45-894e-d7a379a52577</xr:TypeId>
+				<xr:ValueId>8f4e095c-38a9-415a-a335-1f0c1096d94b</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Номенклатура</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>bea7f781-5f18-4219-997c-9a767fb284be</ExtendedConfigurationObject>
+			<Hierarchical>true</Hierarchical>
+			<CodeLength>11</CodeLength>
+			<DescriptionLength>100</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Variable</CodeAllowedLength>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="e6050790-d8e7-423f-a038-9856ec887adc">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЕдиницаИзмерения</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>29ee8eb2-cd83-4cc1-b40d-4e152378ea5c</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.КлассификаторЕдиницИзмерения</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="2326f8bb-1496-420d-86c5-e2029ae5b668">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Артикул</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>943e74c4-655a-4b9c-b82e-7e5efda13c74</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>50</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6b5f9f15-17b7-4536-b512-81515ad7d242">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВерхняяГраницаОстатков</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3b7ea8f7-3890-4b83-9215-6e04aea54a22</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>15</v8:Digits><v8:FractionDigits>2</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="16525359-18ab-42d3-974a-48b457db1ae6">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Вес</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c5e9b842-544a-44f2-ab17-9f8914c321c7</ExtendedConfigurationObject>
+					<Type><v8:TypeSet>cfg:DefinedType.Вес</v8:TypeSet></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="c7d07647-ac41-4d81-859e-ab0cd2391cdc">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Весовой</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>165addcf-6131-40df-99fc-ec736fc2ffa8</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="fc37a6e9-c62c-4d3d-8614-52ea08cfd010">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВесПоСертификатуТовара</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a9d9ba02-02c1-4eaa-a2b1-8ee3531c5ec9</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>21</v8:Digits><v8:FractionDigits>11</v8:FractionDigits><v8:AllowedSign>Any</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="3837f659-a53b-488f-9f98-9b8496386d6c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидАлкогольнойПродукции</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>be8db162-636d-4966-9ad7-c9c779ac99df</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.ВидыАлкогольнойПродукции</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="54481b2a-3f78-4e57-aff9-fa1b64a35f2f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидМаркировки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>cc76fbbd-9dcc-4c9c-aaab-4382d497cc45</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:EnumRef.ВидыМаркировки</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="095e7dc0-38c5-469a-8bb5-da861be3552a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидПодакцизногоТовара</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ed93cf89-e2bb-43aa-a4b7-c521dbdcb423</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:EnumRef.ВидыПодакцизныхТоваров</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6b346e81-55a1-491c-9ffe-50bcf50bd762">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидПродукцииИС</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4aa1b773-ba2d-442e-a9ea-cb0874122060</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:EnumRef.ВидыПродукцииИС</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="9347478e-14dd-4062-8acd-93b3e5c0df6c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>АвтоматическиГенерироватьПартии</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>afac85be-333c-43af-b698-a26b03cb038b</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="a41f5ac2-e99b-4b57-b38d-5e6c04193264">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВыписыватьГарантийныйТалон</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7131d585-dfd4-429d-8705-61ea6c1a0f08</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="3ed20be8-7c8b-4273-92a6-766cf63ebc31">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Высота</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f21ff321-715f-4a5b-944b-2b848961de15</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>10</v8:Digits><v8:FractionDigits>1</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="d035b2cb-3daf-42a2-a37e-dc0dfbf7606f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ГарантийныйСрок</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>35f803ff-aa75-4774-a3f2-d34b001eaa5e</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>5</v8:Digits><v8:FractionDigits>1</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="8ba07368-1798-4e99-8dc0-85e878200bcd">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаОкончанияДействия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fa8ed1a4-c08d-4862-802d-fd098400a884</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="be01edfc-2af5-4671-bee5-f8d9ee610141">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Длина</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b6172ca7-1aac-4ae9-923c-78be3ad52817</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>10</v8:Digits><v8:FractionDigits>1</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="270b48eb-0024-4d82-9e7a-c19717aba9ea">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Договор</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f7aa0582-656a-4aa9-94a6-81a19b37b0d6</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.ДоговорыКонтрагентов</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="384a5495-af79-4452-9f8f-20b0f19ea7fc">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЕдиницаДляОтчетов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2adba256-dc9d-4c06-95f0-e290989ff6bd</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.ЕдиницыИзмерения</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="d426dc0c-6836-4ba8-9a05-fd680aacbca5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЕдиницаДляЦенников</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3fdcf8d8-6d98-4318-9e0c-5636706b1545</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.КлассификаторЕдиницИзмерения</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="2f42caa3-2c26-42d7-9369-4b5416c1cbd6">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НаименованиеПолное</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c14397a9-756b-499c-a0cb-dffb36b39d37</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>0</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="651d3d45-5e7f-45b0-968d-55730f7c5487">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЕдиницаИзмеренияДляРасчетаАкциза</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c1153c04-4082-448e-a44e-8bd2c52c3769</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.КлассификаторЕдиницИзмерения</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="eb3dd2bd-f1c7-4cbf-9ac7-0eb1dd1ffafc">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗапретитьВводДробногоКоличества</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>dc4740f3-246d-4984-8660-96168ae976ab</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="1c71c18a-ee9b-42a9-9ae5-e7701245d9ee">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Знаменатель</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9dc8179d-c845-4add-8622-6b892c27668a</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>15</v8:Digits><v8:FractionDigits>3</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="98857b79-106c-4fa9-a314-1893ae13a6a6">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Изготовитель</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0a429ceb-c946-4c42-bd94-26922165300e</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.СтруктурныеЕдиницы</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="5a7abc4a-36d4-4d01-84c9-71ed63bf3b2a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИсключитьИзПрайсЛистов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f20dc94b-4121-4341-9b36-d3555e7c9e9a</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="ea75a22e-46c3-4464-b46d-e941429ec2ac">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИспользоватьДатуПроизводстваПартии</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>945baa9d-bf14-4e72-9c97-070c30c65fe7</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="b1c5c7b7-8731-48d4-a725-99bb7f510867">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИспользоватьЗаписьСкладскогоЖурналаВЕТИСПартии</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9d436075-b055-4f1e-8b6a-d33721df55b9</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6ea3d593-1d8c-452d-b049-715660c564c5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИспользоватьИдентификаторПартииВЕТИСПартии</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>57460467-9af0-4d85-8468-3b48b0eead62</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="a9c81b13-b491-45d2-95ad-bd8e225a51dd">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИспользоватьПроизводителяВЕТИСПартии</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>cf1f9f62-d865-4caf-a793-9f2630da3317</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="f3946be9-d522-4de9-8b21-6a99fa9350ac">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИспользоватьСерииНоменклатуры</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>501ec8d0-f433-4e78-8667-b7ba36ab1f63</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="3f8f66d0-e56f-4443-9980-8657bf2c2ca0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИспользоватьСрокГодностиПартии</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>37cdf65d-15f9-48dd-8c34-fff1078676fd</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="3b4ed3f7-02d8-455d-94df-95cda2ba6737">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИспользоватьХарактеристики</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>eabbc395-20ec-4d94-8a18-9b2813338d54</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4cebee23-9982-4682-8eab-31d60a8ed156">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КатегорияНоменклатуры</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>684049cc-bea4-46ee-b11f-a71286339275</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.КатегорииНоменклатуры</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="2fa68489-45a6-4f52-8ba5-58c146b0f57a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КиЗГИСМGTIN</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9a371c0e-572a-43ac-912e-5442a32624b2</ExtendedConfigurationObject>
+					<Type><v8:TypeSet>cfg:DefinedType.GTIN</v8:TypeSet></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="df156472-e53c-44a7-ad7c-029ed31f8373">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КиЗГИСМВид</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>de6cb60e-122c-45c2-9abd-6f78c0d8369a</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:EnumRef.ВидыКиЗГИСМ</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="332702a9-5ebb-4d61-a506-9c8aafa16e3c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КиЗГИСМРазмер</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>795fd099-06a6-4917-ab73-a1da92c3d327</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:EnumRef.РазмерыКиЗГИСМ</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4928ba03-e138-400c-9e67-a657d44f6760">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КиЗГИСМСпособВыпускаВОборот</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>93120df1-ab8d-45e4-8786-087028a3f49a</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:EnumRef.СпособыВыпускаВОборотГИСМ</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="a61bd70e-5d13-48e4-92a1-f63f46f18faf">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КодВидаПодакцизногоТовара</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e9ac0bf8-8ba9-4bab-9e12-d78bcdfcaa82</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.КодыВидовПодакцизныхТоваров</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="0a48803d-3879-41c6-b8b1-cd9366bdd9cf">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КодМедицинскогоИзделия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>cba6b98a-c997-4e65-a25a-26448056901e</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>13</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="cd8d5e21-fba4-4f6f-b822-9cc5ca0a5a27">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КодОКПД2</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d876c34e-500f-4e7f-be29-431c6d176aa8</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>12</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="a9c95e52-2f9b-42e4-9e56-e979e54a6025">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КодТРУ</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2864aa9b-d092-45d5-80c1-a25bbab1fb82</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>255</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4f93e216-3dd5-470f-8e99-e15347d4191f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КоличествоПериодовДействия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a3112817-6731-4165-938c-986eb5fc4dd8</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>3</v8:Digits><v8:FractionDigits>0</v8:FractionDigits><v8:AllowedSign>Any</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="0c201ad9-d1de-41c6-a42a-18aa92e19491">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Комментарий</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>25d2b654-7af2-4ff9-9565-690f90e3301d</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>0</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="c4165ede-e1c3-4516-9c98-5a5b6618f240">
+				<Properties>
+					<Name>AIКН_ТребуетПроверкиИИ</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Требует проверки ИИ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillFromFillingValue>false</FillFromFillingValue>
+					<FillValue xsi:type="xs:boolean">false</FillValue>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+					<Use>ForItem</Use>
+					<Indexing>DontIndex</Indexing>
+					<FullTextSearch>Use</FullTextSearch>
+					<DataHistory>Use</DataHistory>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="c7e2ab4e-3a2d-4cc9-9c4e-6542bf1ca800">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КоэффициентПересчета</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ea80460a-ea4e-43f9-af6b-b48898826ce3</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>10</v8:Digits><v8:FractionDigits>6</v8:FractionDigits><v8:AllowedSign>Any</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="f45bd467-80ad-44fa-8815-c43f52e50ade">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Крепость</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>db2f5433-d12b-45b9-85d9-c59ba7994107</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>5</v8:Digits><v8:FractionDigits>3</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="5724c052-276a-42ce-a49e-26b041f52c5e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>МетодОценки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1272ae5d-3d76-41d7-8089-96b9d0e2171d</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:EnumRef.МетодОценкиЗапасов</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e0c8795c-6adc-4610-a9a6-8bad6c255c7c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтранаПроисхождения</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b7a20330-3d7b-48a8-ad27-9b401b40d2d1</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.СтраныМира</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="ba7e7824-46b8-4101-bf11-04b91195957b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НаправлениеДеятельности</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4a820996-d36c-4681-a90e-8bddd53206e6</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.НаправленияДеятельности</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="fd7eb9c9-ff4f-43ee-b869-8451d016e25f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Недействителен</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>10add62f-df6c-44d4-a086-eb92ce5f478b</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="1eceb7bc-a62c-4373-a0aa-bfb5f2d2433e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НижняяГраницаОстатков</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>55d1b208-d38a-4553-ba2c-87f6cd82c9f0</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>15</v8:Digits><v8:FractionDigits>2</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="5016f26d-f1b9-4ab6-b083-9d97b1b36d0f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Номинал</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1ac16af2-1e35-4a45-8878-89aaac2adbf1</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>15</v8:Digits><v8:FractionDigits>2</v8:FractionDigits><v8:AllowedSign>Any</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="0c15a70e-2b55-4b22-a226-ad4b3ae98061">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НормаВремени</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d8e94c18-a135-4478-875a-51130c2f7909</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>10</v8:Digits><v8:FractionDigits>3</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6b55d8eb-9e1b-4f9c-b06a-e397613b3cca">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Объем</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a74696bf-5501-4ca5-88cb-7bfa51d5ba5c</ExtendedConfigurationObject>
+					<Type><v8:TypeSet>cfg:DefinedType.Объем</v8:TypeSet></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="476fa0e4-262d-4259-822a-f86a88edd240">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОбъемДАЛ</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e14e8f32-3b0f-40c3-b776-9ee1ea940449</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>18</v8:Digits><v8:FractionDigits>6</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="dd53e5c9-9717-4185-a0e4-a22a4a8fbd57">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Периодичность</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>422e79ee-74bf-40e9-854c-4239c18444a1</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:EnumRef.Периодичность</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="70df3eb1-d366-4dc3-b7b1-63b578345854">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПодакцизныйТовар</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4199e1e3-0d08-44b0-bea5-829917d11488</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="453e852e-7150-4f22-acec-5c54ab7b8cb8">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПодконтрольнаяПродукцияВЕТИС</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2e59924a-87b1-4747-8beb-999fbd5dcaf1</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="2bbfcf4d-0603-4a3c-9d44-9dd1f2169558">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Поставщик</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c714b2ec-44f0-4d97-9f0f-b2917a0fd654</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.Контрагенты</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="24dce2e4-dcb2-4f1f-8862-c0c08052e624">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПризнакПредметаРасчета</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a1497f9f-73d6-4983-8dc4-84b838e04e4e</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:EnumRef.ПризнакиПредметаРасчета</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="fdd96665-80b6-481a-bd84-78634111964a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПриходоватьПодарочныйСертификатПриОплате</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>71056fbe-e08e-4644-a281-cbffcd129812</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e92ed97f-efdc-4ef8-8a40-749d4503b6a0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПроверятьЗаполнениеХарактеристики</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0dd72a9e-1f77-4a57-ab87-47b982a2a7d8</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6e2feb0e-3876-4fda-8ed6-9f02ac4be310">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПродаетсяВРозлив</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>aaf9abf5-4776-4a98-8ad0-f3899f84dfca</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="eb8e6760-a32d-42cf-b4ad-563438fdb05a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Производитель</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1f52ee2f-d234-4dd7-88f8-fbb2388755da</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.Контрагенты</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="2a953b78-c2de-4f2d-b41a-1202c6547976">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПроизводительИмпортерАлкогольнойПродукции</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9a1e739f-e9a5-472f-8caa-fe208335c2cf</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.Контрагенты</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="edea24f6-9b4f-436b-9c26-66fbd23a8ea9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПрослеживаемыйКомплект</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0f38c4f4-7dbe-4dbb-96ff-5d98af78fafb</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="d71316d2-fb99-42a7-8d36-2f2e72e6e14d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПрослеживаемыйТовар</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>16c008e3-897b-4e95-aff6-a20b589e1248</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e0508ac2-7712-4235-a224-65fc1eb570ae">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>РеквизитДопУпорядочиванияУНФ</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ec0d1e8e-655e-4381-8bff-36d97ee50c71</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>7</v8:Digits><v8:FractionDigits>0</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6b671765-318a-4ba0-8143-16f934e94c5a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Склад</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2422f318-d2d7-4825-8a73-3422fb7c9b76</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.СтруктурныеЕдиницы</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="65ffa8dc-2c6b-474c-b713-fdeeb1ff6b90">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СпособПополнения</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>162fcfbc-81f7-4247-a636-ea2f863673b1</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:EnumRef.СпособыПополненияЗапасов</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="0a904518-6089-4c6d-8d7c-6715d0f39a6f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СредствоИндивидуальнойЗащиты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fab97546-7703-459e-ab65-8acadfeeb25e</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="3b315ab2-1eea-4edf-90d4-f2f3ddb0d116">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СрокДействияФлагаНовинка</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>16c4df07-03dc-4fab-b5f3-f5da9760ad34</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="02b5e170-4124-4728-8fc4-f5f669becb1c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СрокИсполненияЗаказа</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e4906827-1a4e-4c7c-afdc-e652546cf903</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>10</v8:Digits><v8:FractionDigits>0</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="d512824d-8850-48ef-9fd8-0b9ae7be66bd">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СрокПополнения</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>cf4cac86-4a08-4439-82dc-b647c0606794</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>10</v8:Digits><v8:FractionDigits>0</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6410d013-eeb6-4c53-b723-a8da03c06395">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидСтавкиНДС</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>27d64301-1b5e-4ac9-82b2-fc31566ecc01</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:EnumRef.ВидыСтавокНДС</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="5abdb038-2cfd-4f11-9138-51c6b40521d8">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТипНоменклатуры</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>142f8ba7-a38b-4348-9c20-d7d426b19366</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:EnumRef.ТипыНоменклатуры</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="21fe0bd9-9fa1-49c3-ab71-81f12c2ea5cf">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТипСрокаДействия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>21e4936d-63e5-413f-8cf4-f2d61af7d065</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:EnumRef.СрокДействияПодарочныхСертификатов</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="15306adf-3d83-4a3c-88a5-dea1de04facd">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТНВЭДГИСМ</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9d20501b-f600-493d-8891-821135330684</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>14</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6ccf0511-7614-4088-82fb-caa41fc3f271">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТоварнаяНоменклатураВЭД</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>aeea4294-1294-4ffc-b085-1ab4932f9030</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.КлассификаторТНВЭД</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4963967a-0c60-44cd-ab6a-c72d6f9efed8">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТолькоПоддержкаОстаткаПриРасчетеПотребностей</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>86b7ba32-0830-443f-af24-3f9b05f071a7</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4b99b1f0-eca4-4cb8-b99c-97fe2547eeb4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ХарактеристикаЦен</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0e7b7749-6b23-45b7-8104-a9fe7517f837</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.ХарактеристикиНоменклатуры</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="301b5063-a53a-4478-b92b-30ddbd37c629">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЦеноваяГруппа</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9a67ba32-2b9e-4e6a-9c20-7ddee1ad0951</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.ЦеновыеГруппы</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="3f4ff27f-8e9e-4093-b027-14a77c2a94e9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЧастичноеПогашение</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6500c7e6-6630-469e-b244-c9de0e51da14</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="59668ab1-b903-4309-bba6-1760175e59e5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Числитель</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b053e74f-833b-42f8-88bc-4809faa630ee</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>15</v8:Digits><v8:FractionDigits>3</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="defd95cc-e544-431b-a722-a8b97d20e48f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Ширина</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9ee9a54f-4c2c-4fe3-b88f-73e8003f88a0</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>10</v8:Digits><v8:FractionDigits>1</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="07e9fc91-7fa7-4898-afdd-ce136e9555e0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЭтоАгентскаяУслуга</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>65ca97c5-e490-44a8-a37a-de6b566e8e85</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="556da21e-2805-4d25-af07-c418503c0675">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЭтоНовинка</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7be5d27d-4a09-4540-905d-fb82b3c41044</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="954eb899-f0d4-4d44-b634-18822b7bd78c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Ячейка</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8c6e695d-2b4a-4304-809b-8acce08e0f4f</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.Ячейки</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="41711907-2a58-4c5c-aec1-cb9f47326875">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПодарочныйСертификатПринимаетКОплатеТолькоОрганизациеяЭмитент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b6a3937c-5b72-4bbb-8351-e0035be6450b</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4757d972-05b3-4f6a-b410-100addd870c4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПрепаратОтпускаетсяПоДокументу</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>eb6babf2-4cf5-4745-a61e-bd3316871b98</ExtendedConfigurationObject>
+					<Type><v8:Type>xs:boolean</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="fe584919-d080-4b88-81d0-def4b8412a9f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Операции0</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>15c60219-deb9-472b-ade1-0b8d096f6f55</ExtendedConfigurationObject>
+					<Type><v8:Type>cfg:CatalogRef.Операции0</v8:Type></Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаЭлемента</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

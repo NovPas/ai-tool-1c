@@ -1,0 +1,24 @@
+{
+  "КаталогФич": "/home/novpas/Projects/ai-tool-1c/features/ai-control-nomenclature.feature",
+  "ВыполнитьСценарии": true,
+  "ЗавершитьРаботуСистемы": true,
+  "ЗакрытьTestClientПослеЗапускаСценариев": true,
+  "ДелатьОтчетВФорматеjUnit": true,
+  "КаталогВыгрузкиJUnit": "/home/novpas/Projects/ai-tool-1c/reports/vanessa-20261203-235408",
+  "ВыгружатьСтатусВыполненияСценариевВФайл": true,
+  "ПутьКФайлуДляВыгрузкиСтатусаВыполненияСценариев": "/home/novpas/Projects/ai-tool-1c/reports/vanessa-20261203-235408/status.txt",
+  "ДелатьЛогВыполненияСценариевВТекстовыйФайл": true,
+  "ИмяФайлаЛогВыполненияСценариев": "/home/novpas/Projects/ai-tool-1c/reports/vanessa-20261203-235408/steps.log",
+  "ДиапазонПортовTestclient": "48250-48299",
+  "ДанныеКлиентовТестирования": [
+    {
+      "Имя": "AI Tool 1C",
+      "Синоним": "AI Tool 1C",
+      "ТипКлиента": "Тонкий",
+      "ПутьКИнфобазе": "File=\"/opt/1c-data/retailDemo\";",
+      "ПортЗапускаТестКлиента": 48250,
+      "ИмяКомпьютера": "localhost",
+      "ДопПараметры": "/N\"Администратор\" /Lru /VLru"
+    }
+  ]
+}

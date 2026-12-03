@@ -1,0 +1,8 @@
+ДанныеМенеджераТестирования. PIDTestManager = 100556
+Фича: /home/novpas/Projects/ai-tool-1c/features/ai-control-nomenclature.feature
+0% 
+	Start: 03.12.2026 23:54:19
+	Сценарий: Номенклатура для проверки ИИ не записывается без комментария
+		ПодключениеTestClient:порт <48251>
+Закрытие клиента тестирования.
+Имя: AI Tool 1C

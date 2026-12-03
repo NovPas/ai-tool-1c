@@ -1,0 +1,26 @@
+.v8-project.json
+.env
+.env.*
+!.env.example
+reports/*
+!reports/.gitkeep
+!reports/*.md
+!reports/vanessa-20261203-235408/
+!reports/vanessa-20261203-235408/**
+*.dt
+*.cf
+*.cfe
+*.epf
+*.erf
+__pycache__/
+*.pyc
+.venv/
+.kilo/local.jsonc
+offline/cache/
+offline/runtime/
+dist/
+work/
+
+# Vendored 1C artifacts are intentional exceptions.
+!vendor/**/*.cfe
+!vendor/**/*.epf

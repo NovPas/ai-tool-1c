@@ -1,0 +1,64 @@
+{
+  "components": [
+    {
+      "license": "BSD-3-Clause",
+      "name": "vanessa-automation",
+      "tagCommit": "a9625b83adfe0612da2adf750d82ca7993d73a70",
+      "version": "1.2.043.45"
+    },
+    {
+      "license": "LGPL-3.0",
+      "name": "onec-client-mcp-devkit",
+      "tagCommit": "9e0459106f9fd3649b72ed222a0da434a72bc7ca",
+      "version": "0.6.6"
+    },
+    {
+      "name": "VAExtension",
+      "version": "1.32"
+    }
+  ],
+  "files": [
+    {
+      "path": "docs/COURSE_STARTER_README.md",
+      "sha256": "dbff00da2817d70037b578b82bcb6da40b7df9df3f7f5038ea1bf51a87e1b742",
+      "size": 4570
+    },
+    {
+      "path": "licenses/onec-client-mcp-devkit-LICENSE",
+      "sha256": "f831e7eed577481687a9bc0b48024e5e40b6f655fcde073ede964b50be5d55d9",
+      "size": 7815
+    },
+    {
+      "path": "licenses/vanessa-automation-LICENSE",
+      "sha256": "71224b971106e7a984aacb9d96228a4e6c61293960674516da109c78da2b83e7",
+      "size": 1513
+    },
+    {
+      "path": "runtime/VAExtension.1.32.cfe",
+      "sha256": "3a90c163f7b7c4852e2a74a1fb4270276310add974fbe443059152e7417e1fc4",
+      "size": 99706
+    },
+    {
+      "path": "runtime/client_mcp.cfe",
+      "sha256": "eaf065440a32a60eaa07c78fe7ed39c6b2c331db915e91328391af07364422fe",
+      "size": 6335265
+    },
+    {
+      "path": "runtime/vanessa-automation-single.epf",
+      "sha256": "4173a2a2b3690d05a2261015e09bc7837b0904cf1493ce2c28c56431e8dfb9fa",
+      "size": 23765289
+    },
+    {
+      "path": "sources/onec-client-mcp-devkit-v0.6.6.tar.gz",
+      "sha256": "1b698bb7a616bea36c27dc573892f36739df6e3dbf89a4735b4618e325803e04",
+      "size": 11139754
+    },
+    {
+      "path": "sources/vanessa-automation-1.2.043.45.tar.gz",
+      "sha256": "be17a65f9240ed34e2f807f574f0cd88809019430e1f4b988f2247d4d7c556cd",
+      "size": 16025847
+    }
+  ],
+  "name": "vanessa-offline-kit",
+  "schemaVersion": 1
+}

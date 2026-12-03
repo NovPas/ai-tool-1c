@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Catalog uuid="8c57dc22-61d0-4a0f-aac9-8a6c214e9c51">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.НаборыЕдиницИзмерения" category="Object">
+				<xr:TypeId>1eb41306-e910-4340-b714-73ef6fe5e222</xr:TypeId>
+				<xr:ValueId>c35012e6-ee3d-43ca-b635-83295ad939d6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.НаборыЕдиницИзмерения" category="Ref">
+				<xr:TypeId>72cc25e4-ad3f-4250-ae42-adbbd0bf80b3</xr:TypeId>
+				<xr:ValueId>e62612f7-aaf0-45a7-92da-34a6f8d34b72</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.НаборыЕдиницИзмерения" category="Selection">
+				<xr:TypeId>1a59a07a-7da0-4e7a-8840-f98bf7319d9e</xr:TypeId>
+				<xr:ValueId>6999a943-d256-4290-8fad-ba2898932d39</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.НаборыЕдиницИзмерения" category="List">
+				<xr:TypeId>d7e35e5b-8eff-42ea-b9ac-309ad95128c8</xr:TypeId>
+				<xr:ValueId>70c2d94c-0a98-4b46-a559-1a8b40ed9622</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.НаборыЕдиницИзмерения" category="Manager">
+				<xr:TypeId>0ff46aab-af28-4966-8bb9-952dd36fdb2f</xr:TypeId>
+				<xr:ValueId>8f097d1f-5e81-4fd4-809d-f6c28cd7e1aa</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>НаборыЕдиницИзмерения</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>0f407830-9fbb-4c98-9672-9e11a4995e66</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>
