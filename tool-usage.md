@@ -26,3 +26,8 @@
 | 2026-12-03 | cc-1c-skills:`db-cfe-admin` | Отключить только SafeMode MVP и проверить применимость/модули | Да: свойство MVP; защита от опасных действий осталась включена; checks 2/2 |
 | 2026-12-03 | testing-with-vanessa, Vanessa MCP `run_scenario` | Интерактивный Green | Только UI; запись номенклатуры заблокирована расширением |
 | 2026-12-03 | testing-with-vanessa, `tools/vanessa_run.py` | Свежий batch Green с status/JUnit | Только UI и отчёты; `status=0`, JUnit 1/0/0 |
+| 2026-12-04 | visualize | Сохранить Mermaid-схему архитектуры Vanessa и MCP | Нет; изменены только файлы проекта |
+| 2026-12-04 | onec-offline-project | Проверить `doctor`, vendor manifests и offline audit перед переносом MCP | Нет |
+| 2026-12-04 | cc-1c-skills:`cf-info`, `meta-info` | Повторно проверить фактическую `retailDemo` и структуру HTTP-сервиса перед созданием расширения | Нет; один первоначальный путь `meta-info` был неверным, повторный вызов успешен |
+| 2026-12-04 | cc-1c-skills:`cfe-validate`, `meta-validate` | Проверить переименованное read-only расширение `AIСервисДанных` | Нет; CFE 0 ошибок, 4/4 объектов прошли |
+| 2026-12-04 | cc-1c-skills:`db-cfe-admin list` | Исключить конфликт нового расширения с установленными в `retailDemo` | Нет; список не получен из-за отсутствия GTK/Xvfb, прямой ibcmd потребовал интерактивную аутентификацию |

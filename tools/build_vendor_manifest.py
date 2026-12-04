@@ -58,6 +58,13 @@ def main() -> int:
             {"name": "VAExtension", "version": "1.32"}
         ]
     })
+    write_manifest(ROOT / "vendor/onec-data-mcp", "manifest.json", {
+        "schemaVersion": 1,
+        "name": "onec-data-mcp-runtime",
+        "sourceLock": "src/mcp/onec-data-mcp/package-lock.json",
+        "platform": "portable-javascript",
+        "localChanges": "production dependencies only"
+    })
     write_manifest(ROOT / "offline", "manifest.json", {
         "schemaVersion": 1,
         "name": "windows-x64-offline-kit",

@@ -41,3 +41,13 @@
   стабильное имя TestClient-профиля `AI Tool 1C`; unit-тестов 8/8;
 - получены интерактивный и пакетный Vanessa Green; финальный пакет:
   `status.txt = 0`, JUnit `tests=1`, `failures=0`, `errors=0`.
+- добавлена Mermaid-схема текущей архитектуры Vanessa и MCP в
+  `VANESSA_WORKFLOW.md`.
+- собственная разработка `onec-objects` перенесена как `onec-data-mcp`, а
+  расширение переименовано в `AIСервисДанных` с префиксом `AIСД_`;
+- первый контур сервиса данных сделан read-only: 7 MCP-инструментов и 7 GET
+  HTTP-методов, без write-инструментов, POST-маршрутов и учебного промпта;
+- добавлены офлайн production-зависимости MCP, manifest и скрипт подготовки
+  runtime без `npm install`; подготовлено выключенное подключение `onec-data`;
+- XML расширения прошёл `cfe-validate` и `meta-validate`, TypeScript собирается,
+  4/4 несетевых групп MCP-тестов проходят.

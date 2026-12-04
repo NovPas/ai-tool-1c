@@ -15,6 +15,7 @@ cp .v8-project.json.example .v8-project.json
 python tools/ai1c.py doctor
 python tools/ai1c.py verify-vendor
 python tools/ai1c.py offline-audit
+python tools/prepare_onec_data_mcp.py
 ```
 
 После настройки путей в `.v8-project.json`:
@@ -37,6 +38,8 @@ python tools/mcp_call.py --list
 - Vanessa Automation `1.2.043.45`;
 - `client_mcp` `0.6.6`;
 - `VAExtension` `1.32`;
+- read-only `onec-data-mcp` и исходники расширения `AIСервисДанных`;
+- закреплённые production-зависимости `onec-data-mcp` без сетевой установки;
 - исходные архивы и лицензии Vanessa/client_mcp;
 - проектные skills и настройки Kilo;
 - скрипты проверки целостности и офлайн-аудита.

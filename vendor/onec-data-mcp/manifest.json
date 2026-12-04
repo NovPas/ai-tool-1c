@@ -1,0 +1,19 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "11c0f71f7d3b51426810c7268c7b20525b2d6065026f4ef21127db3de843cc70",
+      "size": 803
+    },
+    {
+      "path": "runtime-node-modules.tar.gz",
+      "sha256": "1a51bad46a6bd0cf3cc4ef1de5227b905f1850200848ae20c7729fc2d2909fbc",
+      "size": 3702006
+    }
+  ],
+  "localChanges": "production dependencies only",
+  "name": "onec-data-mcp-runtime",
+  "platform": "portable-javascript",
+  "schemaVersion": 1,
+  "sourceLock": "src/mcp/onec-data-mcp/package-lock.json"
+}

@@ -21,5 +21,18 @@ Kilo Code
 - `examples/` — воспроизводимые эталонные задачи.
 - `evaluation/` — критерии оценки модели.
 
-Работа с прикладными данными через `onec-objects` MCP будет добавлена отдельным
-этапом после базового сценария разработки расширения.
+Работа с прикладными данными подготовлена через read-only MCP-сервер
+`onec-data-mcp` (`onec-data` в Kilo) и расширение `AIСервисДанных`:
+
+```text
+Kilo Code
+  -> onec-data (stdio MCP)
+  -> onec-data-mcp
+  -> HTTP Basic / Apache
+  -> /retailDemo_opt/hs/objects
+  -> AIСервисДанных
+  -> метаданные и прикладные данные 1С (только чтение)
+```
+
+До отдельного этапа записи отсутствуют `create_object`,
+`write_register_record` и соответствующие POST-маршруты.

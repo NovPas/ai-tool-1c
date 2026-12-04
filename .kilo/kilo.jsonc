@@ -13,6 +13,16 @@
       "enabled": true,
       "oauth": false,
       "timeout": 30000
+    },
+    "onec-data": {
+      "type": "local",
+      "command": [
+        "node",
+        "--env-file=.kilo/onec-data.env",
+        "src/mcp/onec-data-mcp/dist/index.js"
+      ],
+      "enabled": false,
+      "timeout": 30000
     }
   },
   "permission": {

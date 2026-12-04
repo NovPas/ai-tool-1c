@@ -14,11 +14,16 @@ reports/*
 *.erf
 __pycache__/
 *.pyc
+node_modules/
+test-dist/
 .venv/
 .kilo/local.jsonc
+.kilo/onec-data.env
 offline/cache/
 offline/runtime/
 dist/
+!src/mcp/onec-data-mcp/dist/
+!src/mcp/onec-data-mcp/dist/**
 work/
 
 # Vendored 1C artifacts are intentional exceptions.

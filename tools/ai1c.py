@@ -18,6 +18,7 @@ LOCK = ROOT / "offline/dependency-lock.json"
 CC_MANIFEST = ROOT / "vendor/cc-1c-skills-py/VENDOR.json"
 VA_MANIFEST = ROOT / "vendor/vanessa/manifest.json"
 OFFLINE_MANIFEST = ROOT / "offline/manifest.json"
+ONEC_DATA_MCP_MANIFEST = ROOT / "vendor/onec-data-mcp/manifest.json"
 
 def load_json(path: Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
@@ -63,7 +64,8 @@ def verify_manifest(path: Path) -> list[str]:
     return errors
 
 def command_verify_vendor(_: argparse.Namespace) -> int:
-    errors = verify_manifest(CC_MANIFEST) + verify_manifest(VA_MANIFEST) + verify_manifest(OFFLINE_MANIFEST)
+    errors = (verify_manifest(CC_MANIFEST) + verify_manifest(VA_MANIFEST)
+              + verify_manifest(ONEC_DATA_MCP_MANIFEST) + verify_manifest(OFFLINE_MANIFEST))
     if errors:
         for error in errors:
             print(f"ERROR: {error}")
@@ -95,6 +97,7 @@ def command_doctor(args: argparse.Namespace) -> int:
         print(f"skills: {skill_count}")
     errors.extend(verify_manifest(CC_MANIFEST))
     errors.extend(verify_manifest(VA_MANIFEST))
+    errors.extend(verify_manifest(ONEC_DATA_MCP_MANIFEST))
     errors.extend(verify_manifest(OFFLINE_MANIFEST))
     if not REGISTRY.is_file():
         errors.append(".v8-project.json missing; copy and edit .v8-project.json.example")
