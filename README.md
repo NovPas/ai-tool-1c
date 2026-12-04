@@ -53,6 +53,10 @@ python tools/mcp_call.py --list
 - [SECURITY.md](SECURITY.md) — подтверждения и секреты;
 - [ROADMAP.md](ROADMAP.md) — дальнейшие этапы;
 - [HANDOFF.md](HANDOFF.md) — актуальное состояние.
+- [ONEC_AUTOMATION_MAP.md](ONEC_AUTOMATION_MAP.md) — контуры постановки задач,
+  разработки, управления формами, данных и тестирования вокруг 1С.
+- [VANESSA_WORKFLOW.md](VANESSA_WORKFLOW.md) — взаимодействие Vanessa,
+  управляющей и тестируемой баз.
 - [offline/README.md](offline/README.md) — установка без интернета на Windows.
 - [features/ai-control-nomenclature.feature](features/ai-control-nomenclature.feature)
   — MVP-сценарий Vanessa.
