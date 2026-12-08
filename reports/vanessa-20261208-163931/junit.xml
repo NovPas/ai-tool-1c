@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+	<testsuite name="Контроль комментария для проверки номенклатуры ИИ" errors="0" skipped="0" tests="1" failures="0" time="28.161">
+		<properties>
+			<property name="ВерсияVA" value="ver 1.2.043.45"/>
+			<property name="ВерсияПлатформы" value="8.3.26.1656"/>
+			<property name="ТипПлатформы" value="Linux x86-64"/>
+			<property name="РежимСовместимостиTestManager" value="НеИспользовать"/>
+			<property name="ИмяРаннера" value="ASUSLaptop"/>
+			<property name="ИмяКлиентаТестирования" value="AI Tool 1C"/>
+			<property name="СинонимКлиентаТестирования" value="AI Tool 1C"/>
+			<property name="ТипКлиентаТестирования" value="Тонкий"/>
+			<property name="СтрокаСоединения" value="File=&quot;/opt/1c-data/retailDemo&quot;;"/>
+			<property name="ДопПараметрыПодключения" value="/Lru  /VLru /N&quot;Администратор&quot; "/>
+			<property name="PIDКлиентаТестирования" value="0"/>
+			<property name="ИмяФичи" value="Контроль комментария для проверки номенклатуры ИИ"/>
+			<property name="ПолныйПутьКФиче" value="/home/novpas/Projects/ai-tool-1c/features/ai-control-nomenclature.feature"/>
+		</properties>
+		<testcase name="Номенклатура для проверки ИИ не записывается без комментария" classname="Контроль комментария для проверки номенклатуры ИИ" time="28.161" StartDate="20261208163942" timestamp="2026-12-08T16:39:42" EndDate="20261208164010"/>
+	</testsuite>
+</testsuites>

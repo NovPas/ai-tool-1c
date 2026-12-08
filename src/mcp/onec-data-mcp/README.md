@@ -31,13 +31,25 @@ http://127.0.0.1/retailDemo_opt/hs/objects
 
 ## Проверка
 
-Зависимости берутся из закреплённого офлайн-комплекта проекта. Сетевой
-`npm install` для обычной работы не используется.
+Production-зависимости берутся из закреплённого офлайн-комплекта проекта.
+Сетевой `npm install` для обычной работы не используется. Переносимая проверка
+контракта запускает собранный `dist` на системном Node.js и не требует
+TypeScript dev-зависимостей:
 
 ```bash
-node --experimental-strip-types --test src/*.test.ts
-./node_modules/.bin/tsc --noEmit
+python -m unittest tests.test_onec_data_read_only -v
 ```
 
-Подключение `onec-data` подготовлено в `.kilo/kilo.jsonc`, но остаётся
-выключенным до загрузки расширения и обновления Apache-публикации.
+После публикации сервиса все семь MCP-инструментов проверяются на реальной базе:
+
+```bash
+node --env-file=.kilo/onec-data.env tools/onec_data_smoke.mjs
+```
+
+Исходные TypeScript-тесты и `tsc --noEmit` предназначены для среды разработки
+с dev-зависимостями; runtime-архив содержит только production-зависимости.
+
+Подключение `onec-data` включено в `.kilo/kilo.jsonc` после успешной живой
+приёмки на `retailDemo`. Локальные реквизиты находятся только в игнорируемом
+`.kilo/onec-data.env`. После изменения конфигурации Kilo может потребоваться
+перезагрузка окна VS Code.
