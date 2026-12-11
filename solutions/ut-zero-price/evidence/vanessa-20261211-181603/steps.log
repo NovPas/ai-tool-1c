@@ -1,0 +1,8 @@
+ДанныеМенеджераТестирования. PIDTestManager = 64931
+Фича: /home/novpas/Projects/ai-tool-1c/features/ut-rtiu-zero-price.feature
+0% 
+	Start: 11.12.2026 18:16:13
+	Сценарий: Проведенный РТиУ содержит товар с нулевыми ценой и суммой
+		ПодключениеTestClient:порт <48251>
+Закрытие клиента тестирования.
+Имя: AI Tool 1C

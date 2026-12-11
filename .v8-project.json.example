@@ -10,15 +10,15 @@
       "path": "/opt/1c-data/retailDemo",
       "user": "Администратор",
       "password": "",
-      "configSrc": "work/configuration",
+      "configSrc": "runtime/work/configuration",
       "extensions": [
         {
           "name": "AIКонтрольНоменклатуры",
-          "src": "src/extensions/AIКонтрольНоменклатуры"
+          "src": "solutions/nomenclature-ai-control/extension"
         },
         {
           "name": "AIСервисДанных",
-          "src": "src/extensions/AIСервисДанных"
+          "src": "platform/onec-data/extension"
         }
       ]
     },

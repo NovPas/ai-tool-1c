@@ -1,0 +1,17 @@
+[
+  "/opt/1cv8/x86_64/8.3.27.2325/1cv8c",
+  "ENTERPRISE",
+  "/F",
+  "/opt/1c-data/VA_AI_TOOL_1C",
+  "/Lru",
+  "/VLru",
+  "/DisableStartupDialogs",
+  "/DisableStartupMessages",
+  "/TESTMANAGER",
+  "/Execute",
+  "/home/novpas/Projects/ai-tool-1c/vendor/vanessa/runtime/vanessa-automation-single.epf",
+  "/C",
+  "StartFeaturePlayer;QuietInstallVanessaExt;DisableFirstRunHelper;VAParams=/home/novpas/Projects/ai-tool-1c/reports/vanessa-20261211-181603/VAParams.json",
+  "/Out",
+  "/home/novpas/Projects/ai-tool-1c/reports/vanessa-20261211-181603/manager.log"
+]

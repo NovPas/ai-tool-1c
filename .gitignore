@@ -2,11 +2,8 @@
 .env
 .env.*
 !.env.example
-reports/*
-!reports/.gitkeep
-!reports/*.md
-!reports/vanessa-20261203-235408/
-!reports/vanessa-20261203-235408/**
+/runtime/*
+!/runtime/README.md
 *.dt
 *.cf
 *.cfe
@@ -22,9 +19,8 @@ test-dist/
 offline/cache/
 offline/runtime/
 dist/
-!src/mcp/onec-data-mcp/dist/
-!src/mcp/onec-data-mcp/dist/**
-work/
+!platform/onec-data/mcp/dist/
+!platform/onec-data/mcp/dist/**
 
 # Vendored 1C artifacts are intentional exceptions.
 !vendor/**/*.cfe

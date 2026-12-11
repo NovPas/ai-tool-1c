@@ -5,8 +5,8 @@ description: Проверяет и упаковывает этот автоно�
 
 # Автономный проект 1С
 
-1. Запусти `python tools/ai1c.py doctor` и `verify-vendor`.
-2. Запусти `python tools/ai1c.py offline-audit`; не игнорируй ошибки project-owned
+1. Запусти `python platform/cli/ai1c.py doctor` и `verify-vendor`.
+2. Запусти `python platform/cli/ai1c.py offline-audit`; не игнорируй ошибки project-owned
    scripts/config.
 3. Не используй глобальные plugin caches или файлы курса.
 4. Если компонента нет, зафиксируй её в `HANDOFF.md` и остановись. Не скачивай её

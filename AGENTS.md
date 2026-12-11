@@ -31,7 +31,7 @@
   каталогов вне проекта.
 - Если зависимости не хватает, остановиться и зафиксировать её в `HANDOFF.md`;
   пополнение vendor выполняется отдельно на подключённой машине.
-- На Windows запускать browser automation только через `tools/web-test.ps1`:
+- На Windows запускать browser automation только через `platform/cli/web-test.ps1`:
   wrapper использует vendored Node и Chromium, не выполняя установку из сети.
 
 ## Журналирование

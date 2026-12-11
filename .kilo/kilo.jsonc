@@ -19,7 +19,7 @@
       "command": [
         "node",
         "--env-file=.kilo/onec-data.env",
-        "src/mcp/onec-data-mcp/dist/index.js"
+        "platform/onec-data/mcp/dist/index.js"
       ],
       "enabled": true,
       "timeout": 30000
